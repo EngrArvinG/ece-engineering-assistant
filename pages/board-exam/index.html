@@ -65,6 +65,12 @@ footer{text-align:center;padding:25px;color:#9bb4cc}
   <div id="review"></div>
 </div>
 
+<div class="card" id="readiness-card">
+<h2>Board Exam Readiness</h2>
+<p><small>Pasado: bawat subject hindi bababa sa 50%, at average na hindi bababa sa 70%. Naka-save sa browser na ito ang huling natapos na score.</small></p>
+<div id="readiness"></div>
+</div>
+
 <p><a href="../../index.html">← Back to ECE Engineering Assistant Home</a></p>
 </main>
 
@@ -85,6 +91,83 @@ const categoryNames = {
   ELEX: "Electronics Engineering (ELEX)",
   EST: "Electronics Systems and Technologies (EST)"
 };
+
+const READINESS_KEY = "eceReadinessScores";
+
+function loadScores() {
+  try {
+    return JSON.parse(localStorage.getItem(READINESS_KEY)) || {};
+  } catch (error) {
+    return {};
+  }
+}
+
+function saveScore(category, correct, total) {
+  const scores = loadScores();
+  scores[category] = { correct, total };
+  try {
+    localStorage.setItem(READINESS_KEY, JSON.stringify(scores));
+  } catch (error) {
+    alert("Hindi ma-save ang score sa browser na ito.");
+  }
+  renderReadiness();
+}
+
+function formatPercent(value) {
+  return (Math.floor(value * 100 + 1e-7) / 100) + "%";
+}
+
+function addLine(box, text, className) {
+  const line = document.createElement("p");
+  line.textContent = text;
+  if (className) line.className = className;
+  box.appendChild(line);
+}
+
+function retake(category) {
+  if (!allQuestions.length) return;
+  selectCategory(category);
+  document.getElementById("category").scrollIntoView();
+}
+
+function renderReadiness() {
+  const box = document.getElementById("readiness");
+  const scores = loadScores();
+  const percents = [];
+  const below = [];
+  box.innerHTML = "";
+
+  ["GEAS", "ELEX", "EST"].forEach(category => {
+    const item = scores[category];
+    if (item && item.total > 0) {
+      const percent = item.correct * 100 / item.total;
+      percents.push(percent);
+      if (percent < 50) below.push(category);
+      addLine(box, category + ": " + item.correct + " / " + item.total + " (" + formatPercent(percent) + ")" +
+        (percent < 50 ? " - below 50%" : ""), percent < 50 ? "review-wrong" : "review-correct");
+    } else {
+      addLine(box, category + ": wala pang natapos na quiz");
+    }
+    const button = document.createElement("button");
+    button.textContent = (item ? "Retake " : "Take ") + category;
+    button.onclick = () => retake(category);
+    box.appendChild(button);
+  });
+
+  if (percents.length < 3) {
+    addLine(box, "Tapusin ang tatlong subjects para makita ang resulta.");
+    return;
+  }
+
+  const average = (percents[0] + percents[1] + percents[2]) / 3;
+  const passed = below.length === 0 && average >= 70 - 1e-9;
+  addLine(box, "Overall Average: " + formatPercent(average));
+  if (below.length) addLine(box, "Below 50%: " + below.join(", "), "review-wrong");
+  addLine(box, passed
+    ? "PASS - Congrats! You are now ready to take the board exam!"
+    : "FAIL - Try again next time by studying harder. You can do it!",
+    passed ? "review-correct" : "review-wrong");
+}
 
 async function loadQuestions() {
   const status = document.getElementById("progress");
@@ -342,6 +425,7 @@ function finishQuiz() {
     review.appendChild(card);
   });
 
+  saveScore(activeCategory, score, total);
   window.scrollTo(0, 0);
 }
 
@@ -361,6 +445,7 @@ function restart() {
   }
 }
 
+renderReadiness();
 loadQuestions();
 
 </script>
