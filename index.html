@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="ECE Engineering Assistant - Electronics engineering, troubleshooting, board exam review and CCTV technical resources.">
+    <meta name="description" content="ECE Engineering Assistant - Electronics engineering, Philippine ECE board exam reviewer, CCTV systems and engineering calculators.">
     <title>ECE Engineering Assistant</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -27,6 +27,7 @@
 
 <main>
 
+<div class="beta-notice">FREE BETA TESTING — Help us improve ECE question accuracy.</div>
 <section class="hero" id="home">
     <p class="eyebrow">ELECTRONICS ENGINEERING RESOURCE CENTER</p>
     <h2>Think. Analyze. Troubleshoot. Engineer.</h2>
@@ -47,25 +48,11 @@
 
     <div class="card-grid">
 
-        <article class="service-card"
-    onclick="window.location.href='pages/board-exam/index.html'"
-    style="cursor:pointer;">
+        <article class="service-card">
             <div class="card-icon">⚡</div>
             <h3>Electronics Engineering</h3>
-            <p>Analog electronics, digital systems, circuit analysis and semiconductor devices.</p>
-            <a href="pages/board-exam/index.html"
-    style="display:inline-block!important;visibility:visible!important;opacity:1!important;background:#00bfe8;color:#071426;padding:12px 18px;border-radius:8px;margin-top:12px;font-weight:bold;text-decoration:none;">
-    OPEN BOARD EXAM REVIEWER →
-    </a>
-        </article>
-
-        <article class="service-card"
-    onclick="window.location.href='pages/cctv/index.html'"
-    style="cursor:pointer;">
-            <div class="card-icon">🔧</div>
-            <h3>Electronics Troubleshooting</h3>
-            <p>Component testing, PCB repair, power supplies and electronic equipment diagnostics.</p>
-            <a href="#troubleshooting">Explore →</a>
+            <p>Analog and digital electronics, circuit analysis, component testing, troubleshooting, PCB repair and technical references.</p>
+            <a href="pages/electronics/index.html">OPEN ELECTRONICS ASSISTANT →</a>
         </article>
 
         <article class="service-card" onclick="window.location.href='pages/board-exam/index.html'" style="cursor:pointer;">
@@ -89,44 +76,7 @@
             <a href="pages/calculators/index.html" style="display:inline-block;background:#00bfe8;color:#071426;padding:12px 18px;border-radius:8px;margin-top:12px;font-weight:bold;text-decoration:none;">OPEN ENGINEERING CALCULATORS →</a>
         </article>
 
-        <article class="service-card">
-            <div class="card-icon">📖</div>
-            <h3>Technical References</h3>
-            <p>Datasheets, component references, technical notes and engineering documentation.</p>
-            <a href="#references">Explore →</a>
-        </article>
-
     </div>
-</section>
-
-<section class="information" id="electronics">
-    <h2>Electronics Engineering</h2>
-    <p>Resources for circuit theory, analog and digital electronics, communications and electronic devices.</p>
-</section>
-
-<section class="information" id="troubleshooting">
-    <h2>Electronics Troubleshooting</h2>
-    <p>Practical diagnostic guides and systematic electronic equipment repair procedures.</p>
-</section>
-
-<section class="information" id="reviewer">
-    <h2>ECE Board Exam Reviewer</h2>
-    <p>Study resources for GEAS, Electronics Engineering and Electronics Systems and Technologies.</p>
-</section>
-
-<section class="information" id="cctv">
-    <h2>CCTV / DVR / NVR Systems</h2>
-    <p>Technical resources for surveillance cameras, recorders, networking and installation.</p>
-</section>
-
-<section class="information" id="calculators">
-    <h2>Engineering Calculators</h2>
-    <p>Engineering calculation tools will be added here.</p>
-</section>
-
-<section class="information" id="references">
-    <h2>Technical References</h2>
-    <p>Datasheets and technical reference materials will be organized here.</p>
 </section>
 
 <section class="about" id="about">
@@ -141,10 +91,57 @@
 </main>
 
 <footer class="footer">
+    <p><a href="#" id="homeBetaLink">Beta Disclaimer</a></p>
     <p>ECE Engineering Assistant</p>
-    <p>Electronics Engineering • Troubleshooting • Technical Resources</p>
+    <p>Electronics Engineering • ECE Board Exam Reviewer • CCTV Systems • Engineering Calculators</p>
     <p>© 2026 ECE Engineering Assistant</p>
 </footer>
+
+
+<div id="eceBetaDisclaimer" class="beta-overlay" role="dialog" aria-modal="true" aria-labelledby="betaTitle">
+  <div class="beta-modal">
+    <p class="beta-label">FREE BETA TESTING</p>
+    <h2 id="betaTitle">Important Notice</h2>
+    <p>Welcome to ECE Engineering Assistant!</p>
+    <p>This platform is currently in beta testing and is provided free of charge.</p>
+    <h3>What you should know</h3>
+    <ul>
+      <li>Questions, answer keys, explanations, and solutions may contain errors or incomplete information.</li>
+      <li>Verify technical answers using reliable textbooks, references, applicable standards, and engineering principles.</li>
+      <li>Use Report an Issue to report questionable questions or suggest corrections with supporting solutions.</li>
+      <li>Submitted corrections will be reviewed before changes are made to the question banks.</li>
+      <li>This is a supplementary study tool and does not guarantee passing the ECE Licensure Examination.</li>
+      <li>This platform is not affiliated with or endorsed by the PRC.</li>
+    </ul>
+    <p>By continuing, you acknowledge that this is a beta testing platform and agree to independently verify important technical information.</p>
+    <button type="button" id="betaAccept">I Understand</button>
+    <p class="beta-thanks">Thank you for helping improve ECE Engineering Assistant!</p>
+  </div>
+</div>
+
+<script>
+(function () {
+  const key = "eceBetaDisclaimerAcknowledged";
+  const notice = document.getElementById("eceBetaDisclaimer");
+  const accept = document.getElementById("betaAccept");
+  const link = document.getElementById("homeBetaLink");
+  if (!notice || !accept || !link) return;
+
+  try {
+    if (localStorage.getItem(key) === "yes") notice.hidden = true;
+  } catch (e) {}
+
+  accept.addEventListener("click", function () {
+    try { localStorage.setItem(key, "yes"); } catch (e) {}
+    notice.hidden = true;
+  });
+
+  link.addEventListener("click", function (event) {
+    event.preventDefault();
+    notice.hidden = false;
+  });
+})();
+</script>
 
 <script src="js/app.js"></script>
 </body>
