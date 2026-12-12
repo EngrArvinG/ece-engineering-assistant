@@ -61,6 +61,7 @@ footer{text-align:center;padding:25px;color:#9bb4cc}
 
 <div class="card">
 <h2>Practice Categories</h2>
+<button onclick="selectCategory('MATH')">Mathematics (MATH)</button>
 <button onclick="selectCategory('GEAS')">GEAS</button>
 <button onclick="selectCategory('ELEX')">Electronics Engineering</button>
 <button onclick="selectCategory('EST')">EST</button>
@@ -85,7 +86,7 @@ footer{text-align:center;padding:25px;color:#9bb4cc}
 
 <div class="card" id="readiness-card">
 <h2>Board Exam Readiness</h2>
-<p><small>Pasado: bawat subject hindi bababa sa 50%, at average na hindi bababa sa 70%. Naka-save sa browser na ito ang huling natapos na score.</small></p>
+<p><small>Pasado: lahat ng 4 subjects ay dapat hindi bababa sa 50%, at weighted overall average ay hindi bababa sa 70%. Equal weight: 25% bawat subject (100% total). Naka-save sa browser na ito ang huling natapos na score.</small></p>
 <div id="readiness"></div>
 </div>
 
@@ -153,6 +154,7 @@ let activeCategory = "GEAS";
 let attempts = [];
 
 const categoryNames = {
+  MATH: "Mathematics (MATH)",
   GEAS: "GEAS",
   ELEX: "Electronics Engineering (ELEX)",
   EST: "Electronics Systems and Technologies (EST)"
@@ -203,7 +205,7 @@ function renderReadiness() {
   const below = [];
   box.innerHTML = "";
 
-  ["GEAS", "ELEX", "EST"].forEach(category => {
+  ["MATH", "GEAS", "ELEX", "EST"].forEach(category => {
     const item = scores[category];
     if (item && item.total > 0) {
       const percent = item.correct * 100 / item.total;
@@ -220,14 +222,14 @@ function renderReadiness() {
     box.appendChild(button);
   });
 
-  if (percents.length < 3) {
-    addLine(box, "Tapusin ang tatlong subjects para makita ang resulta.");
+  if (percents.length < 4) {
+    addLine(box, "Tapusin ang apat na subjects para makita ang resulta.");
     return;
   }
 
-  const average = (percents[0] + percents[1] + percents[2]) / 3;
+  const average = percents.reduce((sum, percent) => sum + percent, 0) / 4;
   const passed = below.length === 0 && average >= 70 - 1e-9;
-  addLine(box, "Overall Average: " + formatPercent(average));
+  addLine(box, "Weighted Overall (25% each): " + formatPercent(average));
   if (below.length) addLine(box, "Below 50%: " + below.join(", "), "review-wrong");
   addLine(box, passed
     ? "PASS - Congrats! You are now ready to take the board exam!"
@@ -241,6 +243,7 @@ async function loadQuestions() {
 
   try {
     const files = [
+      ["MATH", "../../data/math.json"],
       ["GEAS", "../../data/geas.json"],
       ["ELEX", "../../data/elex.json"],
       ["EST", "../../data/est.json"]
@@ -294,7 +297,7 @@ async function loadQuestions() {
   } catch (error) {
     status.textContent = "ERROR loading questions: " + error.message;
     document.getElementById("question").textContent =
-      "Check that all three JSON files are in public/data.";
+      "Check that all four JSON files are in public/data.";
     document.getElementById("options").innerHTML = "";
   }
 }
