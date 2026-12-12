@@ -150,9 +150,17 @@ async function loadQuestions() {
   }
 }
 
+function shuffle(list) {
+  for (let i = list.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [list[i], list[j]] = [list[j], list[i]];
+  }
+  return list;
+}
+
 function selectCategory(category) {
   activeCategory = category;
-  questions = allQuestions.filter(item => item.category === category);
+  questions = shuffle(allQuestions.filter(item => item.category === category));
   current = 0;
   score = 0;
   answered = false;
@@ -338,6 +346,7 @@ function finishQuiz() {
 }
 
 function restart() {
+  questions = shuffle(questions);
   current = 0;
   score = 0;
   attempts = [];
