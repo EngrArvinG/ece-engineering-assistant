@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CCTV DVR NVR Technical Assistant</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#071426;color:#eaf4ff;font-family:Arial,sans-serif;line-height:1.6}
+header{background:#102b4c;padding:24px 16px;text-align:center;border-bottom:2px solid #00c8e8}
+h1,h2{color:#38d9f5}
+h1{font-size:25px}
+main{max-width:850px;margin:20px auto;padding:15px}
+.card{background:#10243d;border:1px solid #244766;border-radius:12px;padding:18px;margin-bottom:18px}
+input,select{width:100%;padding:12px;margin:6px 0 14px;border-radius:7px;border:1px solid #52718e;background:#071426;color:white;font-size:16px}
+button{background:#087fa5;color:white;border:0;padding:12px 18px;border-radius:8px;font-size:15px;margin:5px 0;cursor:pointer}
+.result{color:#38d9f5;font-size:19px;font-weight:bold}
+small{color:#abc1d6}
+label{display:block}
+li{margin-bottom:8px}
+a{color:#38d9f5}
+footer{text-align:center;padding:25px;color:#9bb4cc}
+</style>
+</head>
+<body>
+<header>
+<h1>CCTV / DVR / NVR TECHNICAL ASSISTANT</h1>
+<p>Installation • Networking • Recording • Troubleshooting</p>
+</header>
+
+<main>
+<div class="card">
+<h2>Welcome to CCTV Technical Resources</h2>
+<p>Learn the fundamentals of CCTV systems, IP cameras, DVRs, NVRs, networking and storage planning.</p>
+</div>
+
+<div class="card">
+<h2>1. DVR vs NVR</h2>
+<p><b>DVR (Digital Video Recorder)</b></p>
+<p>Commonly used with analog CCTV cameras through coaxial cable. The DVR handles video encoding and recording.</p>
+<p><b>NVR (Network Video Recorder)</b></p>
+<p>Used with IP cameras connected through an Ethernet network. Cameras generally handle video encoding before sending streams to the NVR.</p>
+</div>
+
+<div class="card">
+<h2>2. CCTV Storage Calculator</h2>
+<p>Estimate the storage needed based on camera count, bitrate and recording duration.</p>
+
+<label>Number of cameras</label>
+<input type="number" id="cameras" value="4" min="1">
+
+<label>Bitrate per camera (Mbps)</label>
+<input type="number" id="bitrate" value="4" min="0.1" step="0.1">
+
+<label>Recording hours per day</label>
+<input type="number" id="hours" value="24" min="1" max="24">
+
+<label>Retention period (days)</label>
+<input type="number" id="days" value="30" min="1">
+
+<button onclick="calculateStorage()">Calculate Storage</button>
+<p class="result" id="storageResult">Estimated storage will appear here.</p>
+<small>Approximate estimate using continuous bitrate. Actual storage varies with codec, motion, frame rate, image complexity and recording settings. Allow additional capacity for overhead.</small>
+</div>
+
+<div class="card">
+<h2>3. Basic CCTV Troubleshooting</h2>
+<p>Use this checklist when a camera has no video.</p>
+<ul>
+<li>Check camera power supply or PoE connection.</li>
+<li>Inspect cables and connectors.</li>
+<li>Check camera status on the DVR or NVR.</li>
+<li>Verify IP address and network connectivity for IP cameras.</li>
+<li>Check video input/channel configuration.</li>
+<li>Inspect recording and storage status.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>4. IP Camera Networking Basics</h2>
+<ul>
+<li>IP address: Identifies a camera on the network.</li>
+<li>Subnet mask: Defines the local network range.</li>
+<li>Default gateway: Provides a route to other networks.</li>
+<li>PoE: Supplies electrical power and network connectivity through Ethernet cable.</li>
+<li>Bandwidth: Network capacity needed to transport video streams.</li>
+</ul>
+<p><b>Important:</b> Ensure camera IP addresses do not conflict with other devices.</p>
+</div>
+
+<div class="card">
+<h2>5. Installation Safety</h2>
+<ul>
+<li>Use suitable outdoor-rated cables and enclosures.</li>
+<li>Protect connections against moisture.</li>
+<li>Use properly rated power supplies.</li>
+<li>Follow electrical safety procedures.</li>
+<li>Secure cameras and mounting hardware properly.</li>
+</ul>
+</div>
+
+<p><a href="../../index.html">← Back to ECE Engineering Assistant Home</a></p>
+</main>
+
+<footer>ECE Engineering Assistant</footer>
+
+<script>
+function calculateStorage(){
+const cameras=Number(document.getElementById("cameras").value);
+const bitrate=Number(document.getElementById("bitrate").value);
+const hours=Number(document.getElementById("hours").value);
+const days=Number(document.getElementById("days").value);
+
+const output=document.getElementById("storageResult");
+
+if(!Number.isFinite(cameras)||!Number.isFinite(bitrate)||!Number.isFinite(hours)||!Number.isFinite(days)||
+cameras<1||bitrate<=0||hours<1||hours>24||days<1){
+output.textContent="Please enter valid positive values. Recording hours must be 1 to 24.";
+return;
+}
+
+const gb=(cameras*bitrate*3600*hours*days)/(8*1024);
+const tb=gb/1024;
+
+output.textContent="Estimated storage: "+gb.toFixed(2)+" GB ("+tb.toFixed(3)+" TB)";
+}
+calculateStorage();
+</script>
+</body>
+</html>

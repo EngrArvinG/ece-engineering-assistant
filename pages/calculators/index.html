@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECE Engineering Calculator Suite</title>
+<link rel="stylesheet" href="../../css/style.css">
+<style>
+.tools {max-width:750px;margin:25px auto;padding:0 15px}
+.calculator {background:#10243d;border:1px solid #24415f;border-radius:12px;padding:22px;margin:20px 0}
+.calculator h2 {color:#13bde8;margin-bottom:12px}
+.calculator label {display:block;margin-top:12px;color:#a9bbce}
+.calculator input {width:100%;padding:12px;margin-top:5px;border:1px solid #24415f;border-radius:7px;background:#071426;color:white;font-size:16px}
+.calculator button {width:100%;padding:13px;margin-top:15px;border:0;border-radius:7px;background:#13bde8;color:#061426;font-weight:bold;font-size:15px}
+.result {background:#071426;color:#13bde8;padding:14px;margin-top:15px;border-radius:8px;white-space:pre-line;overflow-wrap:anywhere}
+.back {display:inline-block;margin:20px;color:#13bde8}
+.note {color:#a9bbce;font-size:13px;margin-top:8px}
+</style>
+</head>
+<body>
+
+<header class="header">
+<div class="brand">
+<div class="logo">ECE</div>
+<div>
+<h1>Engineering Calculators</h1>
+<p>ECE Engineering Assistant</p>
+</div>
+</div>
+</header>
+
+<a class="back" href="../../index.html">← Back to Home</a>
+
+<section class="hero">
+<p class="eyebrow">ENGINEERING TOOLS</p>
+<h2>Electrical Calculator Suite</h2>
+<p>Practical calculators for electronics and electrical engineering.</p>
+</section>
+
+<main class="tools">
+
+<section class="calculator">
+<h2>1. Ohm's Law Calculator</h2>
+<p class="note">Enter exactly two known values.</p>
+<label>Voltage (V)</label>
+<input id="voltage" type="number" step="any" placeholder="Voltage">
+<label>Current (A)</label>
+<input id="current" type="number" step="any" placeholder="Current">
+<label>Resistance (Ω)</label>
+<input id="resistance" type="number" step="any" placeholder="Resistance">
+<button onclick="ohmsLaw()">Calculate V, I, R and P</button>
+<button onclick="clearFields(['voltage','current','resistance'],'ohmsResult')">Clear</button>
+<div class="result" id="ohmsResult">Results will appear here.</div>
+</section>
+
+<section class="calculator">
+<h2>2. Electrical Power Calculator</h2>
+<label>Voltage (V)</label>
+<input id="powerVoltage" type="number" step="any" placeholder="Enter voltage">
+<label>Current (A)</label>
+<input id="powerCurrent" type="number" step="any" placeholder="Enter current">
+<button onclick="powerCalc()">Calculate Power</button>
+<div class="result" id="powerResult">Power will appear here.</div>
+<p class="note">Formula: P = V × I (DC or resistive load).</p>
+</section>
+
+<section class="calculator">
+<h2>3. Series Resistance Calculator</h2>
+<label>Resistor values in ohms</label>
+<input id="seriesValues" type="text" placeholder="Example: 100, 220, 330">
+<button onclick="seriesCalc()">Calculate Total Resistance</button>
+<div class="result" id="seriesResult">Result will appear here.</div>
+<p class="note">Formula: RT = R1 + R2 + R3 + ...</p>
+</section>
+
+<section class="calculator">
+<h2>4. Parallel Resistance Calculator</h2>
+<label>Resistor values in ohms</label>
+<input id="parallelValues" type="text" placeholder="Example: 100, 220, 330">
+<button onclick="parallelCalc()">Calculate Total Resistance</button>
+<div class="result" id="parallelResult">Result will appear here.</div>
+<p class="note">Formula: 1/RT = 1/R1 + 1/R2 + ...</p>
+</section>
+
+<section class="calculator">
+<h2>5. Voltage Divider Calculator</h2>
+<label>Input Voltage (V)</label>
+<input id="dividerVoltage" type="number" step="any" placeholder="Example: 12">
+<label>R1 - Upper resistor (Ω)</label>
+<input id="dividerR1" type="number" step="any" placeholder="Example: 1000">
+<label>R2 - Lower resistor (Ω)</label>
+<input id="dividerR2" type="number" step="any" placeholder="Example: 1000">
+<button onclick="dividerCalc()">Calculate Output Voltage</button>
+<div class="result" id="dividerResult">Output will appear here.</div>
+<p class="note">Formula: Vout = Vin × R2 / (R1 + R2). Assumes no load connected to output.</p>
+</section>
+
+</main>
+
+<footer class="footer">
+<p>ECE Engineering Assistant</p>
+<p>Engineering Calculators</p>
+<p>© 2026</p>
+</footer>
+
+<script>
+function getNumber(id) {
+    const value = document.getElementById(id).value.trim();
+    if (value === "") return null;
+    const number = Number(value);
+    return Number.isFinite(number) && number >= 0 ? number : NaN;
+}
+
+function show(id, message) {
+    document.getElementById(id).textContent = message;
+}
+
+function clearFields(ids, resultId) {
+    ids.forEach(id => document.getElementById(id).value = "");
+    show(resultId, "Results will appear here.");
+}
+
+function ohmsLaw() {
+    const V = getNumber("voltage");
+    const I = getNumber("current");
+    const R = getNumber("resistance");
+    const values = [V,I,R];
+    const count = values.filter(x => x !== null).length;
+
+    if (values.some(x => Number.isNaN(x)) || count !== 2) {
+        show("ohmsResult","Enter exactly TWO valid non-negative values.");
+        return;
+    }
+
+    let voltage, current, resistance;
+
+    if (V !== null && I !== null) {
+        voltage = V;
+        current = I;
+        resistance = I === 0 ? null : V / I;
+    } else if (V !== null && R !== null) {
+        voltage = V;
+        resistance = R;
+        current = R === 0 ? null : V / R;
+    } else {
+        current = I;
+        resistance = R;
+        voltage = I * R;
+    }
+
+    if (resistance === null) {
+        show("ohmsResult","Resistance cannot be determined when current is zero.");
+        return;
+    }
+
+    const power = voltage * current;
+    show("ohmsResult",
+        "CALCULATION RESULTS\n\nVoltage: " + voltage.toFixed(4) +
+        " V\nCurrent: " + current.toFixed(4) +
+        " A\nResistance: " + resistance.toFixed(4) +
+        " Ω\nPower: " + power.toFixed(4) + " W"
+    );
+}
+
+function powerCalc() {
+    const V = getNumber("powerVoltage");
+    const I = getNumber("powerCurrent");
+
+    if (V === null || I === null || Number.isNaN(V) || Number.isNaN(I)) {
+        show("powerResult","Enter valid voltage and current values.");
+        return;
+    }
+
+    show("powerResult",
+        "Power = " + (V * I).toFixed(4) + " W\n" +
+        "Voltage = " + V + " V\nCurrent = " + I + " A"
+    );
+}
+
+function parseResistors(id) {
+    const raw = document.getElementById(id).value.trim();
+    if (!raw) return null;
+
+    const values = raw.split(",").map(x => Number(x.trim()));
+
+    if (values.length < 2 || values.some(x => !Number.isFinite(x) || x <= 0)) {
+        return null;
+    }
+    return values;
+}
+
+function seriesCalc() {
+    const values = parseResistors("seriesValues");
+    if (!values) {
+        show("seriesResult","Enter at least TWO positive resistor values separated by commas.");
+        return;
+    }
+
+    const total = values.reduce((sum, value) => sum + value, 0);
+    show("seriesResult",
+        "Number of resistors: " + values.length +
+        "\nTotal Series Resistance: " + total.toFixed(4) + " Ω"
+    );
+}
+
+function parallelCalc() {
+    const values = parseResistors("parallelValues");
+    if (!values) {
+        show("parallelResult","Enter at least TWO positive resistor values separated by commas.");
+        return;
+    }
+
+    const reciprocalSum = values.reduce((sum, value) => sum + 1/value, 0);
+    const total = 1 / reciprocalSum;
+
+    show("parallelResult",
+        "Number of resistors: " + values.length +
+        "\nTotal Parallel Resistance: " + total.toFixed(4) + " Ω"
+    );
+}
+
+function dividerCalc() {
+    const V = getNumber("dividerVoltage");
+    const R1 = getNumber("dividerR1");
+    const R2 = getNumber("dividerR2");
+
+    if ([V,R1,R2].some(x => x === null || Number.isNaN(x)) || R1 + R2 === 0) {
+        show("dividerResult","Enter valid values. R1 and R2 cannot both be zero.");
+        return;
+    }
+
+    const output = V * R2 / (R1 + R2);
+    show("dividerResult",
+        "Output Voltage: " + output.toFixed(4) + " V\n" +
+        "Input Voltage: " + V + " V\n" +
+        "Total Resistance: " + (R1 + R2) + " Ω"
+    );
+}
+</script>
+</body>
+</html>

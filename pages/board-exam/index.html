@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Philippine ECE Board Exam Reviewer</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#071426;color:#eaf4ff;font-family:Arial,sans-serif;line-height:1.6}
+header{background:#102b4c;padding:22px 16px;text-align:center;border-bottom:2px solid #00c8e8}
+h1{color:#38d9f5;font-size:25px;margin:5px}
+header p{margin:5px;color:#c6d9eb}
+main{max-width:850px;margin:20px auto;padding:15px}
+.card{background:#10243d;padding:18px;border-radius:12px;margin-bottom:16px;border:1px solid #244766}
+h2{color:#38d9f5;font-size:20px}
+.question{font-weight:bold;margin:15px 0}
+button{background:#087fa5;color:white;border:0;padding:12px 16px;border-radius:8px;font-size:15px;cursor:pointer;margin:5px 3px}
+button:hover{background:#06a4ca}
+.option{display:block;width:100%;text-align:left;background:#193956;margin:8px 0}
+.option:disabled{opacity:1;cursor:default}
+.correct{background:#176b48!important}
+.wrong{background:#963b42!important}
+#result{font-weight:bold;color:#38d9f5}
+  .review-item{background:#193956;padding:14px;margin:12px 0;border-radius:9px}
+  .review-item h3{color:#38d9f5;font-size:17px}
+  .review-correct{color:#65e6a0}
+  .review-wrong{color:#ff9a9a}
+
+small{color:#a9bfd4}
+a{color:#38d9f5}
+footer{text-align:center;padding:25px;color:#9bb4cc}
+</style>
+</head>
+<body>
+<header>
+<h1>PHILIPPINE ECE BOARD EXAM REVIEWER</h1>
+<p>Practice • Learn • Understand • Improve</p>
+</header>
+
+<main>
+<div class="card">
+<h2>Welcome, Future Electronics Engineer!</h2>
+<p>Practice with multiple-choice questions and read explanations after answering.</p>
+<p><small>Educational practice material only. This is not an official PRC examination or official PRC question bank.</small></p>
+</div>
+
+<div class="card">
+<h2>Practice Categories</h2>
+<button onclick="selectCategory('GEAS')">GEAS</button>
+<button onclick="selectCategory('ELEX')">Electronics Engineering</button>
+<button onclick="selectCategory('EST')">EST</button>
+</div>
+
+<div class="card">
+<h2 id="category">GEAS Practice Questions</h2>
+<p id="progress">Question 1</p>
+<div class="question" id="question"></div>
+<div id="options"></div>
+<p id="feedback"></p>
+<p id="explanation"></p>
+<p id="result">Score: 0</p>
+<button id="next" onclick="nextQuestion()" disabled>Next Question</button>
+  <button id="finish" onclick="finishQuiz()" hidden disabled>Finish Quiz</button>
+<button onclick="restart()">Restart Quiz</button>
+  <div id="review"></div>
+</div>
+
+<p><a href="../../index.html">← Back to ECE Engineering Assistant Home</a></p>
+</main>
+
+<footer>ECE Engineering Assistant</footer>
+
+<script>
+
+let allQuestions = [];
+let questions = [];
+let current = 0;
+let score = 0;
+let answered = false;
+let activeCategory = "GEAS";
+let attempts = [];
+
+const categoryNames = {
+  GEAS: "GEAS",
+  ELEX: "Electronics Engineering (ELEX)",
+  EST: "Electronics Systems and Technologies (EST)"
+};
+
+async function loadQuestions() {
+  const status = document.getElementById("progress");
+  status.textContent = "Loading question banks...";
+
+  try {
+    const files = [
+      ["GEAS", "../../data/geas.json"],
+      ["ELEX", "../../data/elex.json"],
+      ["EST", "../../data/est.json"]
+    ];
+
+    const results = await Promise.all(
+      files.map(async ([category, url]) => {
+        const response = await fetch(url, { cache: "no-store" });
+        if (!response.ok) {
+          throw new Error(category + " file could not be loaded: " + response.status);
+        }
+
+        const data = await response.json();
+        const list = Array.isArray(data) ? data : data.questions;
+
+        if (!Array.isArray(list)) {
+          throw new Error(category + " JSON has no questions array.");
+        }
+
+        return list.map(item => ({
+          category,
+          q: item.question || item.q,
+          a: item.choices || item.options || item.a,
+          correct: Number(
+            item.answerIndex !== undefined ? item.answerIndex :
+            item.answer !== undefined ? item.answer : item.correct
+          ),
+          explain: item.explanation || item.tutor || item.explain || ""
+        }));
+      })
+    );
+
+    allQuestions = results.flat();
+
+    const invalid = allQuestions.find(item =>
+      !item.q ||
+      !Array.isArray(item.a) ||
+      item.a.length < 2 ||
+      !Number.isInteger(item.correct) ||
+      item.correct < 0 ||
+      item.correct >= item.a.length
+    );
+
+    if (invalid) {
+      throw new Error("A question has missing or invalid question, choices, or answer data.");
+    }
+
+    status.textContent = "Loaded " + allQuestions.length + " total questions.";
+    selectCategory("GEAS");
+
+  } catch (error) {
+    status.textContent = "ERROR loading questions: " + error.message;
+    document.getElementById("question").textContent =
+      "Check that all three JSON files are in public/data.";
+    document.getElementById("options").innerHTML = "";
+  }
+}
+
+function selectCategory(category) {
+  activeCategory = category;
+  questions = allQuestions.filter(item => item.category === category);
+  current = 0;
+  score = 0;
+  answered = false;
+  attempts = [];
+
+  document.getElementById("review").innerHTML = "";
+  document.getElementById("finish").hidden = true;
+  document.getElementById("finish").disabled = true;
+  document.getElementById("next").hidden = false;
+
+  if (!questions.length) {
+    document.getElementById("category").textContent =
+      categoryNames[category] + " - No questions found";
+    document.getElementById("progress").textContent = "No questions loaded.";
+    document.getElementById("question").textContent = "";
+    document.getElementById("options").innerHTML = "";
+    document.getElementById("feedback").textContent = "";
+    document.getElementById("explanation").textContent = "";
+    document.getElementById("result").textContent = "Score: 0";
+    document.getElementById("next").disabled = true;
+    return;
+  }
+
+  showQuestion();
+}
+
+function showQuestion() {
+  const item = questions[current];
+
+  document.getElementById("category").textContent =
+    categoryNames[activeCategory] + " Practice Questions";
+
+  document.getElementById("progress").textContent =
+    "Question " + (current + 1) + " of " + questions.length;
+
+  document.getElementById("question").textContent = item.q;
+  document.getElementById("feedback").textContent = "";
+  document.getElementById("explanation").textContent = "";
+  document.getElementById("next").disabled = true;
+  document.getElementById("next").textContent =
+    current === questions.length - 1 ? "Finish Available Questions" : "Next Question";
+
+  document.getElementById("finish").hidden = true;
+  document.getElementById("finish").disabled = true;
+  document.getElementById("result").textContent = "Score: " + score;
+
+  answered = false;
+
+  const box = document.getElementById("options");
+  box.innerHTML = "";
+
+  item.a.forEach((answer, index) => {
+    const btn = document.createElement("button");
+    btn.className = "option";
+    btn.textContent = String.fromCharCode(65 + index) + ". " + answer;
+    btn.onclick = () => checkAnswer(index, btn);
+    box.appendChild(btn);
+  });
+}
+
+function checkAnswer(index, selected) {
+  if (answered) return;
+
+  answered = true;
+  const item = questions[current];
+  const buttons = document.querySelectorAll(".option");
+
+  buttons.forEach((btn, i) => {
+    btn.disabled = true;
+    if (i === item.correct) btn.classList.add("correct");
+  });
+
+  const isCorrect = index === item.correct;
+
+  if (isCorrect) {
+    score++;
+    document.getElementById("feedback").textContent = "Correct answer!";
+  } else {
+    selected.classList.add("wrong");
+    document.getElementById("feedback").textContent =
+      "Incorrect. Correct answer: " + item.a[item.correct];
+  }
+
+  attempts.push({
+    number: current + 1,
+    question: item.q,
+    choices: [...item.a],
+    selectedIndex: index,
+    correctIndex: item.correct,
+    explanation: item.explain,
+    isCorrect
+  });
+
+  document.getElementById("explanation").textContent =
+    "Explanation: " + item.explain;
+
+  document.getElementById("result").textContent =
+    "Score: " + score + " / " + attempts.length;
+
+  document.getElementById("next").disabled = false;
+
+  const minimum = Math.min(20, questions.length);
+  if (attempts.length >= minimum) {
+    const finish = document.getElementById("finish");
+    finish.hidden = false;
+    finish.disabled = false;
+  }
+}
+
+function nextQuestion() {
+  if (!answered) return;
+
+  if (current >= questions.length - 1) {
+    finishQuiz();
+    return;
+  }
+
+  current++;
+  showQuestion();
+}
+
+function finishQuiz() {
+  const minimum = Math.min(20, questions.length);
+
+  if (attempts.length < minimum) return;
+
+  const total = attempts.length;
+  const percentage = Math.round((score / total) * 100);
+
+  document.getElementById("category").textContent = "Practice Session Results";
+  document.getElementById("progress").textContent =
+    "You completed " + total + " questions.";
+
+  document.getElementById("question").textContent =
+    "Final Score: " + score + " / " + total + " (" + percentage + "%)";
+
+  document.getElementById("options").innerHTML = "";
+  document.getElementById("feedback").textContent =
+    percentage >= 75 ? "Good work! Keep practicing." : "Keep studying. You can improve!";
+  document.getElementById("explanation").textContent = "";
+
+  document.getElementById("result").textContent =
+    "Correct: " + score + " | Incorrect: " + (total - score);
+
+  document.getElementById("next").hidden = true;
+  document.getElementById("finish").hidden = true;
+
+  const review = document.getElementById("review");
+  review.innerHTML = "";
+
+  const heading = document.createElement("h2");
+  heading.textContent = "Review Your Answers";
+  review.appendChild(heading);
+
+  attempts.forEach(item => {
+    const card = document.createElement("div");
+    card.className = "review-item";
+
+    const title = document.createElement("h3");
+    title.textContent = "Question " + item.number + ": " + item.question;
+    card.appendChild(title);
+
+    const selected = document.createElement("p");
+    selected.textContent =
+      "Your answer: " + item.choices[item.selectedIndex];
+    selected.className = item.isCorrect ? "review-correct" : "review-wrong";
+    card.appendChild(selected);
+
+    const correct = document.createElement("p");
+    correct.textContent =
+      "Correct answer: " + item.choices[item.correctIndex];
+    correct.className = "review-correct";
+    card.appendChild(correct);
+
+    const explanation = document.createElement("p");
+    explanation.textContent = "Explanation: " + (item.explanation || "No explanation provided.");
+    card.appendChild(explanation);
+
+    review.appendChild(card);
+  });
+
+  window.scrollTo(0, 0);
+}
+
+function restart() {
+  current = 0;
+  score = 0;
+  attempts = [];
+
+  document.getElementById("review").innerHTML = "";
+  document.getElementById("next").hidden = false;
+  document.getElementById("finish").hidden = true;
+  document.getElementById("finish").disabled = true;
+
+  if (questions.length) {
+    showQuestion();
+  }
+}
+
+loadQuestions();
+
+</script>
+
+
+</body>
+</html>

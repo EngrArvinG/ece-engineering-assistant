@@ -1,0 +1,3889 @@
+[
+  {
+    "question": "The Z-transform of the unit step sequence u[n] is",
+    "choices": [
+      "1/(1-z⁻¹)",
+      "z/(z-1)",
+      "1/(1-z)",
+      "z/(z+1)"
+    ],
+    "answer": 1,
+    "topic": "Signals, Spectra & Signal Processing",
+    "difficulty": "Easy",
+    "tutor": "Z{u[n]} = ∑ z^{-n} from n=0 to ∞ = 1 / (1 - z^{-1}) for |z| > 1, commonly written as z/(z-1)"
+  },
+  {
+    "question": "Time-domain convolution corresponds to",
+    "choices": [
+      "Addition in Z-domain",
+      "Multiplication in Z-domain",
+      "Division in frequency domain",
+      "Subtraction in time domain"
+    ],
+    "answer": 1,
+    "topic": "Signals, Spectra & Signal Processing",
+    "difficulty": "Easy",
+    "tutor": "Convolution in time domain is equivalent to multiplication in the Z-domain or frequency domain."
+  },
+  {
+    "question": "The Nyquist sampling rate for a band-limited signal with maximum frequency fm is",
+    "choices": [
+      "fm",
+      "2fm",
+      "fm/2",
+      "4fm"
+    ],
+    "answer": 1,
+    "topic": "Signals, Spectra & Signal Processing",
+    "difficulty": "Easy",
+    "tutor": "To avoid aliasing, sampling frequency must be at least twice the highest frequency component (2fm)."
+  },
+  {
+    "question": "Cross-correlation of a signal with itself is known as",
+    "choices": [
+      "Autocorrelation",
+      "Convolution",
+      "Fourier transform",
+      "Energy spectral density"
+    ],
+    "answer": 0,
+    "topic": "Signals, Spectra & Signal Processing",
+    "difficulty": "Moderate",
+    "tutor": "Autocorrelation is the cross-correlation of a signal with a delayed version of itself."
+  },
+  {
+    "question": "The region of convergence (ROC) of the Z-transform must",
+    "choices": [
+      "Include the unit circle",
+      "Be a right-sided sequence only",
+      "Always include z=0",
+      "Be an annulus or exterior of a circle"
+    ],
+    "answer": 3,
+    "topic": "Signals, Spectra & Signal Processing",
+    "difficulty": "Moderate",
+    "tutor": "For causal signals, ROC is outside the outermost pole; for anti-causal, inside the innermost pole."
+  },
+  {
+    "question": "In DFT, increasing the number of points N while keeping the sampling rate constant results in",
+    "choices": [
+      "Better frequency resolution",
+      "Higher time resolution",
+      "Reduced aliasing",
+      "Increased spectral leakage"
+    ],
+    "answer": 0,
+    "topic": "Signals, Spectra & Signal Processing",
+    "difficulty": "Moderate",
+    "tutor": "Frequency resolution Δf = fs / N improves as N increases."
+  },
+  {
+    "question": "The convolution of x[n] = {1, 2, 3} and h[n] = {1, 1} yields",
+    "choices": [
+      "{1, 3, 5, 3}",
+      "{1, 3, 5}",
+      "{2, 3, 4}",
+      "{1, 2, 3, 3}"
+    ],
+    "answer": 0,
+    "topic": "Signals, Spectra & Signal Processing",
+    "difficulty": "Difficult",
+    "tutor": "y[n] = x[n] * h[n] = {1*1, 1*1+2*1, 2*1+3*1, 3*1} = {1, 3, 5, 3}"
+  },
+  {
+    "question": "For a linear time-invariant system, the output spectrum Y(ω) equals",
+    "choices": [
+      "X(ω) + H(ω)",
+      "X(ω) × H(ω)",
+      "X(ω) / H(ω)",
+      "H(ω) - X(ω)"
+    ],
+    "answer": 1,
+    "topic": "Signals, Spectra & Signal Processing",
+    "difficulty": "Difficult",
+    "tutor": "In frequency domain, Y(ω) = X(ω) · H(ω), where H(ω) is the frequency response of the system."
+  },
+  {
+    "question": "The Fourier transform of a rectangular pulse in time domain results in",
+    "choices": [
+      "A rectangular spectrum",
+      "A sinc function in frequency domain",
+      "An exponential decay",
+      "A triangular spectrum"
+    ],
+    "answer": 1,
+    "topic": "Signals, Spectra & Signal Processing",
+    "difficulty": "Difficult",
+    "tutor": "The Fourier transform of a rect(t) function is a sinc(f) function (sinc spectrum)."
+  },
+  {
+    "question": "The power spectral density of a signal is defined as the Fourier transform of its",
+    "choices": [
+      "Autocorrelation function",
+      "Cross-correlation function",
+      "Energy spectral density",
+      "Magnitude spectrum"
+    ],
+    "answer": 0,
+    "topic": "Signals, Spectra & Signal Processing",
+    "difficulty": "Difficult",
+    "tutor": "By the Wiener–Khinchin theorem, the power spectral density is the Fourier transform of the autocorrelation function."
+  },
+  {
+    "question": "The inverse Z-transform of X(z) = z / (z - 0.5) for |z| > 0.5 is",
+    "choices": [
+      "(0.5)^n u[n]",
+      "u[n]",
+      "δ[n]",
+      "n(0.5)^n u[n]"
+    ],
+    "answer": 0,
+    "topic": "Signals, Spectra & Signal Processing",
+    "difficulty": "Difficult",
+    "tutor": "This is the Z-transform of a causal geometric sequence: x[n] = (0.5)^n u[n]"
+  },
+  {
+    "question": "A continuous-time signal x(t) is said to be periodic if",
+    "choices": [
+      "x(t) = x(t + T) for all t, T > 0",
+      "x(t) = 0 for |t| > T",
+      "∫|x(t)|² dt < ∞",
+      "x(t) = x(-t)"
+    ],
+    "answer": 0,
+    "topic": "Classification/Characteristics of Signals",
+    "difficulty": "Easy",
+    "tutor": "Periodic signal repeats after period T."
+  },
+  {
+    "question": "An even signal satisfies the condition",
+    "choices": [
+      "x(t) = -x(-t)",
+      "x(t) = x(-t)",
+      "x(t) = x(t+T)",
+      "x(t) = 0"
+    ],
+    "answer": 1,
+    "topic": "Classification/Characteristics of Signals",
+    "difficulty": "Easy",
+    "tutor": "Even signals are symmetric about the vertical axis."
+  },
+  {
+    "question": "An odd signal satisfies the condition",
+    "choices": [
+      "x(t) = x(-t)",
+      "x(t) = -x(-t)",
+      "x(t) = x(t+T)",
+      "x(t) = 1"
+    ],
+    "answer": 1,
+    "topic": "Classification/Characteristics of Signals",
+    "difficulty": "Easy",
+    "tutor": "Odd signals are antisymmetric; x(0)=0."
+  },
+  {
+    "question": "The energy of a continuous-time signal x(t) is defined as",
+    "choices": [
+      "∫|x(t)| dt",
+      "∫|x(t)|² dt",
+      "∫|x(t)|³ dt",
+      "lim_{T→∞} (1/2T)∫|x(t)|² dt"
+    ],
+    "answer": 1,
+    "topic": "Classification/Characteristics of Signals",
+    "difficulty": "Easy",
+    "tutor": "Energy signals have finite energy: E = ∫|x(t)|² dt."
+  },
+  {
+    "question": "The power of a periodic signal is defined as",
+    "choices": [
+      "(1/T)∫|x(t)|² dt over one period",
+      "∫|x(t)|² dt",
+      "∫|x(t)| dt",
+      "lim_{T→∞} ∫|x(t)|² dt"
+    ],
+    "answer": 0,
+    "topic": "Classification/Characteristics of Signals",
+    "difficulty": "Moderate",
+    "tutor": "Power signals have finite average power."
+  },
+  {
+    "question": "A deterministic signal is one that",
+    "choices": [
+      "Cannot be predicted",
+      "Has random behavior",
+      "Can be expressed by a mathematical function",
+      "Has infinite energy"
+    ],
+    "answer": 2,
+    "topic": "Classification/Characteristics of Signals",
+    "difficulty": "Easy",
+    "tutor": "Deterministic signals have no uncertainty."
+  },
+  {
+    "question": "A random signal is one that",
+    "choices": [
+      "Is periodic",
+      "Can be expressed exactly by math",
+      "Has probabilistic description",
+      "Has finite energy"
+    ],
+    "answer": 2,
+    "topic": "Classification/Characteristics of Signals",
+    "difficulty": "Easy",
+    "tutor": "Random signals are characterized by statistical properties."
+  },
+  {
+    "question": "The unit step function u(t) is defined as",
+    "choices": [
+      "1 for t>0, 0 for t<0",
+      "1 for t≥0, 0 for t<0",
+      "δ(t)",
+      "0 for all t"
+    ],
+    "answer": 1,
+    "topic": "Classification/Characteristics of Signals",
+    "difficulty": "Easy",
+    "tutor": "u(t) = 1 for t ≥ 0, 0 otherwise."
+  },
+  {
+    "question": "The unit impulse function δ(t) has the property",
+    "choices": [
+      "∫δ(t) dt = 1",
+      "∫δ(t) dt = 0",
+      "δ(t) = 1 for all t",
+      "δ(t) = u(t)"
+    ],
+    "answer": 0,
+    "topic": "Classification/Characteristics of Signals",
+    "difficulty": "Moderate",
+    "tutor": "Dirac delta has unit area."
+  },
+  {
+    "question": "The sifting property of δ(t) states that ∫x(t)δ(t-t₀) dt =",
+    "choices": [
+      "x(t₀)",
+      "0",
+      "x(0)",
+      "∞"
+    ],
+    "answer": 0,
+    "topic": "Classification/Characteristics of Signals",
+    "difficulty": "Difficult",
+    "tutor": "Delta function samples x(t) at t = t₀."
+  },
+  {
+    "question": "Nyquist sampling theorem states that the sampling frequency must be at least",
+    "choices": [
+      "Twice the highest frequency component",
+      "Equal to the highest frequency",
+      "Half the highest frequency",
+      "Four times the highest frequency"
+    ],
+    "answer": 0,
+    "topic": "Sampling Theorem and Aliasing",
+    "difficulty": "Easy",
+    "tutor": "fs ≥ 2fmax to avoid aliasing."
+  },
+  {
+    "question": "The Nyquist rate for a signal with bandwidth 5 kHz is",
+    "choices": [
+      "5 kHz",
+      "10 kHz",
+      "15 kHz",
+      "20 kHz"
+    ],
+    "answer": 1,
+    "topic": "Sampling Theorem and Aliasing",
+    "difficulty": "Easy",
+    "tutor": "Nyquist rate = 2 × bandwidth = 10 kHz."
+  },
+  {
+    "question": "Aliasing occurs when",
+    "choices": [
+      "fs > 2fmax",
+      "fs = 2fmax",
+      "fs < 2fmax",
+      "fs = fmax"
+    ],
+    "answer": 2,
+    "topic": "Sampling Theorem and Aliasing",
+    "difficulty": "Easy",
+    "tutor": "Undersampling causes high-frequency components to fold back."
+  },
+  {
+    "question": "A signal x(t) = cos(2π×100t) is sampled at 150 Hz. The aliased frequency is",
+    "choices": [
+      "100 Hz",
+      "50 Hz",
+      "150 Hz",
+      "200 Hz"
+    ],
+    "answer": 1,
+    "topic": "Sampling Theorem and Aliasing",
+    "difficulty": "Difficult",
+    "tutor": "f_alias = |f - kfs|; 100 - 150 = -50 → 50 Hz."
+  },
+  {
+    "question": "The anti-aliasing filter is a",
+    "choices": [
+      "Low-pass filter before sampling",
+      "High-pass filter after sampling",
+      "Band-pass filter",
+      "Notch filter"
+    ],
+    "answer": 0,
+    "topic": "Sampling Theorem and Aliasing",
+    "difficulty": "Easy",
+    "tutor": "Anti-aliasing filter limits signal bandwidth before sampling."
+  },
+  {
+    "question": "A signal is sampled at 200 Hz. The maximum frequency that can be reconstructed without aliasing is",
+    "choices": [
+      "200 Hz",
+      "100 Hz",
+      "400 Hz",
+      "50 Hz"
+    ],
+    "answer": 1,
+    "topic": "Sampling Theorem and Aliasing",
+    "difficulty": "Easy",
+    "tutor": "fmax = fs/2 = 100 Hz."
+  },
+  {
+    "question": "The reconstruction filter after DAC is a",
+    "choices": [
+      "Low-pass filter",
+      "High-pass filter",
+      "Band-stop filter",
+      "All-pass filter"
+    ],
+    "answer": 0,
+    "topic": "Sampling Theorem and Aliasing",
+    "difficulty": "Easy",
+    "tutor": "Reconstruction filter smoothes the staircase output."
+  },
+  {
+    "question": "A signal x(t) = sinc²(100t) has bandwidth approximately",
+    "choices": [
+      "50 Hz",
+      "100 Hz",
+      "200 Hz",
+      "400 Hz"
+    ],
+    "answer": 1,
+    "topic": "Sampling Theorem and Aliasing",
+    "difficulty": "Difficult",
+    "tutor": "sinc²(100t) has main lobe width 200 rad/s → 100 Hz bandwidth."
+  },
+  {
+    "question": "The Nyquist interval for a signal with maximum frequency fm is",
+    "choices": [
+      "1/fm",
+      "1/(2fm)",
+      "2/fm",
+      "fm/2"
+    ],
+    "answer": 1,
+    "topic": "Sampling Theorem and Aliasing",
+    "difficulty": "Moderate",
+    "tutor": "Nyquist interval = 1/(2fm) seconds."
+  },
+  {
+    "question": "Ideal sampling uses",
+    "choices": [
+      "Impulse train multiplication",
+      "Zero-order hold",
+      "First-order hold",
+      "Sample and hold"
+    ],
+    "answer": 0,
+    "topic": "Sampling Theorem and Aliasing",
+    "difficulty": "Moderate",
+    "tutor": "Ideal sampling: xs(t) = x(t) × Σδ(t-nTs)."
+  },
+  {
+    "question": "A difference equation describes",
+    "choices": [
+      "Continuous-time systems",
+      "Discrete-time systems",
+      "Analog filters",
+      "Nonlinear systems only"
+    ],
+    "answer": 1,
+    "topic": "Difference Equations for FIR/IIR Filters",
+    "difficulty": "Easy",
+    "tutor": "Difference equations relate input and output sequences."
+  },
+  {
+    "question": "An FIR filter has",
+    "choices": [
+      "Infinite impulse response",
+      "Finite impulse response",
+      "Feedback",
+      "Poles outside unit circle"
+    ],
+    "answer": 1,
+    "topic": "Difference Equations for FIR/IIR Filters",
+    "difficulty": "Easy",
+    "tutor": "FIR output depends only on past inputs (no feedback)."
+  },
+  {
+    "question": "An IIR filter has",
+    "choices": [
+      "Finite impulse response",
+      "Infinite impulse response",
+      "No feedback",
+      "Only zeros"
+    ],
+    "answer": 1,
+    "topic": "Difference Equations for FIR/IIR Filters",
+    "difficulty": "Easy",
+    "tutor": "IIR has feedback, impulse response decays but never reaches zero."
+  },
+  {
+    "question": "A first-order IIR filter has difference equation y[n] = b₀x[n] + b₁x[n-1] - a₁y[n-1]. This filter has",
+    "choices": [
+      "One pole",
+      "Two poles",
+      "One zero",
+      "Two zeros"
+    ],
+    "answer": 0,
+    "topic": "Difference Equations for FIR/IIR Filters",
+    "difficulty": "Moderate",
+    "tutor": "Denominator order 1 → one pole."
+  },
+  {
+    "question": "The impulse response of an FIR filter is",
+    "choices": [
+      "Same as filter coefficients",
+      "Infinite length",
+      "Constant",
+      "Zero"
+    ],
+    "answer": 0,
+    "topic": "Difference Equations for FIR/IIR Filters",
+    "difficulty": "Moderate",
+    "tutor": "h[n] = b_n for FIR."
+  },
+  {
+    "question": "A moving average filter is an example of",
+    "choices": [
+      "IIR filter",
+      "FIR filter",
+      "Nonlinear filter",
+      "Adaptive filter"
+    ],
+    "answer": 1,
+    "topic": "Difference Equations for FIR/IIR Filters",
+    "difficulty": "Easy",
+    "tutor": "Moving average has finite impulse response."
+  },
+  {
+    "question": "The order of a difference equation is determined by",
+    "choices": [
+      "Number of input terms",
+      "Number of output terms",
+      "Maximum delay of input or output",
+      "Number of coefficients"
+    ],
+    "answer": 2,
+    "topic": "Difference Equations for FIR/IIR Filters",
+    "difficulty": "Difficult",
+    "tutor": "Order = max(N, M) where N and M are past output/input delays."
+  },
+  {
+    "question": "A filter is stable if all poles are",
+    "choices": [
+      "Inside the unit circle",
+      "Outside the unit circle",
+      "On the unit circle",
+      "At zero"
+    ],
+    "answer": 0,
+    "topic": "Difference Equations for FIR/IIR Filters",
+    "difficulty": "Moderate",
+    "tutor": "For discrete-time, stability requires |poles| < 1."
+  },
+  {
+    "question": "An FIR filter is always stable because",
+    "choices": [
+      "It has no poles",
+      "Its poles are at zero",
+      "Its poles are inside unit circle",
+      "Both A and B"
+    ],
+    "answer": 3,
+    "topic": "Difference Equations for FIR/IIR Filters",
+    "difficulty": "Difficult",
+    "tutor": "FIR has poles only at z=0 (inside unit circle)."
+  },
+  {
+    "question": "The convolution sum y[n] = x[n] * h[n] is defined as",
+    "choices": [
+      "Σ x[k] h[n-k]",
+      "Σ x[k] h[k]",
+      "Σ x[n-k] h[n-k]",
+      "Σ x[n] h[n]"
+    ],
+    "answer": 0,
+    "topic": "Convolution/Correlation/Z-Transforms",
+    "difficulty": "Easy",
+    "tutor": "Convolution is commutative and associative."
+  },
+  {
+    "question": "The correlation of two sequences is useful for",
+    "choices": [
+      "Detecting similarity",
+      "Filtering",
+      "Modulation",
+      "Amplification"
+    ],
+    "answer": 0,
+    "topic": "Convolution/Correlation/Z-Transforms",
+    "difficulty": "Easy",
+    "tutor": "Cross-correlation measures similarity between signals."
+  },
+  {
+    "question": "The Z-transform of x[n] = δ[n] is",
+    "choices": [
+      "1",
+      "z",
+      "z⁻¹",
+      "0"
+    ],
+    "answer": 0,
+    "topic": "Convolution/Correlation/Z-Transforms",
+    "difficulty": "Easy",
+    "tutor": "Z{δ[n]} = 1, ROC entire z-plane."
+  },
+  {
+    "question": "The Z-transform of x[n] = u[n] (unit step) is",
+    "choices": [
+      "1/(1-z⁻¹)",
+      "z/(z-1)",
+      "1/(1-z)",
+      "Both A and B"
+    ],
+    "answer": 3,
+    "topic": "Convolution/Correlation/Z-Transforms",
+    "difficulty": "Moderate",
+    "tutor": "U(z) = 1/(1-z⁻¹) = z/(z-1), ROC |z|>1."
+  },
+  {
+    "question": "The region of convergence (ROC) of a right-sided sequence is",
+    "choices": [
+      "|z| > r",
+      "|z| < r",
+      "r1 < |z| < r2",
+      "Entire plane"
+    ],
+    "answer": 0,
+    "topic": "Convolution/Correlation/Z-Transforms",
+    "difficulty": "Moderate",
+    "tutor": "Right-sided sequences have ROC outside a circle."
+  },
+  {
+    "question": "The Fourier transform of a discrete-time signal is periodic with period",
+    "choices": [
+      "2π",
+      "π",
+      "π/2",
+      "4π"
+    ],
+    "answer": 0,
+    "topic": "Convolution/Correlation/Z-Transforms",
+    "difficulty": "Moderate",
+    "tutor": "DTFT is periodic with period 2π."
+  },
+  {
+    "question": "A low-pass filter passes",
+    "choices": [
+      "High frequencies",
+      "Low frequencies",
+      "All frequencies",
+      "No frequencies"
+    ],
+    "answer": 1,
+    "topic": "Filtering",
+    "difficulty": "Easy",
+    "tutor": "LPF attenuates signals above cutoff frequency."
+  },
+  {
+    "question": "A high-pass filter passes",
+    "choices": [
+      "Low frequencies",
+      "High frequencies",
+      "Mid frequencies",
+      "All frequencies"
+    ],
+    "answer": 1,
+    "topic": "Filtering",
+    "difficulty": "Easy",
+    "tutor": "HPF attenuates signals below cutoff frequency."
+  },
+  {
+    "question": "A band-pass filter passes",
+    "choices": [
+      "Frequencies below cutoff",
+      "Frequencies above cutoff",
+      "A range between two cutoffs",
+      "Only DC"
+    ],
+    "answer": 2,
+    "topic": "Filtering",
+    "difficulty": "Easy",
+    "tutor": "BPF passes frequencies between fL and fH."
+  },
+  {
+    "question": "The poles of a system function H(z) determine",
+    "choices": [
+      "Stability and transient response",
+      "Steady-state gain only",
+      "Phase response only",
+      "Zero location"
+    ],
+    "answer": 0,
+    "topic": "Convolution/Correlation/Z-Transforms",
+    "difficulty": "Difficult",
+    "tutor": "Poles affect system stability and mode decay rates."
+  },
+  {
+    "question": "The zeros of a system function H(z) determine",
+    "choices": [
+      "Stability only",
+      "Frequencies where output is zero",
+      "Bandwidth only",
+      "Phase only"
+    ],
+    "answer": 1,
+    "topic": "Convolution/Correlation/Z-Transforms",
+    "difficulty": "Difficult",
+    "tutor": "Zeros cause nulls in frequency response."
+  },
+  {
+    "question": "The basic block of a communication system that converts message signal to electrical form is the",
+    "choices": [
+      "Transmitter",
+      "Receiver",
+      "Transducer",
+      "Channel"
+    ],
+    "answer": 2,
+    "topic": "Introduction to Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "Transducer converts physical quantity to electrical signal."
+  },
+  {
+    "question": "The purpose of modulation is to",
+    "choices": [
+      "Reduce noise",
+      "Increase bandwidth",
+      "Shift baseband signal to higher frequency for efficient transmission",
+      "Amplify signal"
+    ],
+    "answer": 2,
+    "topic": "Introduction to Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "Modulation enables antenna radiation and multiplexing."
+  },
+  {
+    "question": "The communication channel is the",
+    "choices": [
+      "Source of information",
+      "Path between transmitter and receiver",
+      "Device that decodes signal",
+      "Modulator"
+    ],
+    "answer": 1,
+    "topic": "Introduction to Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "Channel may be wire, optical fiber, or free space."
+  },
+  {
+    "question": "Demodulation is the process of",
+    "choices": [
+      "Converting baseband to passband",
+      "Extracting the original message from the modulated carrier",
+      "Adding noise",
+      "Filtering high frequencies"
+    ],
+    "answer": 1,
+    "topic": "Introduction to Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "Demodulation recovers the information signal."
+  },
+  {
+    "question": "A simplex communication system allows",
+    "choices": [
+      "Two-way simultaneous communication",
+      "One-way communication only",
+      "Two-way but not simultaneous",
+      "Multiple access"
+    ],
+    "answer": 1,
+    "topic": "Introduction to Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "Simplex: e.g., radio broadcast."
+  },
+  {
+    "question": "A half-duplex system allows",
+    "choices": [
+      "One-way only",
+      "Two-way but one direction at a time",
+      "Two-way simultaneous",
+      "Multipoint only"
+    ],
+    "answer": 1,
+    "topic": "Introduction to Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "Half-duplex: e.g., walkie-talkie."
+  },
+  {
+    "question": "A full-duplex system allows",
+    "choices": [
+      "One-way only",
+      "Two-way but one at a time",
+      "Two-way simultaneous",
+      "No communication"
+    ],
+    "answer": 2,
+    "topic": "Introduction to Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "Full-duplex: e.g., telephone."
+  },
+  {
+    "question": "Baseband transmission refers to",
+    "choices": [
+      "Transmission without modulation",
+      "Transmission with carrier",
+      "Digital transmission only",
+      "Optical transmission"
+    ],
+    "answer": 0,
+    "topic": "Introduction to Communications Systems",
+    "difficulty": "Moderate",
+    "tutor": "Baseband signals are directly transmitted."
+  },
+  {
+    "question": "Passband transmission uses",
+    "choices": [
+      "No carrier",
+      "A carrier to shift frequency spectrum",
+      "Only digital signals",
+      "Only analog signals"
+    ],
+    "answer": 1,
+    "topic": "Introduction to Communications Systems",
+    "difficulty": "Moderate",
+    "tutor": "Passband modulation shifts signal to higher frequency."
+  },
+  {
+    "question": "The electromagnetic spectrum for wireless communications includes",
+    "choices": [
+      "Only audio frequencies",
+      "Radio frequencies, microwaves, and optical frequencies",
+      "Only power line frequencies",
+      "Only DC"
+    ],
+    "answer": 1,
+    "topic": "Introduction to Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "RF, microwave, and light waves carry information."
+  },
+  {
+    "question": "Thermal noise is also known as",
+    "choices": [
+      "Shot noise",
+      "Johnson-Nyquist noise",
+      "Flicker noise",
+      "Impulse noise"
+    ],
+    "answer": 1,
+    "topic": "Noise",
+    "difficulty": "Moderate",
+    "tutor": "Thermal noise is caused by random electron motion."
+  },
+  {
+    "question": "Shot noise occurs in",
+    "choices": [
+      "Resistors",
+      "Semiconductor devices due to discrete charge carriers",
+      "Inductors",
+      "Capacitors"
+    ],
+    "answer": 1,
+    "topic": "Noise",
+    "difficulty": "Moderate",
+    "tutor": "Shot noise is associated with current flow across junctions."
+  },
+  {
+    "question": "Flicker noise (1/f noise) is dominant at",
+    "choices": [
+      "High frequencies",
+      "Low frequencies",
+      "Mid frequencies",
+      "All frequencies"
+    ],
+    "answer": 1,
+    "topic": "Noise",
+    "difficulty": "Moderate",
+    "tutor": "1/f noise decreases with increasing frequency."
+  },
+  {
+    "question": "The noise figure (NF) of an amplifier is defined as",
+    "choices": [
+      "(SNR_in)/(SNR_out)",
+      "(SNR_out)/(SNR_in)",
+      "10 log(SNR_in/SNR_out)",
+      "Both A and C"
+    ],
+    "answer": 3,
+    "topic": "Noise",
+    "difficulty": "Difficult",
+    "tutor": "NF = SNR_in / SNR_out (linear) or dB = 10 log(SNR_in/SNR_out)."
+  },
+  {
+    "question": "The equivalent noise temperature Te is related to noise figure F by",
+    "choices": [
+      "Te = T₀(F - 1)",
+      "Te = T₀F",
+      "Te = T₀/(F-1)",
+      "Te = 290(F-1)"
+    ],
+    "answer": 0,
+    "topic": "Noise",
+    "difficulty": "Difficult",
+    "tutor": "T₀ = 290 K, Te = T₀(F - 1)."
+  },
+  {
+    "question": "White noise has a power spectral density that is",
+    "choices": [
+      "Constant with frequency",
+      "Proportional to 1/f",
+      "Proportional to f²",
+      "Proportional to 1/f²"
+    ],
+    "answer": 0,
+    "topic": "Noise",
+    "difficulty": "Easy",
+    "tutor": "White noise has flat PSD (N₀/2 W/Hz)."
+  },
+  {
+    "question": "Signal-to-noise ratio (SNR) is defined as",
+    "choices": [
+      "Signal power / Noise power",
+      "Noise power / Signal power",
+      "Signal voltage / Noise voltage",
+      "Noise voltage / Signal voltage"
+    ],
+    "answer": 0,
+    "topic": "Noise",
+    "difficulty": "Easy",
+    "tutor": "Higher SNR means better signal quality."
+  },
+  {
+    "question": "The Friis formula for noise figure of cascaded stages is",
+    "choices": [
+      "F_total = F1 + (F2-1)/G1 + (F3-1)/(G1G2) + ...",
+      "F_total = F1 × F2 × F3",
+      "F_total = F1 + F2 + F3",
+      "F_total = (F1+F2)/G1"
+    ],
+    "answer": 0,
+    "topic": "Noise",
+    "difficulty": "Difficult",
+    "tutor": "First stage gain dominates overall noise figure."
+  },
+  {
+    "question": "Carrier-to-noise ratio (CNR) is commonly used in",
+    "choices": [
+      "Baseband systems",
+      "RF and analog modulation systems",
+      "Digital systems only",
+      "Optical systems only"
+    ],
+    "answer": 1,
+    "topic": "Noise",
+    "difficulty": "Moderate",
+    "tutor": "CNR measures carrier power relative to noise power."
+  },
+  {
+    "question": "The noise bandwidth is usually",
+    "choices": [
+      "Equal to 3 dB bandwidth",
+      "Slightly wider than 3 dB bandwidth",
+      "Much narrower",
+      "Unrelated"
+    ],
+    "answer": 1,
+    "topic": "Noise",
+    "difficulty": "Difficult",
+    "tutor": "Noise bandwidth = (1/|H(f)|²) ∫ |H(f)|² df."
+  },
+  {
+    "question": "AM stands for",
+    "choices": [
+      "Amplitude Modulation",
+      "Angle Modulation",
+      "Amplitude Multiplexing",
+      "Asynchronous Modulation"
+    ],
+    "answer": 0,
+    "topic": "AM/SSB/FM",
+    "difficulty": "Easy",
+    "tutor": "AM varies carrier amplitude with message signal."
+  },
+  {
+    "question": "The modulation index m for AM must be ≤ 1 to avoid",
+    "choices": [
+      "Overmodulation and carrier distortion",
+      "Low power",
+      "High bandwidth",
+      "Noise"
+    ],
+    "answer": 0,
+    "topic": "AM/SSB/FM",
+    "difficulty": "Moderate",
+    "tutor": "m > 1 causes carrier phase reversal and distortion."
+  },
+  {
+    "question": "The bandwidth of an AM signal with message frequency fm is",
+    "choices": [
+      "fm",
+      "2fm",
+      "fm/2",
+      "4fm"
+    ],
+    "answer": 1,
+    "topic": "AM/SSB/FM",
+    "difficulty": "Easy",
+    "tutor": "AM BW = 2 × highest modulating frequency."
+  },
+  {
+    "question": "SSB (Single Sideband) modulation has bandwidth",
+    "choices": [
+      "Same as AM",
+      "Half of AM",
+      "Twice AM",
+      "4 times AM"
+    ],
+    "answer": 1,
+    "topic": "AM/SSB/FM",
+    "difficulty": "Moderate",
+    "tutor": "SSB BW = fm (single sideband only)."
+  },
+  {
+    "question": "The advantage of SSB over AM is",
+    "choices": [
+      "Greater bandwidth",
+      "Better power efficiency and bandwidth conservation",
+      "Simpler demodulation",
+      "Higher carrier power"
+    ],
+    "answer": 1,
+    "topic": "AM/SSB/FM",
+    "difficulty": "Moderate",
+    "tutor": "SSB uses less power and bandwidth."
+  },
+  {
+    "question": "FM (Frequency Modulation) varies the",
+    "choices": [
+      "Amplitude of carrier",
+      "Frequency of carrier",
+      "Phase of carrier",
+      "Both B and C"
+    ],
+    "answer": 1,
+    "topic": "AM/SSB/FM",
+    "difficulty": "Easy",
+    "tutor": "FM changes carrier frequency proportionally to message."
+  },
+  {
+    "question": "The modulation index β for FM is given by",
+    "choices": [
+      "Δf / fm",
+      "fm / Δf",
+      "Am/Ac",
+      "Kf Am / fm"
+    ],
+    "answer": 0,
+    "topic": "AM/SSB/FM",
+    "difficulty": "Difficult",
+    "tutor": "β = frequency deviation / modulating frequency."
+  },
+  {
+    "question": "Carson's rule for FM bandwidth is approximately",
+    "choices": [
+      "2(Δf + fm)",
+      "2Δf",
+      "2fm",
+      "Δf + fm"
+    ],
+    "answer": 0,
+    "topic": "AM/SSB/FM",
+    "difficulty": "Difficult",
+    "tutor": "BW = 2(Δf + fm) for FM."
+  },
+  {
+    "question": "Pre-emphasis and de-emphasis in FM are used to",
+    "choices": [
+      "Reduce high-frequency noise",
+      "Increase bandwidth",
+      "Reduce power",
+      "Increase modulation index"
+    ],
+    "answer": 0,
+    "topic": "AM/SSB/FM",
+    "difficulty": "Difficult",
+    "tutor": "Pre-emphasis boosts high frequencies before transmission, de-emphasis attenuates noise after."
+  },
+  {
+    "question": "Phase modulation (PM) varies the",
+    "choices": [
+      "Amplitude",
+      "Frequency",
+      "Phase of carrier",
+      "Both A and B"
+    ],
+    "answer": 2,
+    "topic": "AM/SSB/FM",
+    "difficulty": "Easy",
+    "tutor": "PM changes carrier phase proportionally to message."
+  },
+  {
+    "question": "A superheterodyne receiver uses",
+    "choices": [
+      "Direct conversion",
+      "Intermediate frequency (IF) for better selectivity",
+      "No mixer",
+      "Only RF amplifier"
+    ],
+    "answer": 1,
+    "topic": "Radio Receivers",
+    "difficulty": "Moderate",
+    "tutor": "IF is fixed and allows high gain and selectivity."
+  },
+  {
+    "question": "The local oscillator frequency in a superheterodyne receiver is",
+    "choices": [
+      "Equal to RF",
+      "Higher or lower than RF by IF",
+      "Equal to IF",
+      "Same as image frequency"
+    ],
+    "answer": 1,
+    "topic": "Radio Receivers",
+    "difficulty": "Moderate",
+    "tutor": "f_LO = f_RF ± f_IF."
+  },
+  {
+    "question": "Image frequency is",
+    "choices": [
+      "f_RF + 2f_IF",
+      "f_RF - 2f_IF",
+      "f_LO ± f_IF",
+      "Both A and B"
+    ],
+    "answer": 3,
+    "topic": "Radio Receivers",
+    "difficulty": "Difficult",
+    "tutor": "Image frequency also converts to IF, causing interference."
+  },
+  {
+    "question": "The RF amplifier in a receiver mainly provides",
+    "choices": [
+      "High gain at IF",
+      "Sensitivity and image rejection",
+      "Demodulation",
+      "Audio output"
+    ],
+    "answer": 1,
+    "topic": "Radio Receivers",
+    "difficulty": "Moderate",
+    "tutor": "RF amp boosts weak signals and rejects images."
+  },
+  {
+    "question": "The mixer stage in a receiver",
+    "choices": [
+      "Amplifies RF",
+      "Converts RF to IF",
+      "Demodulates signal",
+      "Filters audio"
+    ],
+    "answer": 1,
+    "topic": "Radio Receivers",
+    "difficulty": "Easy",
+    "tutor": "Mixer multiplies RF with LO to produce sum/difference frequencies."
+  },
+  {
+    "question": "Automatic Gain Control (AGC) maintains",
+    "choices": [
+      "Constant output audio level",
+      "Constant RF input",
+      "Constant LO frequency",
+      "Constant IF gain"
+    ],
+    "answer": 0,
+    "topic": "Radio Receivers",
+    "difficulty": "Moderate",
+    "tutor": "AGC varies gain inversely with signal strength."
+  },
+  {
+    "question": "Double conversion uses",
+    "choices": [
+      "One IF",
+      "Two IF stages",
+      "No IF",
+      "Three mixers"
+    ],
+    "answer": 1,
+    "topic": "Radio Receivers",
+    "difficulty": "Difficult",
+    "tutor": "Double conversion improves image rejection."
+  },
+  {
+    "question": "A crystal filter provides",
+    "choices": [
+      "Very wide bandwidth",
+      "Very narrow and stable bandwidth",
+      "Low cost",
+      "High distortion"
+    ],
+    "answer": 1,
+    "topic": "Radio Receivers",
+    "difficulty": "Moderate",
+    "tutor": "Crystal filters have high Q and sharp skirts."
+  },
+  {
+    "question": "Squelch circuit mutes audio when",
+    "choices": [
+      "Signal is strong",
+      "Signal is weak or absent",
+      "AGC is active",
+      "IF is high"
+    ],
+    "answer": 1,
+    "topic": "Radio Receivers",
+    "difficulty": "Moderate",
+    "tutor": "Squelch eliminates background noise during no transmission."
+  },
+  {
+    "question": "Pulse Code Modulation (PCM) involves",
+    "choices": [
+      "Sampling, quantizing, encoding",
+      "Only sampling",
+      "Only quantizing",
+      "Only encoding"
+    ],
+    "answer": 0,
+    "topic": "Pulse Modulation/Digital Modulation",
+    "difficulty": "Easy",
+    "tutor": "PCM converts analog signal to digital bitstream."
+  },
+  {
+    "question": "Quantization error in PCM is",
+    "choices": [
+      "Dependent on sampling rate",
+      "Difference between analog value and quantized level",
+      "Eliminated by filtering",
+      "Constant"
+    ],
+    "answer": 1,
+    "topic": "Pulse Modulation/Digital Modulation",
+    "difficulty": "Moderate",
+    "tutor": "Quantization noise is inherent in ADC process."
+  },
+  {
+    "question": "The number of quantization levels for n-bit PCM is",
+    "choices": [
+      "2^n",
+      "n^2",
+      "2n",
+      "n/2"
+    ],
+    "answer": 0,
+    "topic": "Pulse Modulation/Digital Modulation",
+    "difficulty": "Easy",
+    "tutor": "L = 2^n."
+  },
+  {
+    "question": "ASK (Amplitude Shift Keying) varies",
+    "choices": [
+      "Frequency of carrier",
+      "Amplitude of carrier",
+      "Phase of carrier",
+      "Both B and C"
+    ],
+    "answer": 1,
+    "topic": "Pulse Modulation/Digital Modulation",
+    "difficulty": "Easy",
+    "tutor": "ASK is digital counterpart of AM."
+  },
+  {
+    "question": "FSK (Frequency Shift Keying) varies",
+    "choices": [
+      "Amplitude",
+      "Frequency",
+      "Phase",
+      "Pulse width"
+    ],
+    "answer": 1,
+    "topic": "Pulse Modulation/Digital Modulation",
+    "difficulty": "Easy",
+    "tutor": "FSK uses two frequencies for binary 0 and 1."
+  },
+  {
+    "question": "PSK (Phase Shift Keying) varies",
+    "choices": [
+      "Amplitude",
+      "Frequency",
+      "Phase",
+      "Pulse height"
+    ],
+    "answer": 2,
+    "topic": "Pulse Modulation/Digital Modulation",
+    "difficulty": "Easy",
+    "tutor": "PSK changes carrier phase."
+  },
+  {
+    "question": "Quadrature Amplitude Modulation (QAM) combines",
+    "choices": [
+      "ASK and PSK",
+      "FSK and PSK",
+      "ASK and FSK",
+      "PAM and PWM"
+    ],
+    "answer": 0,
+    "topic": "Pulse Modulation/Digital Modulation",
+    "difficulty": "Difficult",
+    "tutor": "QAM modulates both in-phase and quadrature carriers."
+  },
+  {
+    "question": "In QPSK, each symbol represents",
+    "choices": [
+      "1 bit",
+      "2 bits",
+      "3 bits",
+      "4 bits"
+    ],
+    "answer": 1,
+    "topic": "Pulse Modulation/Digital Modulation",
+    "difficulty": "Moderate",
+    "tutor": "QPSK: 4 phases, 2 bits per symbol."
+  },
+  {
+    "question": "Broadband communications refers to",
+    "choices": [
+      "Narrow bandwidth",
+      "Wide bandwidth supporting multiple channels",
+      "Single channel only",
+      "Low data rate"
+    ],
+    "answer": 1,
+    "topic": "Broadband Comm",
+    "difficulty": "Easy",
+    "tutor": "Broadband enables high-speed internet and multimedia."
+  },
+  {
+    "question": "OFDM (Orthogonal Frequency Division Multiplexing) is used in",
+    "choices": [
+      "AM radio",
+      "WiFi and 4G/5G",
+      "Analog TV",
+      "FM radio"
+    ],
+    "answer": 1,
+    "topic": "Broadband Comm",
+    "difficulty": "Difficult",
+    "tutor": "OFDM uses multiple orthogonal subcarriers."
+  },
+  {
+    "question": "Spread spectrum techniques include",
+    "choices": [
+      "FHSS and DSSS",
+      "AM and FM",
+      "ASK and FSK",
+      "PCM and DPCM"
+    ],
+    "answer": 0,
+    "topic": "Broadband Comm",
+    "difficulty": "Difficult",
+    "tutor": "Spread spectrum spreads signal over wider bandwidth."
+  },
+  {
+    "question": "The primary advantage of digital communication over analog is",
+    "choices": [
+      "Immunity to noise and interference",
+      "Lower bandwidth",
+      "Simple modulation",
+      "No need for synchronization"
+    ],
+    "answer": 0,
+    "topic": "Intro to Digital Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "Digital signals can be regenerated, eliminating noise accumulation."
+  },
+  {
+    "question": "In a digital communication system, the source encoder",
+    "choices": [
+      "Adds redundancy for error correction",
+      "Converts analog to digital and compresses data",
+      "Modulates the carrier",
+      "Detects errors"
+    ],
+    "answer": 1,
+    "topic": "Intro to Digital Communications Systems",
+    "difficulty": "Moderate",
+    "tutor": "Source coding removes redundancy for efficient transmission."
+  },
+  {
+    "question": "The channel encoder in a digital system",
+    "choices": [
+      "Compresses data",
+      "Adds error-correcting bits",
+      "Modulates signal",
+      "Demodulates signal"
+    ],
+    "answer": 1,
+    "topic": "Intro to Digital Communications Systems",
+    "difficulty": "Moderate",
+    "tutor": "Channel coding adds redundancy to combat channel errors."
+  },
+  {
+    "question": "Bit error rate (BER) is a measure of",
+    "choices": [
+      "Transmission speed",
+      "Number of bit errors per total bits transmitted",
+      "Signal power",
+      "Noise figure"
+    ],
+    "answer": 1,
+    "topic": "Intro to Digital Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "BER = (number of errors) / (total bits)."
+  },
+  {
+    "question": "Regenerative repeaters are used in digital systems to",
+    "choices": [
+      "Amplify noise",
+      "Restore signal shape and remove noise",
+      "Reduce bandwidth",
+      "Increase power"
+    ],
+    "answer": 1,
+    "topic": "Intro to Digital Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "Repeaters detect and regenerate clean digital pulses."
+  },
+  {
+    "question": "Synchronization in digital communication is needed for",
+    "choices": [
+      "Proper sampling and detection of bits",
+      "Power saving",
+      "Bandwidth reduction",
+      "Noise filtering"
+    ],
+    "answer": 0,
+    "topic": "Intro to Digital Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "Bit and frame synchronization align receiver timing."
+  },
+  {
+    "question": "A baseband digital signal is transmitted",
+    "choices": [
+      "Without modulation",
+      "With carrier modulation",
+      "Only over optical fiber",
+      "Only over satellite"
+    ],
+    "answer": 0,
+    "topic": "Intro to Digital Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "Baseband uses no carrier, e.g., Ethernet over twisted pair."
+  },
+  {
+    "question": "Passband digital transmission uses",
+    "choices": [
+      "Modulation to shift spectrum to higher frequencies",
+      "No modulation",
+      "Only ASK",
+      "Only FSK"
+    ],
+    "answer": 0,
+    "topic": "Intro to Digital Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "Passband allows wireless and frequency-division multiplexing."
+  },
+  {
+    "question": "The basic digital modulation techniques include",
+    "choices": [
+      "ASK, FSK, PSK",
+      "AM, FM, PM",
+      "PAM, PWM, PPM",
+      "FDM, TDM, CDM"
+    ],
+    "answer": 0,
+    "topic": "Intro to Digital Communications Systems",
+    "difficulty": "Easy",
+    "tutor": "ASK, FSK, PSK are digital counterparts of AM, FM, PM."
+  },
+  {
+    "question": "Eye pattern is used to evaluate",
+    "choices": [
+      "Signal quality and noise margin",
+      "Channel coding",
+      "Source coding",
+      "Encryption"
+    ],
+    "answer": 0,
+    "topic": "Intro to Digital Communications Systems",
+    "difficulty": "Difficult",
+    "tutor": "Eye opening indicates timing jitter and noise margin."
+  },
+  {
+    "question": "PAM (Pulse Amplitude Modulation) varies the",
+    "choices": [
+      "Pulse width",
+      "Pulse amplitude",
+      "Pulse position",
+      "Pulse frequency"
+    ],
+    "answer": 1,
+    "topic": "Digital Transmission/PAM/PWM/PPM/PCM",
+    "difficulty": "Easy",
+    "tutor": "PAM encodes information in amplitude of pulses."
+  },
+  {
+    "question": "PWM (Pulse Width Modulation) varies the",
+    "choices": [
+      "Pulse amplitude",
+      "Pulse width (duty cycle)",
+      "Pulse position",
+      "Pulse frequency"
+    ],
+    "answer": 1,
+    "topic": "Digital Transmission/PAM/PWM/PPM/PCM",
+    "difficulty": "Easy",
+    "tutor": "PWM is commonly used for motor control and class D amplifiers."
+  },
+  {
+    "question": "PPM (Pulse Position Modulation) varies the",
+    "choices": [
+      "Pulse amplitude",
+      "Pulse width",
+      "Pulse position relative to reference",
+      "Pulse frequency"
+    ],
+    "answer": 2,
+    "topic": "Digital Transmission/PAM/PWM/PPM/PCM",
+    "difficulty": "Easy",
+    "tutor": "PPM is used in optical communications and IR remote controls."
+  },
+  {
+    "question": "PCM (Pulse Code Modulation) consists of",
+    "choices": [
+      "Sampling, quantizing, encoding",
+      "Only sampling",
+      "Only quantizing",
+      "Only encoding"
+    ],
+    "answer": 0,
+    "topic": "Digital Transmission/PAM/PWM/PPM/PCM",
+    "difficulty": "Easy",
+    "tutor": "PCM is the most common digital representation of analog signals."
+  },
+  {
+    "question": "The Nyquist sampling theorem states that the sampling frequency must be",
+    "choices": [
+      "Less than 2×fmax",
+      "Greater than or equal to 2×fmax",
+      "Equal to fmax",
+      "Less than fmax"
+    ],
+    "answer": 1,
+    "topic": "Digital Transmission/PAM/PWM/PPM/PCM",
+    "difficulty": "Easy",
+    "tutor": "fs ≥ 2fmax to avoid aliasing."
+  },
+  {
+    "question": "Quantization error in PCM is also called",
+    "choices": [
+      "Quantization noise",
+      "Thermal noise",
+      "Shot noise",
+      "Flicker noise"
+    ],
+    "answer": 0,
+    "topic": "Digital Transmission/PAM/PWM/PPM/PCM",
+    "difficulty": "Easy",
+    "tutor": "Quantization error is the difference between analog sample and quantized level."
+  },
+  {
+    "question": "The signal-to-quantization noise ratio (SQNR) for n-bit PCM is approximately",
+    "choices": [
+      "6n dB",
+      "3n dB",
+      "n dB",
+      "12n dB"
+    ],
+    "answer": 0,
+    "topic": "Digital Transmission/PAM/PWM/PPM/PCM",
+    "difficulty": "Difficult",
+    "tutor": "SQNR ≈ 6.02n + 1.76 dB."
+  },
+  {
+    "question": "Companding in PCM is used to",
+    "choices": [
+      "Improve SQNR for low-amplitude signals",
+      "Increase bandwidth",
+      "Reduce sampling rate",
+      "Eliminate quantization"
+    ],
+    "answer": 0,
+    "topic": "Digital Transmission/PAM/PWM/PPM/PCM",
+    "difficulty": "Difficult",
+    "tutor": "Companding (μ-law/A-law) compresses signal before quantization."
+  },
+  {
+    "question": "Differential PCM (DPCM) encodes",
+    "choices": [
+      "Difference between consecutive samples",
+      "Absolute sample values",
+      "Peak values",
+      "RMS values"
+    ],
+    "answer": 0,
+    "topic": "Digital Transmission/PAM/PWM/PPM/PCM",
+    "difficulty": "Moderate",
+    "tutor": "DPCM reduces bits per sample by exploiting signal correlation."
+  },
+  {
+    "question": "Delta modulation (DM) uses",
+    "choices": [
+      "1 bit per sample",
+      "8 bits per sample",
+      "16 bits per sample",
+      "Variable bits"
+    ],
+    "answer": 0,
+    "topic": "Digital Transmission/PAM/PWM/PPM/PCM",
+    "difficulty": "Moderate",
+    "tutor": "DM outputs 1 if sample increases, 0 if decreases."
+  },
+  {
+    "question": "ASK (Amplitude Shift Keying) is susceptible to",
+    "choices": [
+      "Amplitude variations and noise",
+      "Phase noise",
+      "Frequency drift",
+      "Inter symbol interference only"
+    ],
+    "answer": 0,
+    "topic": "ASK/FSK/PSK/QAM",
+    "difficulty": "Easy",
+    "tutor": "ASK is not robust for fading channels."
+  },
+  {
+    "question": "FSK (Frequency Shift Keying) is more robust than ASK because",
+    "choices": [
+      "It uses amplitude",
+      "Information is in frequency, less affected by amplitude noise",
+      "It has lower bandwidth",
+      "It is simpler"
+    ],
+    "answer": 1,
+    "topic": "ASK/FSK/PSK/QAM",
+    "difficulty": "Moderate",
+    "tutor": "FSK is constant envelope, immune to amplitude fluctuations."
+  },
+  {
+    "question": "PSK (Phase Shift Keying) is widely used because",
+    "choices": [
+      "It has good noise immunity and constant envelope",
+      "It is the simplest",
+      "It has lowest bandwidth",
+      "It uses amplitude"
+    ],
+    "answer": 0,
+    "topic": "ASK/FSK/PSK/QAM",
+    "difficulty": "Moderate",
+    "tutor": "PSK maintains constant power and good BER performance."
+  },
+  {
+    "question": "BPSK uses two phases separated by",
+    "choices": [
+      "90°",
+      "180°",
+      "270°",
+      "45°"
+    ],
+    "answer": 3,
+    "topic": "ASK/FSK/PSK/QAM",
+    "difficulty": "Easy",
+    "tutor": "BPSK: 0° and 180° (1 bit per symbol)."
+  },
+  {
+    "question": "QPSK uses four phases and transmits",
+    "choices": [
+      "1 bit per symbol",
+      "2 bits per symbol",
+      "3 bits per symbol",
+      "4 bits per symbol"
+    ],
+    "answer": 1,
+    "topic": "ASK/FSK/PSK/QAM",
+    "difficulty": "Easy",
+    "tutor": "QPSK: 45°, 135°, 225°, 315° → 2 bits/symbol."
+  },
+  {
+    "question": "8-PSK transmits",
+    "choices": [
+      "2 bits/symbol",
+      "3 bits/symbol",
+      "4 bits/symbol",
+      "1 bit/symbol"
+    ],
+    "answer": 3,
+    "topic": "ASK/FSK/PSK/QAM",
+    "difficulty": "Easy",
+    "tutor": "8-PSK: 3 bits per symbol (8 phases)."
+  },
+  {
+    "question": "QAM combines",
+    "choices": [
+      "ASK and PSK",
+      "FSK and PSK",
+      "ASK and FSK",
+      "PAM and PWM"
+    ],
+    "answer": 0,
+    "topic": "ASK/FSK/PSK/QAM",
+    "difficulty": "Moderate",
+    "tutor": "QAM modulates both amplitude and phase."
+  },
+  {
+    "question": "16-QAM has",
+    "choices": [
+      "16 amplitude levels",
+      "16 phase levels",
+      "4 amplitudes × 4 phases",
+      "16 symbols"
+    ],
+    "answer": 3,
+    "topic": "ASK/FSK/PSK/QAM",
+    "difficulty": "Moderate",
+    "tutor": "16-QAM = 16 constellation points, 4 bits/symbol."
+  },
+  {
+    "question": "Higher order modulation (e.g., 64-QAM) increases",
+    "choices": [
+      "Data rate for given bandwidth",
+      "Noise immunity",
+      "Power efficiency",
+      "Simplicity"
+    ],
+    "answer": 3,
+    "topic": "ASK/FSK/PSK/QAM",
+    "difficulty": "Difficult",
+    "tutor": "Higher QAM requires better SNR for same BER."
+  },
+  {
+    "question": "Constellation diagram shows",
+    "choices": [
+      "Signal amplitude vs time",
+      "In-phase vs quadrature components",
+      "Frequency vs time",
+      "Phase vs frequency"
+    ],
+    "answer": 3,
+    "topic": "ASK/FSK/PSK/QAM",
+    "difficulty": "Difficult",
+    "tutor": "Constellation points represent symbols in I-Q plane."
+  },
+  {
+    "question": "Information theory was developed by",
+    "choices": [
+      "Claude Shannon",
+      "Harry Nyquist",
+      "Ralph Hartley",
+      "John Proakis"
+    ],
+    "answer": 3,
+    "topic": "Basics of Information Theory/Error Detection",
+    "difficulty": "Easy",
+    "tutor": "Shannon's 1948 paper founded information theory."
+  },
+  {
+    "question": "The unit of information is",
+    "choices": [
+      "Bit",
+      "Baud",
+      "Byte",
+      "Hartley"
+    ],
+    "answer": 3,
+    "topic": "Basics of Information Theory/Error Detection",
+    "difficulty": "Easy",
+    "tutor": "Bit = binary digit, log₂(2)=1 bit."
+  },
+  {
+    "question": "Entropy H of a discrete source is maximum when",
+    "choices": [
+      "Symbols are equally probable",
+      "One symbol has probability 1",
+      "Symbols are dependent",
+      "Alphabet size is 2"
+    ],
+    "answer": 3,
+    "topic": "Basics of Information Theory/Error Detection",
+    "difficulty": "Moderate",
+    "tutor": "H_max = log₂(M) for M equiprobable symbols."
+  },
+  {
+    "question": "The channel capacity C of a bandlimited AWGN channel is given by",
+    "choices": [
+      "C = B log₂(1 + S/N)",
+      "C = 2B log₂(S/N)",
+      "C = B log₂(S/N)",
+      "C = B (1 + S/N)"
+    ],
+    "answer": 0,
+    "topic": "Basics of Information Theory/Error Detection",
+    "difficulty": "Difficult",
+    "tutor": "Shannon-Hartley theorem: C = B log₂(1 + SNR)."
+  },
+  {
+    "question": "Error detection codes include",
+    "choices": [
+      "Parity check, CRC, Checksum",
+      "Convolutional codes",
+      "Turbo codes",
+      "LDPC"
+    ],
+    "answer": 0,
+    "topic": "Basics of Information Theory/Error Detection",
+    "difficulty": "Easy",
+    "tutor": "Parity and CRC detect errors but do not correct."
+  },
+  {
+    "question": "Hamming distance between two codewords is the",
+    "choices": [
+      "Number of positions where bits differ",
+      "Sum of bits",
+      "Product of bits",
+      "Logical AND"
+    ],
+    "answer": 0,
+    "topic": "Basics of Information Theory/Error Detection",
+    "difficulty": "Moderate",
+    "tutor": "Minimum Hamming distance determines error detection/correction capability."
+  },
+  {
+    "question": "A code with minimum distance d_min can detect",
+    "choices": [
+      "d_min - 1 errors",
+      "d_min errors",
+      "⌊(d_min-1)/2⌋ errors",
+      "2d_min errors"
+    ],
+    "answer": 0,
+    "topic": "Basics of Information Theory/Error Detection",
+    "difficulty": "Difficult",
+    "tutor": "Detection: d_min ≥ e+1; correction: d_min ≥ 2t+1."
+  },
+  {
+    "question": "Cyclic Redundancy Check (CRC) is used for",
+    "choices": [
+      "Error detection in data frames",
+      "Error correction",
+      "Data compression",
+      "Encryption"
+    ],
+    "answer": 0,
+    "topic": "Basics of Information Theory/Error Detection",
+    "difficulty": "Moderate",
+    "tutor": "CRC is common in Ethernet, USB, and many protocols."
+  },
+  {
+    "question": "Forward Error Correction (FEC) allows",
+    "choices": [
+      "Error detection only",
+      "Error correction at receiver without retransmission",
+      "Data compression",
+      "Encryption"
+    ],
+    "answer": 1,
+    "topic": "Basics of Information Theory/Error Detection",
+    "difficulty": "Easy",
+    "tutor": "FEC adds redundancy for error correction at receiver."
+  },
+  {
+    "question": "FDM (Frequency Division Multiplexing) separates channels by",
+    "choices": [
+      "Time slots",
+      "Frequency bands",
+      "Code sequences",
+      "Phase differences"
+    ],
+    "answer": 3,
+    "topic": "FDM/TDM/WDM/FDMA/CDMA/TDMA",
+    "difficulty": "Easy",
+    "tutor": "FDM assigns disjoint frequency bands to each signal."
+  },
+  {
+    "question": "TDM (Time Division Multiplexing) separates channels by",
+    "choices": [
+      "Frequency bands",
+      "Time slots",
+      "Wavelengths",
+      "Codes"
+    ],
+    "answer": 3,
+    "topic": "FDM/TDM/WDM/FDMA/CDMA/TDMA",
+    "difficulty": "Easy",
+    "tutor": "TDM allocates time slots to each channel."
+  },
+  {
+    "question": "WDM (Wavelength Division Multiplexing) is used in",
+    "choices": [
+      "Copper cables",
+      "Optical fiber",
+      "Wireless",
+      "Satellite"
+    ],
+    "answer": 3,
+    "topic": "FDM/TDM/WDM/FDMA/CDMA/TDMA",
+    "difficulty": "Easy",
+    "tutor": "WDM uses different wavelengths (colors) of light."
+  },
+  {
+    "question": "FDMA (Frequency Division Multiple Access) assigns",
+    "choices": [
+      "Different time slots to users",
+      "Different frequency bands to users",
+      "Different codes to users",
+      "Different phases"
+    ],
+    "answer": 3,
+    "topic": "FDM/TDM/WDM/FDMA/CDMA/TDMA",
+    "difficulty": "Easy",
+    "tutor": "FDMA is used in analog cellular (AMPS)."
+  },
+  {
+    "question": "TDMA (Time Division Multiple Access) assigns",
+    "choices": [
+      "Different frequency bands",
+      "Different time slots",
+      "Different codes",
+      "Different wavelengths"
+    ],
+    "answer": 3,
+    "topic": "FDM/TDM/WDM/FDMA/CDMA/TDMA",
+    "difficulty": "Easy",
+    "tutor": "TDMA is used in GSM."
+  },
+  {
+    "question": "CDMA (Code Division Multiple Access) uses",
+    "choices": [
+      "Frequency bands",
+      "Time slots",
+      "Unique spreading codes",
+      "Wavelengths"
+    ],
+    "answer": 2,
+    "topic": "FDM/TDM/WDM/FDMA/CDMA/TDMA",
+    "difficulty": "Moderate",
+    "tutor": "CDMA allows many users on same frequency simultaneously."
+  },
+  {
+    "question": "Spread spectrum in CDMA",
+    "choices": [
+      "Reduces bandwidth",
+      "Expands signal bandwidth",
+      "Increases power",
+      "Decreases processing gain"
+    ],
+    "answer": 1,
+    "topic": "FDM/TDM/WDM/FDMA/CDMA/TDMA",
+    "difficulty": "Moderate",
+    "tutor": "Spreading reduces interference and provides privacy."
+  },
+  {
+    "question": "OFDM (Orthogonal Frequency Division Multiplexing) uses",
+    "choices": [
+      "Single carrier",
+      "Multiple orthogonal subcarriers",
+      "Time hopping",
+      "Wavelength tuning"
+    ],
+    "answer": 1,
+    "topic": "FDM/TDM/WDM/FDMA/CDMA/TDMA",
+    "difficulty": "Difficult",
+    "tutor": "OFDM used in Wi-Fi (802.11a/g/n/ac) and 4G/5G."
+  },
+  {
+    "question": "Multiple access techniques allow",
+    "choices": [
+      "Single user per channel",
+      "Multiple users to share the same channel",
+      "Only one frequency",
+      "Only one time slot"
+    ],
+    "answer": 1,
+    "topic": "FDM/TDM/WDM/FDMA/CDMA/TDMA",
+    "difficulty": "Easy",
+    "tutor": "MA enables many users to communicate simultaneously."
+  },
+  {
+    "question": "SDMA (Space Division Multiple Access) uses",
+    "choices": [
+      "Frequency",
+      "Time",
+      "Code",
+      "Spatial separation via antenna arrays"
+    ],
+    "answer": 3,
+    "topic": "FDM/TDM/WDM/FDMA/CDMA/TDMA",
+    "difficulty": "Difficult",
+    "tutor": "SDMA is used in MIMO and beamforming systems."
+  },
+  {
+    "question": "A transmission line is said to be lossless when",
+    "choices": [
+      "R is high",
+      "L = 0 and C = 0",
+      "R = 0 and G = 0",
+      "G is high"
+    ],
+    "answer": 2,
+    "topic": "Transmission Lines Parameters",
+    "difficulty": "Easy",
+    "tutor": "Lossless line: series resistance R=0, shunt conductance G=0."
+  },
+  {
+    "question": "The characteristic impedance Z₀ of a lossless transmission line is",
+    "choices": [
+      "√(C/L)",
+      "√(R/G)",
+      "√(L/C)",
+      "√(G/R)"
+    ],
+    "answer": 2,
+    "topic": "Transmission Lines Parameters",
+    "difficulty": "Easy",
+    "tutor": "Z₀ = √(L/C) for lossless line."
+  },
+  {
+    "question": "The propagation constant γ is given by",
+    "choices": [
+      "(R+jωL)/(G+jωC)",
+      "α + jβ",
+      "√((R+jωL)(G+jωC))",
+      "√((R+jωL)/(G+jωC))"
+    ],
+    "answer": 2,
+    "topic": "Transmission Lines Parameters",
+    "difficulty": "Moderate",
+    "tutor": "γ = √(ZY) = α + jβ."
+  },
+  {
+    "question": "The velocity of propagation on a lossless transmission line is",
+    "choices": [
+      "1/√(L/C)",
+      "√(L/C)",
+      "1/√(LC)",
+      "1/(LC)"
+    ],
+    "answer": 2,
+    "topic": "Transmission Lines Parameters",
+    "difficulty": "Moderate",
+    "tutor": "v_p = 1/√(LC) for lossless line."
+  },
+  {
+    "question": "A short-circuited lossless transmission line has input impedance",
+    "choices": [
+      "Capacitive",
+      "Resistive",
+      "Inductive",
+      "Zero"
+    ],
+    "answer": 2,
+    "topic": "Transmission Lines Circuits",
+    "difficulty": "Moderate",
+    "tutor": "Z_in = jZ₀ tan(βℓ) → inductive for ℓ < λ/4."
+  },
+  {
+    "question": "An open-circuited lossless transmission line has input impedance",
+    "choices": [
+      "Inductive for ℓ < λ/4",
+      "Resistive",
+      "Capacitive for ℓ < λ/4",
+      "Infinite"
+    ],
+    "answer": 2,
+    "topic": "Transmission Lines Circuits",
+    "difficulty": "Moderate",
+    "tutor": "Z_in = -jZ₀ cot(βℓ) → capacitive for ℓ < λ/4."
+  },
+  {
+    "question": "The standing wave ratio (SWR) is given by",
+    "choices": [
+      "Vmin/Vmax",
+      "(1+|Γ|)/(1-|Γ|)",
+      "Vmax/Vmin",
+      "Both B and C"
+    ],
+    "answer": 3,
+    "topic": "Transmission Lines Circuits",
+    "difficulty": "Easy",
+    "tutor": "SWR = Vmax/Vmin = (1+|Γ|)/(1-|Γ|)."
+  },
+  {
+    "question": "A perfectly matched transmission line has SWR =",
+    "choices": [
+      "0",
+      "∞",
+      "2",
+      "1"
+    ],
+    "answer": 3,
+    "topic": "Transmission Lines Circuits",
+    "difficulty": "Easy",
+    "tutor": "SWR=1 means no reflection."
+  },
+  {
+    "question": "The reflection coefficient Γ at load is",
+    "choices": [
+      "(ZL + Z₀)/(ZL - Z₀)",
+      "2ZL/(ZL+Z₀)",
+      "(ZL+Z₀)/2ZL",
+      "(ZL - Z₀)/(ZL + Z₀)"
+    ],
+    "answer": 3,
+    "topic": "Transmission Lines Circuits",
+    "difficulty": "Easy",
+    "tutor": "Γ = (ZL - Z₀)/(ZL + Z₀)."
+  },
+  {
+    "question": "Return loss (RL) in dB is defined as",
+    "choices": [
+      "20 log|Γ|",
+      "-10 log|Γ|",
+      "10 log|Γ|",
+      "-20 log|Γ|"
+    ],
+    "answer": 3,
+    "topic": "Transmission Lines Losses",
+    "difficulty": "Moderate",
+    "tutor": "RL = -20 log|Γ| dB, positive for matched load."
+  },
+  {
+    "question": "The Smith chart is a graphical tool for solving",
+    "choices": [
+      "Antenna gain calculations",
+      "Noise figure",
+      "Modulation index",
+      "Transmission line and impedance matching problems"
+    ],
+    "answer": 3,
+    "topic": "Smith Chart",
+    "difficulty": "Easy",
+    "tutor": "Smith chart converts reflection coefficient to impedance/admittance."
+  },
+  {
+    "question": "On a Smith chart, the center point represents",
+    "choices": [
+      "Open circuit",
+      "Short circuit",
+      "Infinite SWR",
+      "Z = Z₀ (matched load)"
+    ],
+    "answer": 3,
+    "topic": "Smith Chart",
+    "difficulty": "Moderate",
+    "tutor": "Center: Γ=0, Z=Z₀, SWR=1."
+  },
+  {
+    "question": "On a Smith chart, the rightmost point (1,0) represents",
+    "choices": [
+      "Short circuit",
+      "Matched load",
+      "Inductive load",
+      "Open circuit"
+    ],
+    "answer": 3,
+    "topic": "Smith Chart",
+    "difficulty": "Difficult",
+    "tutor": "Rightmost: Γ=+1, open circuit."
+  },
+  {
+    "question": "On a Smith chart, the leftmost point (-1,0) represents",
+    "choices": [
+      "Open circuit",
+      "Matched load",
+      "Capacitive load",
+      "Short circuit"
+    ],
+    "answer": 3,
+    "topic": "Smith Chart",
+    "difficulty": "Difficult",
+    "tutor": "Leftmost: Γ=-1, short circuit."
+  },
+  {
+    "question": "Impedance matching using a single stub requires",
+    "choices": [
+      "Only stub length",
+      "Only stub position",
+      "No adjustment",
+      "Adjusting stub length and position"
+    ],
+    "answer": 3,
+    "topic": "Matching TL",
+    "difficulty": "Difficult",
+    "tutor": "Single stub tuner matches any load to Z₀."
+  },
+  {
+    "question": "A quarter-wave transformer matches two real impedances when its characteristic impedance is",
+    "choices": [
+      "(Zin + ZL)/2",
+      "Zin × ZL",
+      "Zin/ZL",
+      "√(Zin × ZL)"
+    ],
+    "answer": 3,
+    "topic": "Matching TL",
+    "difficulty": "Difficult",
+    "tutor": "Z₀ = √(Z_in × Z_L) for quarter-wave transformer."
+  },
+  {
+    "question": "The ionosphere is divided into layers: D, E, and",
+    "choices": [
+      "G layer",
+      "H layer",
+      "Troposphere",
+      "F1 and F2"
+    ],
+    "answer": 3,
+    "topic": "Radio Wave Propagation",
+    "difficulty": "Easy",
+    "tutor": "F1 and F2 layers are critical for HF propagation."
+  },
+  {
+    "question": "Ground wave propagation is dominant at",
+    "choices": [
+      "High frequencies (HF)",
+      "Very high frequencies (VHF)",
+      "Microwave frequencies",
+      "Low frequencies (VLF, LF, MF)"
+    ],
+    "answer": 3,
+    "topic": "Radio Wave Propagation",
+    "difficulty": "Easy",
+    "tutor": "Ground wave follows Earth's curvature, used in AM broadcast."
+  },
+  {
+    "question": "Sky wave propagation uses",
+    "choices": [
+      "Tropospheric scatter",
+      "Line of sight",
+      "Ground reflection",
+      "Ionospheric reflection"
+    ],
+    "answer": 3,
+    "topic": "Radio Wave Propagation",
+    "difficulty": "Easy",
+    "tutor": "Sky waves bounce off ionosphere for long-distance HF communication."
+  },
+  {
+    "question": "Line-of-sight (LOS) propagation is used at",
+    "choices": [
+      "MF",
+      "LF",
+      "VLF",
+      "VHF and above"
+    ],
+    "answer": 3,
+    "topic": "Radio Wave Propagation",
+    "difficulty": "Easy",
+    "tutor": "LOS is dominant for FM, TV, and microwave links."
+  },
+  {
+    "question": "Free-space path loss (FSPL) increases with",
+    "choices": [
+      "Frequency only",
+      "Distance only",
+      "Antenna height",
+      "Frequency and distance"
+    ],
+    "answer": 3,
+    "topic": "Power Density/Field Strength",
+    "difficulty": "Moderate",
+    "tutor": "FSPL (dB) = 20 log(f) + 20 log(d) + 32.44."
+  },
+  {
+    "question": "Power density at distance r from isotropic radiator is",
+    "choices": [
+      "P_t/(2πr²)",
+      "P_t/(πr²)",
+      "P_t/(4πr)",
+      "P_t/(4πr²)"
+    ],
+    "answer": 3,
+    "topic": "Power Density/Field Strength",
+    "difficulty": "Easy",
+    "tutor": "Power density S = P_t/(4πr²) W/m²."
+  },
+  {
+    "question": "Effective isotropic radiated power (EIRP) is",
+    "choices": [
+      "P_t + G_t (dB)",
+      "P_t / G_t",
+      "Both A and B",
+      "P_t × G_t"
+    ],
+    "answer": 0,
+    "topic": "Power Density/Field Strength",
+    "difficulty": "Moderate",
+    "tutor": "EIRP = P_t × G_t (linear) or dBW = P_t(dBW) + G_t(dBi)."
+  },
+  {
+    "question": "The Friis transmission equation calculates",
+    "choices": [
+      "Transmitted power",
+      "Antenna gain",
+      "Noise figure",
+      "Received power"
+    ],
+    "answer": 3,
+    "topic": "Power Density/Field Strength",
+    "difficulty": "Difficult",
+    "tutor": "P_r = P_t G_t G_r (λ/(4πr))²."
+  },
+  {
+    "question": "An isotropic radiator radiates",
+    "choices": [
+      "Directionally",
+      "Only upward",
+      "Only downward",
+      "Equally in all directions"
+    ],
+    "answer": 3,
+    "topic": "Antenna Systems",
+    "difficulty": "Easy",
+    "tutor": "Isotropic antenna is a theoretical reference."
+  },
+  {
+    "question": "Antenna gain is measured in",
+    "choices": [
+      "dBd (relative to dipole)",
+      "dBm",
+      "Both A and B",
+      "dBi (relative to isotropic)"
+    ],
+    "answer": 0,
+    "topic": "Antenna Systems",
+    "difficulty": "Easy",
+    "tutor": "dBi = dBd + 2.15."
+  },
+  {
+    "question": "The half-wave dipole has gain approximately",
+    "choices": [
+      "0 dBd",
+      "3 dBi",
+      "All of the above",
+      "2.15 dBi"
+    ],
+    "answer": 2,
+    "topic": "Antenna Systems",
+    "difficulty": "Moderate",
+    "tutor": "Dipole: 2.15 dBi = 0 dBd."
+  },
+  {
+    "question": "The radiation resistance of a half-wave dipole is approximately",
+    "choices": [
+      "50 Ω",
+      "300 Ω",
+      "600 Ω",
+      "73 Ω"
+    ],
+    "answer": 3,
+    "topic": "Antenna Systems",
+    "difficulty": "Difficult",
+    "tutor": "Half-wave dipole radiation resistance ≈ 73 Ω."
+  },
+  {
+    "question": "A Yagi-Uda antenna is a",
+    "choices": [
+      "Omnidirectional antenna",
+      "Isotropic radiator",
+      "Loop antenna",
+      "Directional antenna with director and reflector"
+    ],
+    "answer": 3,
+    "topic": "Antenna Systems",
+    "difficulty": "Easy",
+    "tutor": "Yagi has high gain and directivity."
+  },
+  {
+    "question": "The beamwidth of an antenna is the angular width between",
+    "choices": [
+      "First nulls",
+      "Peak and first sidelobe",
+      "10 dB points",
+      "Half-power points (-3 dB)"
+    ],
+    "answer": 3,
+    "topic": "Antenna Systems",
+    "difficulty": "Moderate",
+    "tutor": "Half-power beamwidth (HPBW) defines directivity."
+  },
+  {
+    "question": "A parabolic dish antenna has",
+    "choices": [
+      "Low gain",
+      "Omnidirectional pattern",
+      "Wide beamwidth",
+      "High gain and narrow beamwidth"
+    ],
+    "answer": 3,
+    "topic": "Antenna Systems",
+    "difficulty": "Easy",
+    "tutor": "Parabolic antennas are used for satellite and microwave links."
+  },
+  {
+    "question": "A rectangular waveguide supports",
+    "choices": [
+      "TEM mode only",
+      "Only TE modes",
+      "Only TM modes",
+      "TE and TM modes"
+    ],
+    "answer": 3,
+    "topic": "Waveguides",
+    "difficulty": "Moderate",
+    "tutor": "Rectangular waveguide cannot support TEM mode."
+  },
+  {
+    "question": "The dominant mode in rectangular waveguide is",
+    "choices": [
+      "TE₁₁",
+      "TM₁₁",
+      "TEM",
+      "TE₁₀"
+    ],
+    "answer": 3,
+    "topic": "Waveguides",
+    "difficulty": "Difficult",
+    "tutor": "TE₁₀ has lowest cutoff frequency."
+  },
+  {
+    "question": "Cutoff frequency of a waveguide is the frequency below which",
+    "choices": [
+      "Wave propagates",
+      "No loss occurs",
+      "Impedance is matched",
+      "Wave attenuates (no propagation)"
+    ],
+    "answer": 3,
+    "topic": "Waveguides",
+    "difficulty": "Moderate",
+    "tutor": "Below cutoff, wave is evanescent."
+  },
+  {
+    "question": "The cutoff wavelength λc for TE₁₀ mode in rectangular waveguide (a > b) is",
+    "choices": [
+      "a",
+      "2b",
+      "b",
+      "2a"
+    ],
+    "answer": 3,
+    "topic": "Waveguides",
+    "difficulty": "Difficult",
+    "tutor": "λc = 2a for TE₁₀ mode."
+  },
+  {
+    "question": "Optical fiber communication uses",
+    "choices": [
+      "Radio waves",
+      "Microwaves",
+      "Sound waves",
+      "Light as carrier"
+    ],
+    "answer": 3,
+    "topic": "Fiber Optics",
+    "difficulty": "Easy",
+    "tutor": "Fiber optics transmits light through glass or plastic fibers."
+  },
+  {
+    "question": "Single-mode fiber has core diameter approximately",
+    "choices": [
+      "50 μm",
+      "62.5 μm",
+      "100 μm",
+      "8-10 μm"
+    ],
+    "answer": 3,
+    "topic": "Fiber Optics",
+    "difficulty": "Difficult",
+    "tutor": "Single-mode fiber: 8-10 μm core, only one propagation mode."
+  },
+  {
+    "question": "Multimode fiber has core diameter typically",
+    "choices": [
+      "8-10 μm",
+      "2 μm",
+      "125 μm",
+      "50-62.5 μm"
+    ],
+    "answer": 3,
+    "topic": "Fiber Optics",
+    "difficulty": "Moderate",
+    "tutor": "Multimode fiber: 50 μm (graded-index) or 62.5 μm (step-index)."
+  },
+  {
+    "question": "Dispersion in optical fibers causes",
+    "choices": [
+      "Signal amplification",
+      "Lower attenuation",
+      "Higher bandwidth",
+      "Pulse broadening"
+    ],
+    "answer": 3,
+    "topic": "Fiber Optics",
+    "difficulty": "Moderate",
+    "tutor": "Chromatic and modal dispersion limit bit rate."
+  },
+  {
+    "question": "A photodiode operates in",
+    "choices": [
+      "Forward bias",
+      "Reverse bias or photovoltaic mode",
+      "Zero bias only",
+      "Saturation region"
+    ],
+    "answer": 1,
+    "topic": "Optoelectronic Devices",
+    "difficulty": "Easy",
+    "tutor": "Photodiode uses reverse bias for speed or zero bias for photovoltaic mode."
+  },
+  {
+    "question": "An LED emits light due to",
+    "choices": [
+      "Avalanche breakdown",
+      "Electron-hole recombination",
+      "Zener effect",
+      "Thermal emission"
+    ],
+    "answer": 1,
+    "topic": "Optoelectronic Devices",
+    "difficulty": "Easy",
+    "tutor": "LED uses radiative recombination in forward-biased PN junction."
+  },
+  {
+    "question": "A phototransistor has",
+    "choices": [
+      "Two terminals",
+      "Three terminals",
+      "Four terminals",
+      "One terminal"
+    ],
+    "answer": 1,
+    "topic": "Optoelectronic Devices",
+    "difficulty": "Easy",
+    "tutor": "Phototransistor has base, collector, emitter; base is light-sensitive."
+  },
+  {
+    "question": "The wavelength of light emitted by an LED depends on",
+    "choices": [
+      "Forward current",
+      "Reverse voltage",
+      "Bandgap energy of semiconductor",
+      "Temperature only"
+    ],
+    "answer": 2,
+    "topic": "Optoelectronic Devices",
+    "difficulty": "Moderate",
+    "tutor": "λ = hc/Eg, where Eg is bandgap energy."
+  },
+  {
+    "question": "An optocoupler consists of",
+    "choices": [
+      "Two LEDs",
+      "LED and photodetector in one package",
+      "Two photodiodes",
+      "LED and resistor"
+    ],
+    "answer": 1,
+    "topic": "Optoelectronic Devices",
+    "difficulty": "Easy",
+    "tutor": "Optocoupler provides electrical isolation using light."
+  },
+  {
+    "question": "A solar cell operates in",
+    "choices": [
+      "Reverse bias",
+      "Forward bias",
+      "Zero bias (photovoltaic mode)",
+      "Breakdown region"
+    ],
+    "answer": 2,
+    "topic": "Optoelectronic Devices",
+    "difficulty": "Easy",
+    "tutor": "Solar cell generates voltage when illuminated with no external bias."
+  },
+  {
+    "question": "A thermocouple measures temperature based on",
+    "choices": [
+      "Resistance change",
+      "Seebeck effect",
+      "Capacitance change",
+      "Inductance change"
+    ],
+    "answer": 3,
+    "topic": "Transducers",
+    "difficulty": "Easy",
+    "tutor": "Thermocouple generates voltage proportional to temperature difference."
+  },
+  {
+    "question": "An RTD (Resistance Temperature Detector) uses",
+    "choices": [
+      "Semiconductor",
+      "Metal whose resistance changes with temperature",
+      "Piezoelectric material",
+      "Optical fiber"
+    ],
+    "answer": 3,
+    "topic": "Transducers",
+    "difficulty": "Easy",
+    "tutor": "RTD typically uses platinum with positive temperature coefficient."
+  },
+  {
+    "question": "A strain gauge measures",
+    "choices": [
+      "Temperature",
+      "Pressure",
+      "Mechanical deformation",
+      "Humidity"
+    ],
+    "answer": 2,
+    "topic": "Transducers",
+    "difficulty": "Easy",
+    "tutor": "Strain gauge resistance changes with applied strain."
+  },
+  {
+    "question": "A capacitive sensor detects",
+    "choices": [
+      "Magnetic field",
+      "Changes in capacitance due to proximity or dielectric",
+      "Temperature",
+      "Light intensity"
+    ],
+    "answer": 1,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Capacitive sensors detect non-metallic objects through dielectric change."
+  },
+  {
+    "question": "An inductive proximity sensor detects",
+    "choices": [
+      "Non-metallic objects",
+      "Metallic objects",
+      "Liquids",
+      "Gases"
+    ],
+    "answer": 1,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Inductive sensors detect metal targets via eddy current losses."
+  },
+  {
+    "question": "A Hall effect sensor detects",
+    "choices": [
+      "Temperature",
+      "Magnetic field",
+      "Pressure",
+      "Humidity"
+    ],
+    "answer": 3,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Hall sensor produces voltage proportional to magnetic field."
+  },
+  {
+    "question": "A piezoelectric sensor measures",
+    "choices": [
+      "Temperature",
+      "Pressure or acceleration",
+      "Humidity",
+      "Light"
+    ],
+    "answer": 1,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Piezoelectric materials generate charge when mechanically stressed."
+  },
+  {
+    "question": "A MEMS accelerometer is commonly used in",
+    "choices": [
+      "Automotive airbag deployment",
+      "Smartphones for orientation",
+      "Gaming controllers",
+      "All of the above"
+    ],
+    "answer": 3,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "MEMS accelerometers are small, low-cost, and widely used."
+  },
+  {
+    "question": "A smart sensor includes",
+    "choices": [
+      "Only sensing element",
+      "Sensing element, signal conditioning, and digital interface",
+      "Only amplifier",
+      "Only ADC"
+    ],
+    "answer": 3,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Smart sensor integrates intelligence and communication."
+  },
+  {
+    "question": "Data acquisition (DAQ) system typically includes",
+    "choices": [
+      "Sensors, signal conditioning, ADC, computer",
+      "Only sensors",
+      "Only ADC",
+      "Only amplifier"
+    ],
+    "answer": 0,
+    "topic": "Interfacing Techniques",
+    "difficulty": "Easy",
+    "tutor": "DAQ converts physical signals to digital data for processing."
+  },
+  {
+    "question": "The resolution of an ADC is determined by",
+    "choices": [
+      "Reference voltage",
+      "Number of bits",
+      "Sampling rate",
+      "Input impedance"
+    ],
+    "answer": 1,
+    "topic": "Interfacing Techniques",
+    "difficulty": "Moderate",
+    "tutor": "Resolution = Vref / 2ⁿ for n-bit ADC."
+  },
+  {
+    "question": "A 12-bit ADC has how many quantization levels?",
+    "choices": [
+      "1024",
+      "4096",
+      "2048",
+      "8192"
+    ],
+    "answer": 1,
+    "topic": "Interfacing Techniques",
+    "difficulty": "Easy",
+    "tutor": "2¹² = 4096 levels."
+  },
+  {
+    "question": "Signal conditioning includes",
+    "choices": [
+      "Amplification",
+      "Filtering",
+      "Isolation",
+      "All of the above"
+    ],
+    "answer": 3,
+    "topic": "Interfacing Techniques",
+    "difficulty": "Easy",
+    "tutor": "Signal conditioning prepares sensor output for ADC."
+  },
+  {
+    "question": "A PLC (Programmable Logic Controller) is primarily used for",
+    "choices": [
+      "Audio processing",
+      "Industrial automation and control",
+      "Video editing",
+      "Communication"
+    ],
+    "answer": 1,
+    "topic": "Programmable Logic Controllers",
+    "difficulty": "Easy",
+    "tutor": "PLC replaces relay logic in manufacturing processes."
+  },
+  {
+    "question": "PLC programming language includes",
+    "choices": [
+      "C++",
+      "Ladder logic",
+      "Java",
+      "Python"
+    ],
+    "answer": 1,
+    "topic": "Programmable Logic Controllers",
+    "difficulty": "Easy",
+    "tutor": "Ladder logic is the most common PLC programming language."
+  },
+  {
+    "question": "A PLC scan cycle consists of",
+    "choices": [
+      "Read inputs, execute program, update outputs",
+      "Only execute program",
+      "Only update outputs",
+      "Only read inputs"
+    ],
+    "answer": 0,
+    "topic": "Programmable Logic Controllers",
+    "difficulty": "Moderate",
+    "tutor": "Scan cycle repeats continuously."
+  },
+  {
+    "question": "The main advantage of PLC over relay logic is",
+    "choices": [
+      "Higher cost",
+      "Flexibility and reprogrammability",
+      "Larger size",
+      "Slower operation"
+    ],
+    "answer": 1,
+    "topic": "Programmable Logic Controllers",
+    "difficulty": "Easy",
+    "tutor": "PLCs can be reprogrammed without rewiring."
+  },
+  {
+    "question": "A digital input module of a PLC typically accepts",
+    "choices": [
+      "4-20 mA",
+      "0-10 V",
+      "24 VDC or 120 VAC",
+      "Thermocouple signal"
+    ],
+    "answer": 2,
+    "topic": "Programmable Logic Controllers",
+    "difficulty": "Moderate",
+    "tutor": "Discrete inputs are ON/OFF signals from switches and sensors."
+  },
+  {
+    "question": "An analog input module of a PLC typically accepts",
+    "choices": [
+      "24 VDC",
+      "120 VAC",
+      "4-20 mA or 0-10 V",
+      "Dry contact"
+    ],
+    "answer": 2,
+    "topic": "Programmable Logic Controllers",
+    "difficulty": "Moderate",
+    "tutor": "Analog inputs measure continuous signals from sensors."
+  },
+  {
+    "question": "SCADA stands for",
+    "choices": [
+      "Supervisory Control and Data Acquisition",
+      "System Control and Data Analysis",
+      "Sequential Control and Data Acquisition",
+      "Supervisory Computer and Data Access"
+    ],
+    "answer": 0,
+    "topic": "SCADA",
+    "difficulty": "Easy",
+    "tutor": "SCADA is used for industrial control and monitoring."
+  },
+  {
+    "question": "A remote terminal unit (RTU) in SCADA",
+    "choices": [
+      "Controls local process and communicates with master",
+      "Only displays data",
+      "Only logs data",
+      "Only amplifies signals"
+    ],
+    "answer": 0,
+    "topic": "SCADA",
+    "difficulty": "Moderate",
+    "tutor": "RTU interfaces with field devices and sends data to master."
+  },
+  {
+    "question": "Building Management System (BMS) controls",
+    "choices": [
+      "Only lighting",
+      "Only HVAC",
+      "HVAC, lighting, security, fire safety",
+      "Only security"
+    ],
+    "answer": 2,
+    "topic": "Building Management Systems",
+    "difficulty": "Easy",
+    "tutor": "BMS integrates multiple building subsystems for energy efficiency and comfort."
+  },
+  {
+    "question": "HVAC stands for",
+    "choices": [
+      "High Voltage AC",
+      "Heating, Ventilation, and Air Conditioning",
+      "Human Voice Activated Control",
+      "Hybrid Voltage AC"
+    ],
+    "answer": 1,
+    "topic": "HVAC Systems",
+    "difficulty": "Easy",
+    "tutor": "HVAC controls indoor thermal comfort and air quality."
+  },
+  {
+    "question": "A VAV (Variable Air Volume) system is used in",
+    "choices": [
+      "Constant volume fans",
+      "HVAC to vary airflow to different zones",
+      "Lighting control",
+      "Security systems"
+    ],
+    "answer": 1,
+    "topic": "HVAC Systems",
+    "difficulty": "Moderate",
+    "tutor": "VAV saves energy by modulating airflow based on demand."
+  },
+  {
+    "question": "A thermostat in HVAC system",
+    "choices": [
+      "Detects temperature and controls heating/cooling",
+      "Measures humidity",
+      "Measures air quality",
+      "Controls lighting"
+    ],
+    "answer": 0,
+    "topic": "HVAC Systems",
+    "difficulty": "Easy",
+    "tutor": "Thermostat is a temperature sensor and controller."
+  },
+  {
+    "question": "A PIR sensor detects",
+    "choices": [
+      "Pressure",
+      "Infrared radiation from motion",
+      "Temperature",
+      "Sound"
+    ],
+    "answer": 3,
+    "topic": "Security Systems",
+    "difficulty": "Easy",
+    "tutor": "Passive Infrared sensor detects body heat and motion."
+  },
+  {
+    "question": "CCTV stands for",
+    "choices": [
+      "Closed Circuit Television",
+      "Computer Controlled TV",
+      "Central Camera TV",
+      "Continuous Capture TV"
+    ],
+    "answer": 0,
+    "topic": "Surveillance",
+    "difficulty": "Easy",
+    "tutor": "CCTV is used for video surveillance and security monitoring."
+  },
+  {
+    "question": "IP camera transmits video over",
+    "choices": [
+      "Coaxial cable only",
+      "IP network (Ethernet/WiFi)",
+      "Telephone line",
+      "Power line"
+    ],
+    "answer": 1,
+    "topic": "Surveillance",
+    "difficulty": "Easy",
+    "tutor": "IP cameras send digital video over network."
+  },
+  {
+    "question": "A DVR in CCTV system stands for",
+    "choices": [
+      "Digital Video Recorder",
+      "Dynamic Video Recorder",
+      "Direct Video Recording",
+      "Data Video Recorder"
+    ],
+    "answer": 0,
+    "topic": "Surveillance",
+    "difficulty": "Easy",
+    "tutor": "DVR records video from analog cameras digitally."
+  },
+  {
+    "question": "An NVR is used with",
+    "choices": [
+      "Analog cameras",
+      "IP cameras",
+      "Film cameras",
+      "Thermal cameras only"
+    ],
+    "answer": 1,
+    "topic": "Surveillance",
+    "difficulty": "Moderate",
+    "tutor": "Network Video Recorder records from IP cameras."
+  },
+  {
+    "question": "An audio system's signal-to-noise ratio (SNR) is",
+    "choices": [
+      "Noise/Signal",
+      "Signal/Noise",
+      "Noise only",
+      "Signal only"
+    ],
+    "answer": 1,
+    "topic": "Audio-Video Systems",
+    "difficulty": "Easy",
+    "tutor": "Higher SNR means cleaner audio."
+  },
+  {
+    "question": "DALI (Digital Addressable Lighting Interface) is used for",
+    "choices": [
+      "Audio distribution",
+      "Lighting control",
+      "Video switching",
+      "Security alarm"
+    ],
+    "answer": 1,
+    "topic": "Lighting Controls",
+    "difficulty": "Difficult",
+    "tutor": "DALI is a standard for intelligent lighting control systems."
+  },
+  {
+    "question": "A dimmer controls",
+    "choices": [
+      "Lamp intensity",
+      "Lamp color",
+      "Lamp on/off only",
+      "Lamp lifetime"
+    ],
+    "answer": 0,
+    "topic": "Lighting Controls",
+    "difficulty": "Easy",
+    "tutor": "Dimmer adjusts brightness by phase control or PWM."
+  },
+  {
+    "question": "A fire alarm system typically includes",
+    "choices": [
+      "Smoke detectors, heat detectors, manual pull stations, horns/strobes",
+      "Only smoke detectors",
+      "Only sprinklers",
+      "Only alarm bells"
+    ],
+    "answer": 0,
+    "topic": "Fire Safety",
+    "difficulty": "Easy",
+    "tutor": "Complete fire alarm system has detection, notification, and control."
+  },
+  {
+    "question": "A smoke detector can be",
+    "choices": [
+      "Ionization or photoelectric",
+      "Only ionization",
+      "Only photoelectric",
+      "Thermal only"
+    ],
+    "answer": 0,
+    "topic": "Fire Safety",
+    "difficulty": "Moderate",
+    "tutor": "Ionization detects fast flaming fires; photoelectric detects smoldering fires."
+  },
+  {
+    "question": "A heat detector triggers when",
+    "choices": [
+      "Temperature exceeds threshold or rate of rise",
+      "Smoke is present",
+      "Gas is detected",
+      "Flame is visible"
+    ],
+    "answer": 0,
+    "topic": "Fire Safety",
+    "difficulty": "Moderate",
+    "tutor": "Heat detectors are used in kitchens or dusty areas where smoke detectors false alarm."
+  },
+  {
+    "question": "A sprinkler system is activated by",
+    "choices": [
+      "Smoke",
+      "Heat (fusible link or glass bulb)",
+      "Flame sensor",
+      "Manual switch"
+    ],
+    "answer": 1,
+    "topic": "Fire Safety",
+    "difficulty": "Moderate",
+    "tutor": "Sprinkler heads open individually when heat melts the seal."
+  },
+  {
+    "question": "A VESDA system is used for",
+    "choices": [
+      "Very Early Smoke Detection Apparatus",
+      "Video surveillance",
+      "Access control",
+      "Lighting control"
+    ],
+    "answer": 0,
+    "topic": "Fire Safety",
+    "difficulty": "Difficult",
+    "tutor": "VESDA is aspirating smoke detection for high-sensitivity early warning."
+  },
+  {
+    "question": "SCADA master station is typically",
+    "choices": [
+      "A central computer with HMI",
+      "A PLC",
+      "An RTU",
+      "A sensor"
+    ],
+    "answer": 0,
+    "topic": "SCADA",
+    "difficulty": "Moderate",
+    "tutor": "Master station collects data and allows operator control."
+  },
+  {
+    "question": "HMI in SCADA stands for",
+    "choices": [
+      "Human-Machine Interface",
+      "High-Level Machine Interface",
+      "Hardware Management Interface",
+      "Hybrid-Mode Interface"
+    ],
+    "answer": 0,
+    "topic": "SCADA",
+    "difficulty": "Easy",
+    "tutor": "HMI allows operators to monitor and control processes."
+  },
+  {
+    "question": "A thermistor is a temperature sensor that",
+    "choices": [
+      "Has linear response",
+      "Has nonlinear resistance vs temperature",
+      "Generates voltage",
+      "Uses optical fiber"
+    ],
+    "answer": 1,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Thermistor has high negative or positive temperature coefficient."
+  },
+  {
+    "question": "A fiber optic sensor uses",
+    "choices": [
+      "Electrical signals",
+      "Light as sensing medium",
+      "Magnetic field",
+      "Thermal radiation"
+    ],
+    "answer": 1,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Fiber optic sensors are immune to EMI and can measure various parameters."
+  },
+  {
+    "question": "An ultrasonic sensor measures distance using",
+    "choices": [
+      "Light",
+      "Sound waves",
+      "Radio waves",
+      "X-rays"
+    ],
+    "answer": 1,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Ultrasonic sensor emits sound and measures echo return time."
+  },
+  {
+    "question": "A LVDT (Linear Variable Differential Transformer) measures",
+    "choices": [
+      "Temperature",
+      "Linear displacement",
+      "Pressure",
+      "Humidity"
+    ],
+    "answer": 1,
+    "topic": "Transducers",
+    "difficulty": "Difficult",
+    "tutor": "LVDT provides high-precision position measurement."
+  },
+  {
+    "question": "A load cell measures",
+    "choices": [
+      "Weight or force",
+      "Temperature",
+      "Pressure",
+      "Humidity"
+    ],
+    "answer": 0,
+    "topic": "Transducers",
+    "difficulty": "Easy",
+    "tutor": "Load cell uses strain gauges to measure force."
+  },
+  {
+    "question": "A pressure transducer typically uses",
+    "choices": [
+      "Piezoresistive or capacitive sensing",
+      "Thermocouple",
+      "RTD",
+      "Photodiode"
+    ],
+    "answer": 0,
+    "topic": "Transducers",
+    "difficulty": "Moderate",
+    "tutor": "Pressure sensors convert pressure to electrical signal."
+  },
+  {
+    "question": "A pH sensor measures",
+    "choices": [
+      "Hydrogen ion concentration",
+      "Oxygen level",
+      "Carbon dioxide",
+      "Temperature"
+    ],
+    "answer": 0,
+    "topic": "Sensors",
+    "difficulty": "Moderate",
+    "tutor": "pH sensor uses glass electrode and reference electrode."
+  },
+  {
+    "question": "An electrochemical gas sensor detects gases like",
+    "choices": [
+      "CO, H₂S, O₂",
+      "Only CO",
+      "Only O₂",
+      "Only CO₂"
+    ],
+    "answer": 0,
+    "topic": "Sensors",
+    "difficulty": "Difficult",
+    "tutor": "Electrochemical sensors generate current proportional to gas concentration."
+  },
+  {
+    "question": "A NDIR (Non-Dispersive Infrared) sensor is used to detect",
+    "choices": [
+      "CO₂ and hydrocarbons",
+      "Temperature",
+      "Pressure",
+      "Humidity"
+    ],
+    "answer": 0,
+    "topic": "Sensors",
+    "difficulty": "Difficult",
+    "tutor": "NDIR measures gas absorption at specific IR wavelengths."
+  },
+  {
+    "question": "A humidity sensor is also called a",
+    "choices": [
+      "Hygrometer",
+      "Thermometer",
+      "Barometer",
+      "Anemometer"
+    ],
+    "answer": 0,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Hygrometer measures relative humidity."
+  },
+  {
+    "question": "A flow meter measures",
+    "choices": [
+      "Flow rate of fluid",
+      "Temperature",
+      "Pressure",
+      "Level"
+    ],
+    "answer": 0,
+    "topic": "Transducers",
+    "difficulty": "Easy",
+    "tutor": "Flow meters include electromagnetic, ultrasonic, and turbine types."
+  },
+  {
+    "question": "A level sensor is used to measure",
+    "choices": [
+      "Height of liquid or solid in a tank",
+      "Flow rate",
+      "Pressure",
+      "Temperature"
+    ],
+    "answer": 0,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Level sensors include ultrasonic, capacitive, and radar types."
+  },
+  {
+    "question": "A tachometer measures",
+    "choices": [
+      "Rotational speed",
+      "Temperature",
+      "Pressure",
+      "Humidity"
+    ],
+    "answer": 0,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Tachometer is used for RPM measurement."
+  },
+  {
+    "question": "An encoder converts",
+    "choices": [
+      "Rotational position to digital signal",
+      "Temperature to voltage",
+      "Pressure to current",
+      "Light to voltage"
+    ],
+    "answer": 0,
+    "topic": "Interfacing Techniques",
+    "difficulty": "Moderate",
+    "tutor": "Encoders provide position feedback for motion control."
+  },
+  {
+    "question": "Data communication is defined as the exchange of data between",
+    "choices": [
+      "Two devices via some form of transmission medium",
+      "One device only",
+      "Multiple devices without medium",
+      "Only wireless devices"
+    ],
+    "answer": 0,
+    "topic": "Intro to Data Communications",
+    "difficulty": "Easy",
+    "tutor": "Data communication requires at least two devices and a transmission medium."
+  },
+  {
+    "question": "The effectiveness of a data communication system depends on",
+    "choices": [
+      "Only speed",
+      "Only cost",
+      "Delivery, accuracy, timeliness",
+      "Only reliability"
+    ],
+    "answer": 2,
+    "topic": "Intro to Data Communications",
+    "difficulty": "Easy",
+    "tutor": "Four characteristics: delivery, accuracy, timeliness, and jitter."
+  },
+  {
+    "question": "In a simplex mode of communication, data flows",
+    "choices": [
+      "In both directions simultaneously",
+      "In one direction only",
+      "In both directions but one at a time",
+      "Not at all"
+    ],
+    "answer": 1,
+    "topic": "Transmission Modes",
+    "difficulty": "Easy",
+    "tutor": "Simplex: radio broadcast, keyboard to monitor."
+  },
+  {
+    "question": "In half-duplex mode, data flows",
+    "choices": [
+      "One direction only",
+      "Both directions simultaneously",
+      "Both directions but one at a time",
+      "No direction"
+    ],
+    "answer": 2,
+    "topic": "Transmission Modes",
+    "difficulty": "Easy",
+    "tutor": "Half-duplex: walkie-talkie."
+  },
+  {
+    "question": "In full-duplex mode, data flows",
+    "choices": [
+      "One direction only",
+      "Both directions but one at a time",
+      "Both directions simultaneously",
+      "Only one way at a time"
+    ],
+    "answer": 2,
+    "topic": "Transmission Modes",
+    "difficulty": "Easy",
+    "tutor": "Full-duplex: telephone."
+  },
+  {
+    "question": "A point-to-point topology connects",
+    "choices": [
+      "One device to multiple devices",
+      "Two devices directly",
+      "Multiple devices in a ring",
+      "Multiple devices in a star"
+    ],
+    "answer": 1,
+    "topic": "Network Topology",
+    "difficulty": "Easy",
+    "tutor": "Point-to-point is the simplest topology."
+  },
+  {
+    "question": "In a star topology, all devices connect to a",
+    "choices": [
+      "Ring",
+      "Central hub or switch",
+      "Bus",
+      "Mesh"
+    ],
+    "answer": 1,
+    "topic": "Network Topology",
+    "difficulty": "Easy",
+    "tutor": "Star is common in Ethernet LANs."
+  },
+  {
+    "question": "In a bus topology, all devices share a",
+    "choices": [
+      "Ring",
+      "Central hub",
+      "Single cable",
+      "Mesh of connections"
+    ],
+    "answer": 2,
+    "topic": "Network Topology",
+    "difficulty": "Easy",
+    "tutor": "Bus topology uses terminators to prevent signal reflection."
+  },
+  {
+    "question": "In a ring topology, each device is connected to",
+    "choices": [
+      "A central hub",
+      "A single cable",
+      "Two other devices forming a loop",
+      "All other devices"
+    ],
+    "answer": 2,
+    "topic": "Network Topology",
+    "difficulty": "Easy",
+    "tutor": "Ring uses token passing for access control."
+  },
+  {
+    "question": "A mesh topology provides",
+    "choices": [
+      "Low cost",
+      "Simple cabling",
+      "Easy troubleshooting",
+      "Redundant paths and high reliability"
+    ],
+    "answer": 3,
+    "topic": "Network Topology",
+    "difficulty": "Moderate",
+    "tutor": "Mesh is expensive but fault-tolerant."
+  },
+  {
+    "question": "Two-wire transmission uses",
+    "choices": [
+      "Two pairs: one for transmit, one for receive",
+      "Four wires total",
+      "One pair of wires for both transmit and receive",
+      "Coaxial cable"
+    ],
+    "answer": 2,
+    "topic": "Two-wire vs Four-wire",
+    "difficulty": "Moderate",
+    "tutor": "Two-wire is half-duplex typically."
+  },
+  {
+    "question": "Four-wire transmission uses",
+    "choices": [
+      "One wire for transmit, three for receive",
+      "Two wires total",
+      "One pair for transmit, one pair for receive",
+      "Fiber optic"
+    ],
+    "answer": 2,
+    "topic": "Two-wire vs Four-wire",
+    "difficulty": "Moderate",
+    "tutor": "Four-wire enables full-duplex communication."
+  },
+  {
+    "question": "A hybrid circuit uses",
+    "choices": [
+      "A switch",
+      "A router",
+      "A modem",
+      "A transformer to convert four-wire to two-wire"
+    ],
+    "answer": 3,
+    "topic": "Two-wire vs Four-wire",
+    "difficulty": "Difficult",
+    "tutor": "Hybrid coil is used in telephone exchanges."
+  },
+  {
+    "question": "Asynchronous transmission uses",
+    "choices": [
+      "A common clock signal",
+      "No synchronization",
+      "Start and stop bits for each character",
+      "Only stop bits"
+    ],
+    "answer": 2,
+    "topic": "Synchronization Types",
+    "difficulty": "Easy",
+    "tutor": "Asynchronous is simple but has overhead."
+  },
+  {
+    "question": "Synchronous transmission uses",
+    "choices": [
+      "Start and stop bits",
+      "No clock",
+      "A common clock or sync characters",
+      "Only start bits"
+    ],
+    "answer": 2,
+    "topic": "Synchronization Types",
+    "difficulty": "Easy",
+    "tutor": "Synchronous is more efficient for large blocks."
+  },
+  {
+    "question": "A multiplexer (MUX) combines",
+    "choices": [
+      "One signal into multiple channels",
+      "Digital to analog",
+      "Multiple signals into one transmission channel",
+      "Analog to digital"
+    ],
+    "answer": 2,
+    "topic": "Network Components",
+    "difficulty": "Easy",
+    "tutor": "MUX increases channel utilization."
+  },
+  {
+    "question": "A concentrator is a type of",
+    "choices": [
+      "Router",
+      "Switch",
+      "Multiplexer that collects data from low-speed lines",
+      "Modem"
+    ],
+    "answer": 2,
+    "topic": "Network Components",
+    "difficulty": "Moderate",
+    "tutor": "Concentrator aggregates traffic."
+  },
+  {
+    "question": "A Front End Processor (FEP) offloads",
+    "choices": [
+      "Data storage",
+      "Printing",
+      "Communication tasks from the main CPU",
+      "User interface"
+    ],
+    "answer": 2,
+    "topic": "Network Components",
+    "difficulty": "Moderate",
+    "tutor": "FEP handles line control and error checking."
+  },
+  {
+    "question": "RS-232 is a standard for",
+    "choices": [
+      "Parallel communication",
+      "Ethernet",
+      "Serial communication interface",
+      "USB"
+    ],
+    "answer": 2,
+    "topic": "Serial Interface",
+    "difficulty": "Easy",
+    "tutor": "RS-232 defines voltage levels and pin assignments."
+  },
+  {
+    "question": "In cryptography, encryption is the process of",
+    "choices": [
+      "Converting ciphertext to plaintext",
+      "Hashing data",
+      "Converting plaintext to ciphertext",
+      "Compressing data"
+    ],
+    "answer": 2,
+    "topic": "Security/Cryptography",
+    "difficulty": "Easy",
+    "tutor": "Decryption reverses encryption."
+  },
+  {
+    "question": "Symmetric-key cryptography uses",
+    "choices": [
+      "Different keys for encryption and decryption",
+      "No key",
+      "Same key for encryption and decryption",
+      "Public key only"
+    ],
+    "answer": 2,
+    "topic": "Security/Cryptography",
+    "difficulty": "Easy",
+    "tutor": "Examples: AES, DES."
+  },
+  {
+    "question": "Asymmetric-key cryptography uses",
+    "choices": [
+      "Same key for both",
+      "Only public key",
+      "Only private key",
+      "Public and private keys"
+    ],
+    "answer": 3,
+    "topic": "Security/Cryptography",
+    "difficulty": "Easy",
+    "tutor": "RSA is an example."
+  },
+  {
+    "question": "The OSI model has how many layers?",
+    "choices": [
+      "5",
+      "4",
+      "7",
+      "6"
+    ],
+    "answer": 2,
+    "topic": "OSI Model",
+    "difficulty": "Easy",
+    "tutor": "Physical, Data Link, Network, Transport, Session, Presentation, Application."
+  },
+  {
+    "question": "Which OSI layer is responsible for routing?",
+    "choices": [
+      "Data link layer",
+      "Transport layer",
+      "Network layer",
+      "Physical layer"
+    ],
+    "answer": 2,
+    "topic": "OSI Model",
+    "difficulty": "Easy",
+    "tutor": "Network layer handles logical addressing and routing."
+  },
+  {
+    "question": "The data link layer is responsible for",
+    "choices": [
+      "Routing",
+      "Session management",
+      "Encryption",
+      "Error detection and framing"
+    ],
+    "answer": 3,
+    "topic": "OSI Model",
+    "difficulty": "Easy",
+    "tutor": "Data link layer uses MAC addresses."
+  },
+  {
+    "question": "TCP/IP model has how many layers?",
+    "choices": [
+      "5",
+      "7",
+      "6",
+      "4"
+    ],
+    "answer": 3,
+    "topic": "TCP/IP",
+    "difficulty": "Easy",
+    "tutor": "Application, Transport, Internet, Network Access."
+  },
+  {
+    "question": "TCP provides",
+    "choices": [
+      "Connectionless unreliable delivery",
+      "Broadcast",
+      "Connection-oriented reliable delivery",
+      "Multicast"
+    ],
+    "answer": 2,
+    "topic": "TCP/IP",
+    "difficulty": "Easy",
+    "tutor": "TCP has flow control and error recovery."
+  },
+  {
+    "question": "UDP provides",
+    "choices": [
+      "Connection-oriented reliable delivery",
+      "Stream control",
+      "Connectionless unreliable delivery",
+      "Error correction"
+    ],
+    "answer": 2,
+    "topic": "TCP/IP",
+    "difficulty": "Easy",
+    "tutor": "UDP is faster but no guaranteed delivery."
+  },
+  {
+    "question": "IP is responsible for",
+    "choices": [
+      "Error detection",
+      "Flow control",
+      "Addressing and routing packets",
+      "Session establishment"
+    ],
+    "answer": 2,
+    "topic": "TCP/IP",
+    "difficulty": "Easy",
+    "tutor": "IPv4 and IPv6 are network layer protocols."
+  },
+  {
+    "question": "A character-oriented protocol uses",
+    "choices": [
+      "Bit stuffing",
+      "Byte stuffing only",
+      "Special characters to frame data",
+      "Time slots"
+    ],
+    "answer": 2,
+    "topic": "Protocols",
+    "difficulty": "Moderate",
+    "tutor": "Example: BISYNC (Binary Synchronous Communication)."
+  },
+  {
+    "question": "A bit-oriented protocol uses",
+    "choices": [
+      "Character stuffing",
+      "Start/stop bits",
+      "Bit stuffing for transparency",
+      "No flags"
+    ],
+    "answer": 2,
+    "topic": "Protocols",
+    "difficulty": "Moderate",
+    "tutor": "Example: HDLC (High-Level Data Link Control)."
+  },
+  {
+    "question": "HDLC stands for",
+    "choices": [
+      "High-Definition Link Control",
+      "Hybrid Data Link Control",
+      "High-Level Data Link Control",
+      "High-Level Digital Link Control"
+    ],
+    "answer": 2,
+    "topic": "Protocols",
+    "difficulty": "Easy",
+    "tutor": "HDLC is a bit-oriented protocol."
+  },
+  {
+    "question": "SNA (Systems Network Architecture) was developed by",
+    "choices": [
+      "Microsoft",
+      "Apple",
+      "IBM",
+      "Cisco"
+    ],
+    "answer": 2,
+    "topic": "SNA",
+    "difficulty": "Moderate",
+    "tutor": "SNA is IBM's proprietary networking architecture."
+  },
+  {
+    "question": "A LAN (Local Area Network) covers",
+    "choices": [
+      "City-wide",
+      "Country-wide",
+      "Small geographic area like a building",
+      "Worldwide"
+    ],
+    "answer": 2,
+    "topic": "LAN/MAN/WAN",
+    "difficulty": "Easy",
+    "tutor": "LAN examples: Ethernet, Wi-Fi."
+  },
+  {
+    "question": "A MAN (Metropolitan Area Network) covers",
+    "choices": [
+      "A building",
+      "A country",
+      "A city or metropolitan area",
+      "The globe"
+    ],
+    "answer": 2,
+    "topic": "LAN/MAN/WAN",
+    "difficulty": "Easy",
+    "tutor": "MAN example: cable TV network."
+  },
+  {
+    "question": "A WAN (Wide Area Network) covers",
+    "choices": [
+      "A single room",
+      "A building",
+      "Large geographic area (countries/continents)",
+      "A campus"
+    ],
+    "answer": 2,
+    "topic": "LAN/MAN/WAN",
+    "difficulty": "Easy",
+    "tutor": "WAN example: Internet."
+  },
+  {
+    "question": "GAN (Global Area Network) refers to",
+    "choices": [
+      "Local network",
+      "City network",
+      "Worldwide connectivity using satellites",
+      "Campus network"
+    ],
+    "answer": 2,
+    "topic": "LAN/MAN/WAN",
+    "difficulty": "Moderate",
+    "tutor": "GAN includes satellite and mobile networks."
+  },
+  {
+    "question": "ISDN stands for",
+    "choices": [
+      "International Standard Data Network",
+      "Integrated Serial Data Network",
+      "Integrated Services Digital Network",
+      "Internet Services Digital Network"
+    ],
+    "answer": 2,
+    "topic": "ISDN",
+    "difficulty": "Easy",
+    "tutor": "ISDN provides digital voice and data over telephone lines."
+  },
+  {
+    "question": "B-ISDN stands for",
+    "choices": [
+      "Basic ISDN",
+      "Backup ISDN",
+      "Broadband Integrated Services Digital Network",
+      "Binary ISDN"
+    ],
+    "answer": 2,
+    "topic": "ISDN",
+    "difficulty": "Moderate",
+    "tutor": "B-ISDN uses ATM (Asynchronous Transfer Mode)."
+  },
+  {
+    "question": "Ethernet is an example of",
+    "choices": [
+      "WAN technology",
+      "MAN technology",
+      "LAN technology",
+      "PAN technology"
+    ],
+    "answer": 2,
+    "topic": "LAN",
+    "difficulty": "Easy",
+    "tutor": "Ethernet uses CSMA/CD (now mostly switched)."
+  },
+  {
+    "question": "Token Ring is a",
+    "choices": [
+      "WAN protocol",
+      "Wireless protocol",
+      "LAN protocol using token passing",
+      "Satellite protocol"
+    ],
+    "answer": 2,
+    "topic": "LAN",
+    "difficulty": "Moderate",
+    "tutor": "Token Ring was developed by IBM."
+  },
+  {
+    "question": "FDDI stands for",
+    "choices": [
+      "Fast Data Digital Interface",
+      "Fiber Digital Data Interface",
+      "Fiber Distributed Data Interface",
+      "Fast Distributed Data Interface"
+    ],
+    "answer": 2,
+    "topic": "LAN",
+    "difficulty": "Difficult",
+    "tutor": "FDDI is a 100 Mbps fiber optic ring network."
+  },
+  {
+    "question": "ATM (Asynchronous Transfer Mode) uses",
+    "choices": [
+      "Variable-size frames",
+      "Packets only",
+      "Fixed-size cells (53 bytes)",
+      "Segments"
+    ],
+    "answer": 2,
+    "topic": "WAN",
+    "difficulty": "Difficult",
+    "tutor": "ATM cell has 5-byte header and 48-byte payload."
+  },
+  {
+    "question": "Frame Relay is a",
+    "choices": [
+      "Circuit-switched technology",
+      "LAN technology",
+      "Packet-switched WAN technology",
+      "Satellite technology"
+    ],
+    "answer": 2,
+    "topic": "WAN",
+    "difficulty": "Moderate",
+    "tutor": "Frame Relay is used for WAN connectivity."
+  },
+  {
+    "question": "A modem converts",
+    "choices": [
+      "Digital to digital",
+      "Analog to analog",
+      "Digital to analog and analog to digital",
+      "Only digital to analog"
+    ],
+    "answer": 2,
+    "topic": "Network Components",
+    "difficulty": "Easy",
+    "tutor": "Modem stands for modulator-demodulator."
+  },
+  {
+    "question": "A hub operates at which OSI layer?",
+    "choices": [
+      "Data link layer",
+      "Network layer",
+      "Physical layer",
+      "Transport layer"
+    ],
+    "answer": 2,
+    "topic": "Network Components",
+    "difficulty": "Easy",
+    "tutor": "Hub repeats signals, no intelligence."
+  },
+  {
+    "question": "A switch operates at which OSI layer?",
+    "choices": [
+      "Physical layer",
+      "Network layer",
+      "Data link layer",
+      "Application layer"
+    ],
+    "answer": 2,
+    "topic": "Network Components",
+    "difficulty": "Easy",
+    "tutor": "Switch uses MAC addresses."
+  },
+  {
+    "question": "A router operates at which OSI layer?",
+    "choices": [
+      "Data link layer",
+      "Physical layer",
+      "Network layer",
+      "Transport layer"
+    ],
+    "answer": 2,
+    "topic": "Network Components",
+    "difficulty": "Easy",
+    "tutor": "Router uses IP addresses."
+  },
+  {
+    "question": "A gateway operates at",
+    "choices": [
+      "Physical layer",
+      "Data link layer",
+      "All OSI layers",
+      "Network layer"
+    ],
+    "answer": 2,
+    "topic": "Network Components",
+    "difficulty": "Moderate",
+    "tutor": "Gateway connects dissimilar networks."
+  },
+  {
+    "question": "NIC stands for",
+    "choices": [
+      "Network Internet Controller",
+      "Node Interface Card",
+      "Network Interface Card",
+      "Network Integrated Circuit"
+    ],
+    "answer": 2,
+    "topic": "Network Components",
+    "difficulty": "Easy",
+    "tutor": "NIC provides physical connection to network."
+  }
+]

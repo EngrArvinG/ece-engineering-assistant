@@ -1,0 +1,279 @@
+/* ECE ENGINEERING ASSISTANT
+   Main Website Styles
+*/
+
+:root {
+    --background: #071426;
+    --surface: #10243d;
+    --surface-light: #16304d;
+    --primary: #13bde8;
+    --text: #f1f7ff;
+    --muted: #a9bbce;
+    --border: #24415f;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background: #0b1c31;
+    border-bottom: 1px solid var(--border);
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--primary);
+    color: #061426;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.brand h1 {
+    font-size: 18px;
+}
+
+.brand p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.navigation {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.navigation a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.navigation a:hover {
+    color: var(--primary);
+}
+
+/* HERO */
+
+.hero {
+    padding: 90px 8%;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at top, #163d60 0%, transparent 65%),
+        var(--background);
+}
+
+.eyebrow {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.2;
+    max-width: 850px;
+    margin: auto;
+}
+
+.hero > p:not(.eyebrow) {
+    color: var(--muted);
+    max-width: 650px;
+    margin: 20px auto 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #061426;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.hero-button:hover {
+    background: #72dcf6;
+    transform: translateY(-2px);
+}
+
+/* SERVICES */
+
+.services {
+    padding: 65px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.section-heading > p:last-child {
+    color: var(--muted);
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.service-card {
+    padding: 25px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    transition: 0.25s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+    background: var(--surface-light);
+}
+
+.card-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.service-card a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* INFORMATION SECTIONS */
+
+.information,
+.about {
+    margin: 25px 7%;
+    padding: 35px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.information h2,
+.about h2 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.information p,
+.about p {
+    color: var(--muted);
+}
+
+/* FOOTER */
+
+.footer {
+    text-align: center;
+    padding: 35px 15px;
+    margin-top: 60px;
+    background: #0b1c31;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.footer p {
+    margin: 5px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 5%;
+    }
+
+    .brand h1 {
+        font-size: 16px;
+    }
+
+    .navigation {
+        gap: 18px;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .services {
+        padding: 45px 5%;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .information,
+    .about {
+        margin: 18px 5%;
+        padding: 24px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+}
