@@ -1,0 +1,1302 @@
+[
+  {
+    "question": "For a circuit with N nodes, the number of independent node equations is",
+    "choices": [
+      "N",
+      "N-1",
+      "N+1",
+      "2N"
+    ],
+    "answer": 1,
+    "topic": "Mesh and Node Equations",
+    "difficulty": "Moderate",
+    "tutor": "One node is reference, so N-1 independent equations."
+  },
+  {
+    "question": "The stack pointer (SP) points to",
+    "choices": [
+      "Next instruction",
+      "Top of stack in memory",
+      "Accumulator",
+      "I/O port"
+    ],
+    "answer": 1,
+    "topic": "Microprocessor Unit",
+    "difficulty": "Moderate",
+    "tutor": "Stack grows downward or upward depending on architecture."
+  },
+  {
+    "question": "An integrator in a control system improves",
+    "choices": [
+      "Transient response",
+      "Steady-state accuracy (reduces ess)",
+      "Stability",
+      "Bandwidth"
+    ],
+    "answer": 1,
+    "topic": "Steady State Analysis and Frequency Response",
+    "difficulty": "Moderate",
+    "tutor": "Integral action increases system type, eliminating steady-state error."
+  },
+  {
+    "question": "An interrupt service routine (ISR) is",
+    "choices": [
+      "A special program executed when interrupt occurs",
+      "The main program",
+      "A memory test routine",
+      "A data transfer routine"
+    ],
+    "answer": 0,
+    "topic": "I/O Subsystem",
+    "difficulty": "Moderate",
+    "tutor": "ISR handles the interrupt and returns to main code."
+  },
+  {
+    "question": "In an NPN transistor, the majority carriers in the emitter are",
+    "choices": [
+      "Holes",
+      "Electrons",
+      "Ions",
+      "Protons"
+    ],
+    "answer": 1,
+    "topic": "BJT",
+    "difficulty": "Easy",
+    "tutor": "NPN: emitter is N-type, electrons are majority."
+  },
+  {
+    "question": "The output of a UJT relaxation oscillator is",
+    "choices": [
+      "Square wave",
+      "Sawtooth wave",
+      "Sine wave",
+      "Triangle wave"
+    ],
+    "answer": 1,
+    "topic": "UJT and PUT",
+    "difficulty": "Easy",
+    "tutor": "Capacitor charging/discharging produces sawtooth at emitter."
+  },
+  {
+    "question": "Relative permittivity εᵣ is defined as",
+    "choices": [
+      "ε₀/ε",
+      "μ/μ₀",
+      "ε/ε₀",
+      "μ₀/μ"
+    ],
+    "answer": 2,
+    "topic": "Dielectric and Magnetic Materials",
+    "difficulty": "Easy",
+    "tutor": "εᵣ = ε/ε₀, dimensionless."
+  },
+  {
+    "question": "In a first-order RC circuit, the capacitor voltage reaches approximately 63.2% of final value after",
+    "choices": [
+      "1τ",
+      "3τ",
+      "5τ",
+      "0.5τ"
+    ],
+    "answer": 0,
+    "topic": "Transient Analysis",
+    "difficulty": "Easy",
+    "tutor": "Vc = Vf (1 - e^{-t/τ}); at t=τ, Vc = 0.632 Vf."
+  },
+  {
+    "question": "The gain crossover frequency is where",
+    "choices": [
+      "|G(jω)H(jω)| = 1 (0 dB)",
+      "Phase = -180°",
+      "Gain margin is zero",
+      "Phase margin is zero"
+    ],
+    "answer": 0,
+    "topic": "Steady State Analysis and Frequency Response",
+    "difficulty": "Moderate",
+    "tutor": "Gain crossover ωgc satisfies |GH|=1."
+  },
+  {
+    "question": "A master-slave flip-flop eliminates",
+    "choices": [
+      "Propagation delay",
+      "Setup time",
+      "Race condition",
+      "Clock skew"
+    ],
+    "answer": 2,
+    "topic": "Sequential Logic Circuits",
+    "difficulty": "Difficult",
+    "tutor": "Master-slave avoids racing by using two latches with opposite clock phases."
+  },
+  {
+    "question": "Force per unit length between two parallel conductors carrying I₁ and I₂ separated by d is",
+    "choices": [
+      "μ₀I₁I₂/(2πd)",
+      "μ₀I₁I₂/(2d)",
+      "μ₀I₁I₂/(πd)",
+      "2μ₀I₁I₂/(πd)"
+    ],
+    "answer": 0,
+    "topic": "Steady Electric and Magnetic Fields",
+    "difficulty": "Difficult",
+    "tutor": "F/L = μ₀I₁I₂/(2πd), attractive for same direction."
+  },
+  {
+    "question": "Building Management System (BMS) controls",
+    "choices": [
+      "Only lighting",
+      "Only HVAC",
+      "HVAC, lighting, security, fire safety",
+      "Only security"
+    ],
+    "answer": 2,
+    "topic": "Building Management Systems",
+    "difficulty": "Easy",
+    "tutor": "BMS integrates multiple building subsystems for energy efficiency and comfort."
+  },
+  {
+    "question": "The Boolean expression A(A + B) simplifies to",
+    "choices": [
+      "B",
+      "A + B",
+      "A",
+      "AB"
+    ],
+    "answer": 2,
+    "topic": "Boolean Algebra and Logic Gates",
+    "difficulty": "Difficult",
+    "tutor": "A(A+B) = A (absorption law)."
+  },
+  {
+    "question": "In a purely inductive AC circuit, current lags voltage by",
+    "choices": [
+      "0°",
+      "90°",
+      "180°",
+      "45°"
+    ],
+    "answer": 1,
+    "topic": "Solution to AC Network Problems",
+    "difficulty": "Easy",
+    "tutor": "Inductor: V leads I by 90° (I lags V)."
+  },
+  {
+    "question": "The instruction JNZ label means",
+    "choices": [
+      "Jump if zero",
+      "Jump if not zero",
+      "Jump always",
+      "No jump"
+    ],
+    "answer": 1,
+    "topic": "Assembly Programming",
+    "difficulty": "Moderate",
+    "tutor": "JNZ jumps if Zero flag = 0."
+  },
+  {
+    "question": "The impedance of a 10 Ω resistor in series with a 20 Ω inductive reactance is",
+    "choices": [
+      "30∠0° Ω",
+      "22.36∠63.4° Ω",
+      "10∠90° Ω",
+      "20∠90° Ω"
+    ],
+    "answer": 1,
+    "topic": "Impedance and Admittance",
+    "difficulty": "Moderate",
+    "tutor": "Z = √(10²+20²) = 22.36 Ω, θ = tan⁻¹(20/10)=63.4°."
+  },
+  {
+    "question": "A capacitive sensor detects",
+    "choices": [
+      "Magnetic field",
+      "Changes in capacitance due to proximity or dielectric",
+      "Temperature",
+      "Light intensity"
+    ],
+    "answer": 1,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Capacitive sensors detect non-metallic objects through dielectric change."
+  },
+  {
+    "question": "The resolution of an ADC is determined by",
+    "choices": [
+      "Reference voltage",
+      "Number of bits",
+      "Sampling rate",
+      "Input impedance"
+    ],
+    "answer": 1,
+    "topic": "Data Acquisition",
+    "difficulty": "Moderate",
+    "tutor": "Resolution = Vref / 2ⁿ for n-bit ADC."
+  },
+  {
+    "question": "A JFET has three terminals called",
+    "choices": [
+      "Emitter, base, collector",
+      "Source, drain, gate",
+      "Anode, cathode, gate",
+      "Cathode, plate, grid"
+    ],
+    "answer": 1,
+    "topic": "FET",
+    "difficulty": "Easy",
+    "tutor": "JFET: Source, Drain, Gate."
+  },
+  {
+    "question": "An LED emits light when",
+    "choices": [
+      "Reverse biased",
+      "Zero biased",
+      "Forward biased",
+      "In breakdown"
+    ],
+    "answer": 2,
+    "topic": "Special Diode Applications",
+    "difficulty": "Easy",
+    "tutor": "Electron-hole recombination releases photons in forward bias."
+  },
+  {
+    "question": "A half-adder adds",
+    "choices": [
+      "Two bits without carry-in",
+      "Two bits with carry-in",
+      "Three bits",
+      "Four bits"
+    ],
+    "answer": 0,
+    "topic": "Combinational Logic",
+    "difficulty": "Easy",
+    "tutor": "Half-adder: sum = A⊕B, carry = A·B."
+  },
+  {
+    "question": "Isolated I/O (port-mapped I/O) uses",
+    "choices": [
+      "Same address space as memory",
+      "Separate address space with special IN/OUT instructions",
+      "No address",
+      "Cache only"
+    ],
+    "answer": 1,
+    "topic": "I/O Subsystem",
+    "difficulty": "Moderate",
+    "tutor": "Isolated I/O uses dedicated I/O instructions."
+  },
+  {
+    "question": "A PUT (Programmable Unijunction Transistor) is actually a",
+    "choices": [
+      "UJT",
+      "Small SCR",
+      "TRIAC",
+      "DIAC"
+    ],
+    "answer": 1,
+    "topic": "UJT and PUT",
+    "difficulty": "Difficult",
+    "tutor": "PUT is a small SCR with gate tied to anode base."
+  },
+  {
+    "question": "The minimum anode current required to turn on an SCR after gate pulse is removed is called",
+    "choices": [
+      "Holding current",
+      "Latching current",
+      "Gate trigger current",
+      "Breakover voltage"
+    ],
+    "answer": 1,
+    "topic": "SCRs and Thyristors",
+    "difficulty": "Difficult",
+    "tutor": "Latching current ensures SCR remains on after gate signal is removed."
+  },
+  {
+    "question": "For a unit ramp input, a Type-1 system has steady-state error",
+    "choices": [
+      "0",
+      "1/Kv",
+      "∞",
+      "1/(1+Kp)"
+    ],
+    "answer": 1,
+    "topic": "Steady State Analysis and Frequency Response",
+    "difficulty": "Moderate",
+    "tutor": "Kv = velocity error constant; ess = 1/Kv."
+  },
+  {
+    "question": "An Algorithmic State Machine (ASM) chart is used to",
+    "choices": [
+      "Design sequential circuits",
+      "Debug combinational logic",
+      "Measure power consumption",
+      "Synthesize analog circuits"
+    ],
+    "answer": 0,
+    "topic": "Algorithmic State Machine",
+    "difficulty": "Easy",
+    "tutor": "ASM chart is a flowchart-like representation for finite state machines."
+  },
+  {
+    "question": "In enhancement-mode MOSFET, the channel exists only when",
+    "choices": [
+      "VGS < Vth",
+      "VGS > Vth",
+      "VDS > 0",
+      "VDS < 0"
+    ],
+    "answer": 1,
+    "topic": "FET",
+    "difficulty": "Moderate",
+    "tutor": "Enhancement MOSFET: threshold voltage required."
+  },
+  {
+    "question": "The selectivity of a resonant circuit is measured by",
+    "choices": [
+      "Bandwidth",
+      "Quality factor Q",
+      "Resonant frequency",
+      "Impedance"
+    ],
+    "answer": 1,
+    "topic": "Resonance",
+    "difficulty": "Easy",
+    "tutor": "Higher Q means narrower bandwidth and better selectivity."
+  },
+  {
+    "question": "Admittance Y is the reciprocal of",
+    "choices": [
+      "Resistance",
+      "Reactance",
+      "Impedance",
+      "Conductance"
+    ],
+    "answer": 2,
+    "topic": "Impedance and Admittance",
+    "difficulty": "Easy",
+    "tutor": "Y = 1/Z, unit Siemens (S)."
+  },
+  {
+    "question": "An SR latch in forbidden state occurs when",
+    "choices": [
+      "S=0, R=0",
+      "S=1, R=1",
+      "S=1, R=0",
+      "S=0, R=1"
+    ],
+    "answer": 1,
+    "topic": "Asynchronous Sequential Logic",
+    "difficulty": "Moderate",
+    "tutor": "S=R=1 causes unpredictable output (invalid for NAND latch)."
+  },
+  {
+    "question": "Mutual inductance M between two coils depends on",
+    "choices": [
+      "Resistance only",
+      "Number of turns, core material, and geometry",
+      "Capacitance only",
+      "Frequency only"
+    ],
+    "answer": 1,
+    "topic": "Coupled and Magnetic Circuits",
+    "difficulty": "Easy",
+    "tutor": "M = k√(L₁L₂), where k is coupling coefficient."
+  },
+  {
+    "question": "A Widlar current source uses",
+    "choices": [
+      "Large resistor in collector",
+      "Resistor in emitter to produce small currents",
+      "Capacitor feedback",
+      "Inductor load"
+    ],
+    "answer": 1,
+    "topic": "Current Mirrors and Current Sources",
+    "difficulty": "Difficult",
+    "tutor": "Emitter degeneration resistor allows small Io without large R."
+  },
+  {
+    "question": "The voltage regulation of a power supply is defined as",
+    "choices": [
+      "(VFL - VNL)/VNL × 100%",
+      "(VNL - VFL)/VFL × 100%",
+      "VFL/VNL × 100%",
+      "VNL/VFL × 100%"
+    ],
+    "answer": 1,
+    "topic": "Voltage Regulation",
+    "difficulty": "Difficult",
+    "tutor": "Lower percentage is better (ideal = 0%)."
+  },
+  {
+    "question": "Series aiding connection of coupled inductors gives total inductance",
+    "choices": [
+      "L₁ + L₂ - 2M",
+      "L₁ + L₂ + 2M",
+      "L₁ + L₂ - M",
+      "L₁ + L₂ + M"
+    ],
+    "answer": 1,
+    "topic": "Coupled and Magnetic Circuits",
+    "difficulty": "Difficult",
+    "tutor": "Series aiding: L_eq = L₁ + L₂ + 2M."
+  },
+  {
+    "question": "A microcontroller includes on-chip",
+    "choices": [
+      "CPU only",
+      "CPU, RAM, ROM, I/O ports, timers",
+      "Only RAM and ROM",
+      "Only I/O ports"
+    ],
+    "answer": 1,
+    "topic": "Microcontrollers",
+    "difficulty": "Easy",
+    "tutor": "Microcontroller is a computer on a chip with integrated peripherals."
+  },
+  {
+    "question": "The control unit (CU) is responsible for",
+    "choices": [
+      "Data storage",
+      "Decoding instructions and generating control signals",
+      "Arithmetic operations",
+      "Memory addressing"
+    ],
+    "answer": 1,
+    "topic": "Microprocessor Unit",
+    "difficulty": "Easy",
+    "tutor": "CU fetches, decodes, and executes instructions."
+  },
+  {
+    "question": "RAM (Random Access Memory) is",
+    "choices": [
+      "Non-volatile",
+      "Volatile",
+      "Read-only",
+      "Sequential access"
+    ],
+    "answer": 1,
+    "topic": "Memory Subsystem",
+    "difficulty": "Easy",
+    "tutor": "RAM loses data when power is removed."
+  },
+  {
+    "question": "In common-emitter configuration, the input is applied to",
+    "choices": [
+      "Collector-emitter",
+      "Base-emitter",
+      "Base-collector",
+      "Emitter-collector"
+    ],
+    "answer": 1,
+    "topic": "BJT Small Signal Analysis",
+    "difficulty": "Easy",
+    "tutor": "Base-emitter is input, collector-emitter is output."
+  },
+  {
+    "question": "The transfer function G(s) = 10/(s²+4s+16) has natural frequency ωn =",
+    "choices": [
+      "2 rad/s",
+      "4 rad/s",
+      "8 rad/s",
+      "16 rad/s"
+    ],
+    "answer": 1,
+    "topic": "System Modeling and Transfer Function",
+    "difficulty": "Difficult",
+    "tutor": "s²+2ζωn s+ωn² = s²+4s+16 → ωn = √16 = 4 rad/s."
+  },
+  {
+    "question": "The resolution of an 8-bit ADC is",
+    "choices": [
+      "1/8",
+      "1/256",
+      "1/1024",
+      "1/16"
+    ],
+    "answer": 1,
+    "topic": "Microcontrollers",
+    "difficulty": "Moderate",
+    "tutor": "8-bit ADC has 256 levels; resolution = Vref/256."
+  },
+  {
+    "question": "Current relationship for ideal transformer is",
+    "choices": [
+      "I₁/I₂ = a",
+      "I₁/I₂ = a²",
+      "I₁/I₂ = 1/a²",
+      "I₁/I₂ = 1/a"
+    ],
+    "answer": 3,
+    "topic": "Coupled and Magnetic Circuits",
+    "difficulty": "Easy",
+    "tutor": "I₁/I₂ = N₂/N₁ = 1/a."
+  },
+  {
+    "question": "The angular frequency ω for a 60 Hz signal is",
+    "choices": [
+      "60 rad/s",
+      "120π rad/s",
+      "60π rad/s",
+      "2π/60 rad/s"
+    ],
+    "answer": 1,
+    "topic": "Solution to AC Network Problems",
+    "difficulty": "Easy",
+    "tutor": "ω = 2πf = 2π × 60 = 120π rad/s."
+  },
+  {
+    "question": "A PAL (Programmable Array Logic) has",
+    "choices": [
+      "Programmable AND array, fixed OR array",
+      "Fixed AND, programmable OR",
+      "Both programmable",
+      "Both fixed"
+    ],
+    "answer": 1,
+    "topic": "Minimization of Combinational Logic Circuits",
+    "difficulty": "Difficult",
+    "tutor": "PAL: programmable AND (product terms), fixed OR."
+  },
+  {
+    "question": "A voltage divider has R1=10Ω, R2=20Ω across 30V. Vout across R2 is",
+    "choices": [
+      "10 V",
+      "15 V",
+      "20 V",
+      "30 V"
+    ],
+    "answer": 2,
+    "topic": "Solution to DC Network Problems",
+    "difficulty": "Easy",
+    "tutor": "Vout = Vin × R2/(R1+R2) = 30 × 20/30 = 20 V."
+  },
+  {
+    "question": "In a 4-variable K-map, adjacent cells differ by",
+    "choices": [
+      "1 bit",
+      "2 bits",
+      "3 bits",
+      "4 bits"
+    ],
+    "answer": 0,
+    "topic": "Minimization of Combinational Logic Circuits",
+    "difficulty": "Moderate",
+    "tutor": "Gray code ordering: only one variable changes between adjacent cells."
+  },
+  {
+    "question": "Cascode connection uses",
+    "choices": [
+      "Common-collector + common-base",
+      "Common-emitter + common-base",
+      "Common-emitter + common-collector",
+      "Two common-emitters"
+    ],
+    "answer": 1,
+    "topic": "Cascade and Cascode Connections",
+    "difficulty": "Difficult",
+    "tutor": "Cascode: CE drives CB for high gain and bandwidth."
+  },
+  {
+    "question": "Speed of EM wave in free space is",
+    "choices": [
+      "√(ε₀/μ₀)",
+      "√(μ₀/ε₀)",
+      "1/(ε₀μ₀)",
+      "1/√(ε₀μ₀)"
+    ],
+    "answer": 3,
+    "topic": "Time-Varying Fields and Maxwell's Equation",
+    "difficulty": "Difficult",
+    "tutor": "c = 1/√(ε₀μ₀) ≈ 3×10⁸ m/s."
+  },
+  {
+    "question": "Superposition theorem applies to",
+    "choices": [
+      "Linear circuits only",
+      "Nonlinear circuits only",
+      "Both linear and nonlinear",
+      "Only AC circuits"
+    ],
+    "answer": 0,
+    "topic": "Network Theorems",
+    "difficulty": "Easy",
+    "tutor": "Superposition is valid only for linear systems."
+  },
+  {
+    "question": "The transfer function of a system is G(s) = 10/(s+5). The time constant is",
+    "choices": [
+      "0.2 s",
+      "5 s",
+      "10 s",
+      "2 s"
+    ],
+    "answer": 0,
+    "topic": "System Modeling and Transfer Function",
+    "difficulty": "Moderate",
+    "tutor": "τ = 1/5 = 0.2 s."
+  },
+  {
+    "question": "A group of 8 cells in a 4-variable K-map eliminates how many variables?",
+    "choices": [
+      "1 variable",
+      "2 variables",
+      "3 variables",
+      "4 variables"
+    ],
+    "answer": 2,
+    "topic": "Minimization of Combinational Logic Circuits",
+    "difficulty": "Difficult",
+    "tutor": "8 cells = 2³ → eliminates 3 variables, leaves 1 variable."
+  },
+  {
+    "question": "A series RLC circuit has L=0.1 H, C=10 μF. The resonant frequency is",
+    "choices": [
+      "159 Hz",
+      "1590 Hz",
+      "50 Hz",
+      "500 Hz"
+    ],
+    "answer": 0,
+    "topic": "Resonance",
+    "difficulty": "Difficult",
+    "tutor": "fr = 1/(2π√(0.1×10×10⁻⁶)) = 1/(2π√(1×10⁻⁶)) = 1/(2π×0.001) ≈ 159 Hz."
+  },
+  {
+    "question": "The maximum power transferred to RL is given by",
+    "choices": [
+      "Vth²/(4Rth)",
+      "Vth²/(2Rth)",
+      "Vth²/Rth",
+      "2Vth²/Rth"
+    ],
+    "answer": 0,
+    "topic": "Network Theorems",
+    "difficulty": "Difficult",
+    "tutor": "Pmax = Vth²/(4Rth) when RL = Rth."
+  },
+  {
+    "question": "The breakaway point on a root locus occurs where",
+    "choices": [
+      "dK/ds = 0",
+      "dK/ds = ∞",
+      "K = 0",
+      "K = ∞"
+    ],
+    "answer": 0,
+    "topic": "Poles/Zeros/Root Locus/Stability Analysis",
+    "difficulty": "Difficult",
+    "tutor": "Breakaway points are where multiple roots meet."
+  },
+  {
+    "question": "A clamper circuit adds",
+    "choices": [
+      "AC component",
+      "DC offset to a waveform",
+      "Harmonic distortion",
+      "Noise"
+    ],
+    "answer": 1,
+    "topic": "Diode Wave Shaping Circuits",
+    "difficulty": "Easy",
+    "tutor": "Clamper shifts waveform vertically."
+  },
+  {
+    "question": "An inductive proximity sensor detects",
+    "choices": [
+      "Non-metallic objects",
+      "Metallic objects",
+      "Liquids",
+      "Gases"
+    ],
+    "answer": 1,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Inductive sensors detect metal targets via eddy current losses."
+  },
+  {
+    "question": "Find the equivalent resistance between A and B: R₁=2Ω, R₂=2Ω, R₃=2Ω all in parallel",
+    "choices": [
+      "0.67 Ω",
+      "2 Ω",
+      "6 Ω",
+      "1.5 Ω"
+    ],
+    "answer": 0,
+    "topic": "Solution to DC Network Problems",
+    "difficulty": "Easy",
+    "tutor": "1/R = 1/2+1/2+1/2=1.5 → R=0.667 Ω."
+  },
+  {
+    "question": "Increasing the proportional gain Kp in a PID controller",
+    "choices": [
+      "Reduces steady-state error but may reduce stability",
+      "Eliminates steady-state error completely",
+      "Increases rise time",
+      "Has no effect"
+    ],
+    "answer": 0,
+    "topic": "Steady State Analysis and Frequency Response",
+    "difficulty": "Moderate",
+    "tutor": "Higher Kp reduces error but can cause oscillations."
+  },
+  {
+    "question": "A 100 μF capacitor is charged to 50 V. The energy stored is",
+    "choices": [
+      "0.125 J",
+      "0.25 J",
+      "0.5 J",
+      "1 J"
+    ],
+    "answer": 0,
+    "topic": "Solution to DC Network Problems",
+    "difficulty": "Moderate",
+    "tutor": "E = ½CV² = 0.5 × 100×10⁻⁶ × 2500 = 0.5 × 0.25 = 0.125 J."
+  },
+  {
+    "question": "A JK flip-flop toggles when J=1, K=1, and clock edge occurs. The toggle means",
+    "choices": [
+      "Q = 0",
+      "Q = 1",
+      "Q becomes Q'",
+      "No change"
+    ],
+    "answer": 2,
+    "topic": "Sequential Logic Circuits",
+    "difficulty": "Moderate",
+    "tutor": "Toggle: Q_next = Q' (output flips)."
+  },
+  {
+    "question": "A conditional output box in ASM is used for",
+    "choices": [
+      "Moore outputs",
+      "Mealy outputs",
+      "Clock signals",
+      "Reset signals"
+    ],
+    "answer": 1,
+    "topic": "Algorithmic State Machine",
+    "difficulty": "Moderate",
+    "tutor": "Conditional outputs are Mealy-type (depend on state and input)."
+  },
+  {
+    "question": "For L₁=4 H, L₂=9 H, k=0.5, mutual inductance is",
+    "choices": [
+      "6 H",
+      "18 H",
+      "4.5 H",
+      "3 H"
+    ],
+    "answer": 3,
+    "topic": "Coupled and Magnetic Circuits",
+    "difficulty": "Moderate",
+    "tutor": "M = k√(L₁L₂) = 0.5 × √(4×9) = 0.5 × 6 = 3 H."
+  },
+  {
+    "question": "The transconductance gm of a BJT is given by",
+    "choices": [
+      "IcVT",
+      "Ic/VT",
+      "β/rπ",
+      "Both B and C"
+    ],
+    "answer": 3,
+    "topic": "BJT Small Signal Analysis",
+    "difficulty": "Difficult",
+    "tutor": "gm = Ic/VT = β/rπ."
+  },
+  {
+    "question": "Interleaved memory improves performance by",
+    "choices": [
+      "Increasing bus width",
+      "Splitting memory into banks for parallel access",
+      "Adding cache",
+      "Reducing clock speed"
+    ],
+    "answer": 1,
+    "topic": "Memory Subsystem",
+    "difficulty": "Difficult",
+    "tutor": "Interleaving reduces effective access time."
+  },
+  {
+    "question": "The system type refers to the number of",
+    "choices": [
+      "Zeros at origin",
+      "Poles at origin",
+      "Poles in RHP",
+      "Zeros in LHP"
+    ],
+    "answer": 1,
+    "topic": "Steady State Analysis and Frequency Response",
+    "difficulty": "Difficult",
+    "tutor": "Type = number of integrators (poles at s=0)."
+  },
+  {
+    "question": "In a parallel RLC circuit at resonance, the impedance is",
+    "choices": [
+      "Maximum",
+      "Minimum",
+      "Zero",
+      "Capacitive"
+    ],
+    "answer": 0,
+    "topic": "Resonance",
+    "difficulty": "Moderate",
+    "tutor": "Parallel resonance: impedance is maximum (purely resistive)."
+  },
+  {
+    "question": "A diode conducts when",
+    "choices": [
+      "Cathode is positive relative to anode",
+      "No voltage applied",
+      "Anode is positive relative to cathode",
+      "AC only"
+    ],
+    "answer": 2,
+    "topic": "Diode Wave Shaping Circuits",
+    "difficulty": "Easy",
+    "tutor": "Forward bias: P-side positive, N-side negative."
+  },
+  {
+    "question": "The closed-loop poles of a unity feedback system with G(s)=K/(s(s+2)) become real and equal when K =",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "topic": "Poles/Zeros/Root Locus/Stability Analysis",
+    "difficulty": "Difficult",
+    "tutor": "Char. eq: s²+2s+K=0; discriminant = 4-4K=0 → K=1 (critically damped)."
+  },
+  {
+    "question": "A synchronous counter has all flip-flops clocked by",
+    "choices": [
+      "Different clocks",
+      "Same clock",
+      "Input pulses",
+      "Output pulses"
+    ],
+    "answer": 1,
+    "topic": "Sequential Logic Circuits",
+    "difficulty": "Easy",
+    "tutor": "Synchronous counter: same clock drives all FFs."
+  },
+  {
+    "question": "A piezoelectric sensor measures",
+    "choices": [
+      "Temperature",
+      "Pressure or acceleration",
+      "Humidity",
+      "Light"
+    ],
+    "answer": 1,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Piezoelectric materials generate charge when mechanically stressed."
+  },
+  {
+    "question": "The dominant pole in a multistage amplifier",
+    "choices": [
+      "Is the highest frequency pole",
+      "Is the lowest frequency pole and determines upper cutoff",
+      "Determines the upper cutoff only",
+      "Has no effect on bandwidth"
+    ],
+    "answer": 1,
+    "topic": "BJT and FET Frequency Response",
+    "difficulty": "Moderate",
+    "tutor": "Dominant pole is closest to origin (lowest frequency)."
+  },
+  {
+    "question": "The transconductance gm of a JFET is given by",
+    "choices": [
+      "Id/Vgs",
+      "2Idss/|Vp| (1 - Vgs/Vp)",
+      "Vgs/Id",
+      "Constant"
+    ],
+    "answer": 1,
+    "topic": "FET Small Signal Analysis",
+    "difficulty": "Difficult",
+    "tutor": "gm = gmo (1 - Vgs/Vp)."
+  },
+  {
+    "question": "The settling time (2% criterion) for a first-order system is approximately",
+    "choices": [
+      "τ",
+      "2τ",
+      "3τ",
+      "4τ"
+    ],
+    "answer": 3,
+    "topic": "LTI Systems and Transient Analysis",
+    "difficulty": "Moderate",
+    "tutor": "Settling time ≈ 4τ for 2% band."
+  },
+  {
+    "question": "Cut-in voltage for silicon diode is approximately",
+    "choices": [
+      "0.3 V",
+      "1.2 V",
+      "0 V",
+      "0.7 V"
+    ],
+    "answer": 3,
+    "topic": "Diode Wave Shaping Circuits",
+    "difficulty": "Easy",
+    "tutor": "Silicon diode turn-on voltage ≈ 0.7 V."
+  },
+  {
+    "question": "The clock speed of a microprocessor is measured in",
+    "choices": [
+      "Hertz (Hz)",
+      "Bits per second",
+      "Bytes",
+      "MIPS"
+    ],
+    "answer": 0,
+    "topic": "Microprocessor Unit",
+    "difficulty": "Easy",
+    "tutor": "Clock frequency (MHz/GHz) determines instruction execution rate."
+  },
+  {
+    "question": "In a block diagram, series connection of two blocks G1 and G2 results in",
+    "choices": [
+      "G1 + G2",
+      "G1 × G2",
+      "G1/(1+G2)",
+      "G2/(1+G1)"
+    ],
+    "answer": 1,
+    "topic": "Block Diagram and Signal Flow Graphs",
+    "difficulty": "Easy",
+    "tutor": "Series blocks multiply: G_eq = G1 × G2."
+  },
+  {
+    "question": "The relationship between Thevenin and Norton equivalents is",
+    "choices": [
+      "Vth = In × Rn",
+      "In = Vth / Rn",
+      "Rn = Rth",
+      "All of the above"
+    ],
+    "answer": 3,
+    "topic": "Network Theorems",
+    "difficulty": "Moderate",
+    "tutor": "Norton and Thevenin are duals with In = Vth/Rth and Rn = Rth."
+  },
+  {
+    "question": "A fiber optic sensor uses",
+    "choices": [
+      "Electrical signals",
+      "Light as sensing medium",
+      "Magnetic field",
+      "Thermal radiation"
+    ],
+    "answer": 1,
+    "topic": "Sensors",
+    "difficulty": "Easy",
+    "tutor": "Fiber optic sensors are immune to EMI and can measure various parameters."
+  },
+  {
+    "question": "The intrinsic stand-off ratio η of a UJT is typically between",
+    "choices": [
+      "0.1 to 0.3",
+      "0.5 to 0.8",
+      "0.8 to 0.9",
+      "0.01 to 0.05"
+    ],
+    "answer": 1,
+    "topic": "UJT and PUT",
+    "difficulty": "Difficult",
+    "tutor": "η is typically 0.5 to 0.8, determined by resistor divider inside UJT."
+  },
+  {
+    "question": "The characteristic equation of a closed-loop system is obtained by setting",
+    "choices": [
+      "Numerator of transfer function to zero",
+      "Denominator of transfer function to zero",
+      "G(s)=0",
+      "H(s)=0"
+    ],
+    "answer": 1,
+    "topic": "Poles/Zeros/Root Locus/Stability Analysis",
+    "difficulty": "Moderate",
+    "tutor": "1 + G(s)H(s) = 0 gives poles of closed-loop system."
+  },
+  {
+    "question": "HVAC stands for",
+    "choices": [
+      "High Voltage AC",
+      "Heating, Ventilation, and Air Conditioning",
+      "Human Voice Activated Control",
+      "Hybrid Voltage AC"
+    ],
+    "answer": 1,
+    "topic": "HVAC Systems",
+    "difficulty": "Easy",
+    "tutor": "HVAC controls indoor thermal comfort and air quality."
+  },
+  {
+    "question": "The slew rate of an op-amp is limited by",
+    "choices": [
+      "Supply voltage",
+      "Compensation capacitor and tail current",
+      "Load resistance",
+      "Gain"
+    ],
+    "answer": 1,
+    "topic": "Operational Amplifier",
+    "difficulty": "Difficult",
+    "tutor": "SR = I/C, typically 0.5-100 V/μs."
+  },
+  {
+    "question": "The Boolean expression A + A'B simplifies to",
+    "choices": [
+      "A + B",
+      "A' + B",
+      "B",
+      "A"
+    ],
+    "answer": 0,
+    "topic": "Boolean Algebra and Logic Gates",
+    "difficulty": "Difficult",
+    "tutor": "A + A'B = A + B (absorption theorem)."
+  },
+  {
+    "question": "A low-pass filter passes",
+    "choices": [
+      "Frequencies above cutoff",
+      "Frequencies below cutoff",
+      "All frequencies",
+      "No frequencies"
+    ],
+    "answer": 1,
+    "topic": "Filters",
+    "difficulty": "Easy",
+    "tutor": "LPF attenuates signals above fc."
+  },
+  {
+    "question": "A thyristor is a",
+    "choices": [
+      "Two-terminal device",
+      "Three-terminal, four-layer device",
+      "Two-layer device",
+      "Unipolar device"
+    ],
+    "answer": 1,
+    "topic": "Thyristors",
+    "difficulty": "Easy",
+    "tutor": "Thyristor is a three-terminal, four-layer (P-N-P-N) semiconductor switch."
+  },
+  {
+    "question": "The voltage gain Av of common-emitter amplifier with bypassed emitter resistor is",
+    "choices": [
+      "-RC/RE",
+      "-RC/re",
+      "RC/re",
+      "RC/RE"
+    ],
+    "answer": 1,
+    "topic": "BJT Small Signal Analysis",
+    "difficulty": "Difficult",
+    "tutor": "Av ≈ -RC/re, where re = VT/Ic."
+  },
+  {
+    "question": "Faraday's law of electromagnetic induction states",
+    "choices": [
+      "emf = dΦ/dt",
+      "emf = -dΦ/dt",
+      "emf = -Φ/t",
+      "emf = Φ/t"
+    ],
+    "answer": 1,
+    "topic": "Time-Varying Fields and Maxwell's Equation",
+    "difficulty": "Easy",
+    "tutor": "emf = -N dΦ/dt (Lenz's law gives negative sign)."
+  },
+  {
+    "question": "The output current Io of a simple BJT current mirror (matched transistors) is",
+    "choices": [
+      "Twice Iref",
+      "Equal to Iref",
+      "Half Iref",
+      "Zero"
+    ],
+    "answer": 1,
+    "topic": "Current Mirrors and Current Sources",
+    "difficulty": "Easy",
+    "tutor": "Io ≈ Iref when matched and ignoring base currents."
+  },
+  {
+    "question": "The SCR turns off when the anode current drops below",
+    "choices": [
+      "Gate current",
+      "Holding current",
+      "Latching current",
+      "Breakover current"
+    ],
+    "answer": 1,
+    "topic": "SCRs and Thyristors",
+    "difficulty": "Moderate",
+    "tutor": "Holding current is the minimum anode current to keep SCR on."
+  },
+  {
+    "question": "The power triangle relationship is",
+    "choices": [
+      "S² = P² + Q²",
+      "S = P + Q",
+      "P² = S² + Q²",
+      "Q² = P² + S²"
+    ],
+    "answer": 0,
+    "topic": "Power in AC Circuits",
+    "difficulty": "Easy",
+    "tutor": "S = P + jQ, magnitude squared = P² + Q²."
+  },
+  {
+    "question": "Memory-mapped I/O means",
+    "choices": [
+      "I/O devices share same address space as memory",
+      "I/O devices have separate address space",
+      "No address is needed",
+      "Only memory is used"
+    ],
+    "answer": 0,
+    "topic": "I/O Subsystem",
+    "difficulty": "Moderate",
+    "tutor": "Memory-mapped I/O uses MOV instructions for I/O."
+  },
+  {
+    "question": "A phase-shift oscillator uses",
+    "choices": [
+      "LC tank",
+      "Three RC sections",
+      "Crystal",
+      "One RC section"
+    ],
+    "answer": 1,
+    "topic": "Oscillators",
+    "difficulty": "Moderate",
+    "tutor": "Three RC sections give 180° phase shift at oscillation frequency."
+  },
+  {
+    "question": "Gray code is used in K-map because",
+    "choices": [
+      "It is binary",
+      "Only one bit changes between adjacent codes",
+      "It is weighted",
+      "It has parity"
+    ],
+    "answer": 1,
+    "topic": "Minimization of Combinational Logic Circuits",
+    "difficulty": "Moderate",
+    "tutor": "Gray code ensures adjacent cells differ by one variable."
+  },
+  {
+    "question": "Coupling coefficient k ranges between",
+    "choices": [
+      "-1 to 1",
+      "0 to ∞",
+      "0 to 1",
+      "-∞ to ∞"
+    ],
+    "answer": 2,
+    "topic": "Coupled and Magnetic Circuits",
+    "difficulty": "Easy",
+    "tutor": "k=1 for perfect coupling; k=0 for no coupling."
+  },
+  {
+    "question": "The high-frequency cutoff of a FET amplifier is primarily due to",
+    "choices": [
+      "Coupling capacitors",
+      "Miller capacitance and Cgd",
+      "Bypass capacitors",
+      "Power supply ripple"
+    ],
+    "answer": 1,
+    "topic": "BJT and FET Frequency Response",
+    "difficulty": "Moderate",
+    "tutor": "Miller effect multiplies Cgd, reducing bandwidth."
+  },
+  {
+    "question": "POP instruction",
+    "choices": [
+      "Pushes data onto stack",
+      "Retrieves data from stack to register",
+      "Clears stack",
+      "Halt execution"
+    ],
+    "answer": 1,
+    "topic": "Assembly Programming",
+    "difficulty": "Easy",
+    "tutor": "POP removes top value from stack into register."
+  },
+  {
+    "question": "A two-port network is reciprocal if",
+    "choices": [
+      "Z12 = Z21",
+      "Y12 = Y21",
+      "H12 = -H21",
+      "All of the above"
+    ],
+    "answer": 3,
+    "topic": "Two-Port Network Parameters",
+    "difficulty": "Difficult",
+    "tutor": "Reciprocal networks satisfy the symmetry conditions."
+  },
+  {
+    "question": "The piecewise linear model of a diode includes",
+    "choices": [
+      "Capacitor and inductor",
+      "Battery and resistor",
+      "Only resistor",
+      "Only battery"
+    ],
+    "answer": 1,
+    "topic": "Diode Equivalent Circuits",
+    "difficulty": "Moderate",
+    "tutor": "Battery Vγ + resistor rf approximates real diode."
+  },
+  {
+    "question": "A sinusoidal current has peak value 10 A. Its rms value is",
+    "choices": [
+      "14.14 A",
+      "10 A",
+      "7.07 A",
+      "5 A"
+    ],
+    "answer": 2,
+    "topic": "Solution to AC Network Problems",
+    "difficulty": "Easy",
+    "tutor": "Irms = 10/√2 = 7.07 A."
+  },
+  {
+    "question": "SCR commutation refers to",
+    "choices": [
+      "Turning on the SCR",
+      "Turning off the SCR",
+      "Triggering SCR with gate",
+      "Protecting SCR"
+    ],
+    "answer": 1,
+    "topic": "SCRs and Thyristors",
+    "difficulty": "Difficult",
+    "tutor": "Commutation is process of turning off SCR in AC or DC circuits."
+  },
+  {
+    "question": "For a BJT, the emitter current IE is approximately equal to",
+    "choices": [
+      "IC",
+      "IC + IB",
+      "IB",
+      "IC - IB"
+    ],
+    "answer": 1,
+    "topic": "BJT",
+    "difficulty": "Easy",
+    "tutor": "IE = IC + IB."
+  }
+]

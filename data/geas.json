@@ -1,0 +1,1302 @@
+[
+  {
+    "question": "A static variable in a class is",
+    "choices": [
+      "Shared among all instances",
+      "Unique to each instance",
+      "Local to a method",
+      "Constant"
+    ],
+    "answer": 0,
+    "topic": "Programming Language Fundamentals",
+    "difficulty": "Easy",
+    "tutor": "Static variables belong to the class, not any specific object."
+  },
+  {
+    "question": "A gas does 500 J of work and absorbs 200 J of heat. The change in internal energy is",
+    "choices": [
+      "+700 J",
+      "-300 J",
+      "+300 J",
+      "-700 J"
+    ],
+    "answer": 1,
+    "topic": "Thermodynamics",
+    "difficulty": "Moderate",
+    "tutor": "ΔU = Q - W = 200 - 500 = -300 J."
+  },
+  {
+    "question": "Just-in-Time (JIT) inventory system aims to",
+    "choices": [
+      "Increase inventory levels",
+      "Reduce or eliminate inventory",
+      "Automate all processes",
+      "Increase batch sizes"
+    ],
+    "answer": 1,
+    "topic": "Product and Service Operations",
+    "difficulty": "Easy",
+    "tutor": "JIT produces only what is needed when needed, minimizing inventory."
+  },
+  {
+    "question": "Which keyword is used to manually throw an exception?",
+    "choices": [
+      "catch",
+      "finally",
+      "throw",
+      "try"
+    ],
+    "answer": 2,
+    "topic": "Exception Handling",
+    "difficulty": "Easy",
+    "tutor": "throw explicitly raises an exception."
+  },
+  {
+    "question": "Plotting in CAD refers to",
+    "choices": [
+      "Writing code",
+      "Printing or exporting the drawing to paper or PDF",
+      "Drawing lines",
+      "Calculating area"
+    ],
+    "answer": 1,
+    "topic": "Plotting",
+    "difficulty": "Easy",
+    "tutor": "Plot command produces hard copy or electronic output."
+  },
+  {
+    "question": "A current ratio of 2:1 indicates",
+    "choices": [
+      "Company is insolvent",
+      "Current assets are twice current liabilities",
+      "Profit is double expenses",
+      "Inventory is high"
+    ],
+    "answer": 1,
+    "topic": "Finance Functions",
+    "difficulty": "Easy",
+    "tutor": "A ratio of 2 means P2 of current assets for every P1 of current liabilities."
+  },
+  {
+    "question": "Power is defined as the rate of doing work. Its SI unit is the",
+    "choices": [
+      "Joule",
+      "Newton-meter",
+      "Watt",
+      "Horsepower"
+    ],
+    "answer": 2,
+    "topic": "Work, Energy, Power",
+    "difficulty": "Easy",
+    "tutor": "Watt = 1 Joule/second."
+  },
+  {
+    "question": "Ferromagnetic materials have",
+    "choices": [
+      "χ negative",
+      "Spontaneous magnetization and large χ positive",
+      "No magnetic ordering",
+      "Antiferromagnetic coupling"
+    ],
+    "answer": 1,
+    "topic": "Magnetic Properties",
+    "difficulty": "Easy",
+    "tutor": "Ferromagnets (Fe, Ni, Co) have large positive susceptibility and remanence."
+  },
+  {
+    "question": "The maximum expected monetary value (EMV) criterion chooses the alternative with",
+    "choices": [
+      "Lowest EMV",
+      "Highest EMV",
+      "Zero EMV",
+      "Negative EMV"
+    ],
+    "answer": 1,
+    "topic": "Decisions Recognizing Risk",
+    "difficulty": "Easy",
+    "tutor": "Max EMV maximizes expected profit or minimizes expected cost."
+  },
+  {
+    "question": "A crystalline material has atoms arranged in",
+    "choices": [
+      "Random order",
+      "Periodic repeating pattern",
+      "Amorphous structure",
+      "Gas-like disorder"
+    ],
+    "answer": 1,
+    "topic": "Crystalline Materials",
+    "difficulty": "Easy",
+    "tutor": "Crystals have long-range periodic order."
+  },
+  {
+    "question": "Nuclear fusion occurs in",
+    "choices": [
+      "Nuclear reactors",
+      "Stars and the sun",
+      "Atomic bombs only",
+      "X-ray machines"
+    ],
+    "answer": 1,
+    "topic": "Nuclear Physics",
+    "difficulty": "Easy",
+    "tutor": "Fusion powers stars by combining hydrogen into helium."
+  },
+  {
+    "question": "The inductive reactance XL at frequency f is given by",
+    "choices": [
+      "2πfL",
+      "1/(2πfL)",
+      "2πfC",
+      "1/(2πfC)"
+    ],
+    "answer": 0,
+    "topic": "Inductance and AC",
+    "difficulty": "Easy",
+    "tutor": "XL = ωL = 2πfL."
+  },
+  {
+    "question": "The ECE exam covers which subjects?",
+    "choices": [
+      "Mathematics, Electronics, Communications, and Laws/Ethics",
+      "Only mathematics",
+      "Only electronics",
+      "Only law"
+    ],
+    "answer": 0,
+    "topic": "Board Exam",
+    "difficulty": "Easy",
+    "tutor": "Board exam has four major areas with corresponding weights."
+  },
+  {
+    "question": "A pointer stores",
+    "choices": [
+      "Actual data value",
+      "Memory address of another variable",
+      "String length",
+      "Data type information"
+    ],
+    "answer": 1,
+    "topic": "Advanced Programming",
+    "difficulty": "Moderate",
+    "tutor": "Pointers hold addresses, enabling indirect access."
+  },
+  {
+    "question": "The statement of cash flows categorizes cash flows into",
+    "choices": [
+      "Operating, Investing, Financing",
+      "Revenue, Expense, Profit",
+      "Assets, Liabilities, Equity",
+      "Direct, Indirect, Hybrid"
+    ],
+    "answer": 0,
+    "topic": "Finance Functions",
+    "difficulty": "Moderate",
+    "tutor": "Three categories: operating, investing, and financing activities."
+  },
+  {
+    "question": "A 10 kg object is raised to a height of 4 meters. The potential energy gained is (g = 10 m/s²)",
+    "choices": [
+      "40 J",
+      "400 J",
+      "100 J",
+      "200 J"
+    ],
+    "answer": 1,
+    "topic": "Work, Energy, Power",
+    "difficulty": "Easy",
+    "tutor": "PE = mgh = 10 × 10 × 4 = 400 J."
+  },
+  {
+    "question": "The 'try' block contains code that",
+    "choices": [
+      "Always executes without errors",
+      "May throw an exception",
+      "Catches exceptions",
+      "Finishes program"
+    ],
+    "answer": 1,
+    "topic": "Exception Handling",
+    "difficulty": "Easy",
+    "tutor": "try encloses code that might cause an exception."
+  },
+  {
+    "question": "Crowdfunding raises capital from",
+    "choices": [
+      "Single large investor",
+      "Large number of people, typically via online platforms",
+      "Government only",
+      "Banks only"
+    ],
+    "answer": 1,
+    "topic": "Raising Capital",
+    "difficulty": "Easy",
+    "tutor": "Crowdfunding includes rewards, equity, and donation-based models."
+  },
+  {
+    "question": "The primary goal of financial management is to",
+    "choices": [
+      "Maximize profit",
+      "Maximize shareholder wealth",
+      "Minimize taxes",
+      "Maximize market share"
+    ],
+    "answer": 1,
+    "topic": "Finance Functions",
+    "difficulty": "Easy",
+    "tutor": "Shareholder wealth maximization is the primary objective."
+  },
+  {
+    "question": "If you deposit P5,000 at the end of each year for 5 years at 8%, the total amount accumulated is (F/A,8%,5)=5.8666",
+    "choices": [
+      "P25,000",
+      "P29,333",
+      "P30,000",
+      "P35,000"
+    ],
+    "answer": 1,
+    "topic": "Money-Time Relationship",
+    "difficulty": "Moderate",
+    "tutor": "F = A × (F/A) = 5,000 × 5.8666 = P29,333."
+  },
+  {
+    "question": "Young's modulus is a measure of",
+    "choices": [
+      "Plastic deformation",
+      "Elastic stiffness",
+      "Fracture toughness",
+      "Creep resistance"
+    ],
+    "answer": 1,
+    "topic": "Properties",
+    "difficulty": "Easy",
+    "tutor": "E = stress/strain in elastic region."
+  },
+  {
+    "question": "A wheel has angular velocity of 10 rad/s. After 4 seconds of constant deceleration, it stops. The angular deceleration is",
+    "choices": [
+      "2.5 rad/s²",
+      "-2.5 rad/s²",
+      "40 rad/s²",
+      "-40 rad/s²"
+    ],
+    "answer": 1,
+    "topic": "Rotation",
+    "difficulty": "Moderate",
+    "tutor": "α = Δω/Δt = (0-10)/4 = -2.5 rad/s²."
+  },
+  {
+    "question": "The effective annual interest rate for a nominal rate of 12% compounded monthly is",
+    "choices": [
+      "12.00%",
+      "12.36%",
+      "12.68%",
+      "12.75%"
+    ],
+    "answer": 2,
+    "topic": "Engineering Economics Introduction",
+    "difficulty": "Moderate",
+    "tutor": "i_eff = (1 + r/m)^m - 1 = (1 + 0.12/12)^12 - 1 = (1.01)^12 - 1 = 1.1268 - 1 = 0.1268 = 12.68%."
+  },
+  {
+    "question": "Sensitivity analysis examines how project outcomes change with",
+    "choices": [
+      "Time",
+      "Changes in input variables",
+      "Interest rate only",
+      "Tax rate"
+    ],
+    "answer": 1,
+    "topic": "Decisions Recognizing Risk",
+    "difficulty": "Easy",
+    "tutor": "Sensitivity analysis varies key parameters to see impact on NPV/IRR."
+  },
+  {
+    "question": "A loan of P100,000 is to be repaid in 5 equal annual installments at 12% interest. The annual payment (A/P, 12%, 5) = 0.27741 is",
+    "choices": [
+      "P27,741",
+      "P12,000",
+      "P20,000",
+      "P36,000"
+    ],
+    "answer": 0,
+    "topic": "Money-Time Relationship",
+    "difficulty": "Moderate",
+    "tutor": "A = P × (A/P,12%,5) = 100,000 × 0.27741 = P27,741."
+  },
+  {
+    "question": "Carbon nanotubes are an allotrope of",
+    "choices": [
+      "Silicon",
+      "Carbon",
+      "Germanium",
+      "Graphene"
+    ],
+    "answer": 1,
+    "topic": "Chemistry of Nanomaterials",
+    "difficulty": "Easy",
+    "tutor": "Carbon nanotubes are rolled sheets of graphene, an allotrope of carbon."
+  },
+  {
+    "question": "A spring with spring constant 100 N/m is stretched 0.05 m. The elastic potential energy stored is",
+    "choices": [
+      "0.125 J",
+      "0.25 J",
+      "0.5 J",
+      "2.5 J"
+    ],
+    "answer": 0,
+    "topic": "Elasticity",
+    "difficulty": "Moderate",
+    "tutor": "PE = ½kx² = 0.5 × 100 × 0.0025 = 0.125 J."
+  },
+  {
+    "question": "Eutrophication of water bodies results from excess",
+    "choices": [
+      "Oxygen",
+      "Nitrates and phosphates",
+      "Chlorine",
+      "Heavy metals"
+    ],
+    "answer": 1,
+    "topic": "Environmental Concerns",
+    "difficulty": "Easy",
+    "tutor": "Nutrient pollution causes algal blooms, hypoxia, and fish kills."
+  },
+  {
+    "question": "The two main titles under RA 9292 are",
+    "choices": [
+      "ECE and CoE",
+      "EE and ME",
+      "CE and Arch",
+      "IE and ChemE"
+    ],
+    "answer": 0,
+    "topic": "Regulating the Profession",
+    "difficulty": "Easy",
+    "tutor": "Electronics Engineer (ECE) and Certified Electronics Technician (CoE)."
+  },
+  {
+    "question": "A semiconductor material with a band gap of 1.1 eV is",
+    "choices": [
+      "Germanium",
+      "Gallium Arsenide",
+      "Silicon",
+      "Silicon Carbide"
+    ],
+    "answer": 2,
+    "topic": "Chemistry of Engineering Materials",
+    "difficulty": "Difficult",
+    "tutor": "Silicon has a band gap of approximately 1.12 eV at room temperature."
+  },
+  {
+    "question": "Monte Carlo simulation is used to",
+    "choices": [
+      "Find exact NPV",
+      "Model probability distributions of outcomes",
+      "Calculate IRR exactly",
+      "Avoid risk"
+    ],
+    "answer": 1,
+    "topic": "Decisions Recognizing Risk",
+    "difficulty": "Moderate",
+    "tutor": "Monte Carlo uses random sampling to model uncertainty in inputs."
+  },
+  {
+    "question": "The atomic number of an element represents the number of",
+    "choices": [
+      "Neutrons",
+      "Electrons in the outermost shell",
+      "Protons",
+      "Nucleons"
+    ],
+    "answer": 2,
+    "topic": "Chemistry for Engineers",
+    "difficulty": "Easy",
+    "tutor": "Atomic number = number of protons in the nucleus."
+  },
+  {
+    "question": "Decision tree analysis is used for problems involving",
+    "choices": [
+      "Certainty",
+      "Risk",
+      "Ignorance",
+      "Inflation"
+    ],
+    "answer": 1,
+    "topic": "Decisions Recognizing Risk",
+    "difficulty": "Easy",
+    "tutor": "Decision trees model sequential decisions under risk."
+  },
+  {
+    "question": "Strategic Environmental Assessment (SEA) applies to",
+    "choices": [
+      "Individual small projects",
+      "Policies, plans, and programs at higher levels",
+      "Only power plants",
+      "Only mining projects"
+    ],
+    "answer": 1,
+    "topic": "Environmental Impact Assessment",
+    "difficulty": "Difficult",
+    "tutor": "SEA integrates environmental considerations into strategic decision-making."
+  },
+  {
+    "question": "The main purpose of controlling is to",
+    "choices": [
+      "Punish employees",
+      "Ensure goals are met as planned",
+      "Increase budget",
+      "Reduce workforce"
+    ],
+    "answer": 1,
+    "topic": "Controlling",
+    "difficulty": "Easy",
+    "tutor": "Control ensures actual performance aligns with planned goals."
+  },
+  {
+    "question": "The target market refers to",
+    "choices": [
+      "All consumers in the country",
+      "The specific group of customers a business aims to serve",
+      "Competitors' customers",
+      "Suppliers"
+    ],
+    "answer": 1,
+    "topic": "Customers",
+    "difficulty": "Easy",
+    "tutor": "Target market is the specific segment a company focuses on."
+  },
+  {
+    "question": "Lenz's law states that induced current opposes",
+    "choices": [
+      "The magnetic field",
+      "The change in magnetic flux",
+      "The voltage",
+      "The resistance"
+    ],
+    "answer": 1,
+    "topic": "EM Induction",
+    "difficulty": "Easy",
+    "tutor": "Lenz's law: induced current creates a field opposing the flux change."
+  },
+  {
+    "question": "A pro forma income statement shows",
+    "choices": [
+      "Past performance only",
+      "Projected revenues, expenses, and net income for future periods",
+      "Balance sheet only",
+      "Cash only"
+    ],
+    "answer": 1,
+    "topic": "Financial Analysis",
+    "difficulty": "Moderate",
+    "tutor": "Pro forma financials forecast future financial performance."
+  },
+  {
+    "question": "A 2 kg ball is dropped from a height of 5 m. Its velocity just before hitting the ground (g=10 m/s²) is",
+    "choices": [
+      "5 m/s",
+      "7 m/s",
+      "10 m/s",
+      "14 m/s"
+    ],
+    "answer": 2,
+    "topic": "Kinematics",
+    "difficulty": "Moderate",
+    "tutor": "v² = 2gh = 2×10×5 = 100 → v = 10 m/s."
+  },
+  {
+    "question": "A composite material is",
+    "choices": [
+      "A single element",
+      "A mixture of two or more distinct phases",
+      "A gas mixture",
+      "Pure polymer"
+    ],
+    "answer": 1,
+    "topic": "Composites",
+    "difficulty": "Easy",
+    "tutor": "Composites combine matrix and reinforcement for improved properties."
+  },
+  {
+    "question": "A 1000 kg elevator accelerates upward at 2 m/s². The tension in the cable is (g=10 m/s²)",
+    "choices": [
+      "8000 N",
+      "10000 N",
+      "12000 N",
+      "14000 N"
+    ],
+    "answer": 2,
+    "topic": "Dynamics",
+    "difficulty": "Difficult",
+    "tutor": "T - mg = ma → T = m(g+a) = 1000(10+2) = 12000 N."
+  },
+  {
+    "question": "The polluter pays principle means",
+    "choices": [
+      "Taxpayers pay for pollution",
+      "Those who cause pollution should bear the cost of remediation",
+      "Pollution is free",
+      "Government pays all costs"
+    ],
+    "answer": 1,
+    "topic": "Sustainable Development",
+    "difficulty": "Easy",
+    "tutor": "Internalizing external costs incentivizes pollution reduction."
+  },
+  {
+    "question": "Ionic bonding typically occurs between",
+    "choices": [
+      "Two metals",
+      "Two non-metals",
+      "Metal and non-metal",
+      "Noble gases"
+    ],
+    "answer": 2,
+    "topic": "Bonding",
+    "difficulty": "Easy",
+    "tutor": "Ionic bonds transfer electrons from metal to non-metal (e.g., NaCl)."
+  },
+  {
+    "question": "The main function of management is to",
+    "choices": [
+      "Maximize profit only",
+      "Achieve organizational goals efficiently and effectively",
+      "Minimize employee satisfaction",
+      "Increase turnover"
+    ],
+    "answer": 1,
+    "topic": "Management Functions",
+    "difficulty": "Easy",
+    "tutor": "Management is the process of achieving goals through efficient use of resources."
+  },
+  {
+    "question": "Financial analysis in a startup involves",
+    "choices": [
+      "Only profit calculation",
+      "Projecting revenue, costs, cash flow, and profitability",
+      "Ignoring assumptions",
+      "Estimating without data"
+    ],
+    "answer": 1,
+    "topic": "Financial Analysis",
+    "difficulty": "Moderate",
+    "tutor": "Financial analysis validates business viability."
+  },
+  {
+    "question": "Blue ocean strategy refers to",
+    "choices": [
+      "Competing in existing markets",
+      "Creating new market space with no competition",
+      "Price wars",
+      "Copying successful products"
+    ],
+    "answer": 1,
+    "topic": "Creating Competitive Advantage",
+    "difficulty": "Difficult",
+    "tutor": "Blue ocean makes competition irrelevant by creating uncontested market space."
+  },
+  {
+    "question": "Total internal reflection occurs when light travels from",
+    "choices": [
+      "Air to water",
+      "Water to air",
+      "Air to glass",
+      "Glass to water"
+    ],
+    "answer": 1,
+    "topic": "Optics",
+    "difficulty": "Easy",
+    "tutor": "TIR occurs from denser to rarer medium at angle > critical angle."
+  },
+  {
+    "question": "A car of mass 1000 kg accelerates from rest to 20 m/s. The work done on the car is",
+    "choices": [
+      "200 kJ",
+      "400 kJ",
+      "100 kJ",
+      "800 kJ"
+    ],
+    "answer": 0,
+    "topic": "Work, Energy, Power",
+    "difficulty": "Moderate",
+    "tutor": "Work = ΔKE = ½ × 1000 × (20² - 0) = 500 × 400 = 200,000 J = 200 kJ."
+  },
+  {
+    "question": "An organization chart shows",
+    "choices": [
+      "Financial performance",
+      "Hierarchy and reporting relationships",
+      "Production schedule",
+      "Marketing strategy"
+    ],
+    "answer": 1,
+    "topic": "Organizing",
+    "difficulty": "Easy",
+    "tutor": "Organization chart visualizes chain of command and departmental relationships."
+  },
+  {
+    "question": "In a purely inductive AC circuit, the current",
+    "choices": [
+      "Lags voltage by 90°",
+      "Leads voltage by 90°",
+      "In phase with voltage",
+      "Lags by 180°"
+    ],
+    "answer": 0,
+    "topic": "Inductance and AC",
+    "difficulty": "Easy",
+    "tutor": "In inductor, voltage leads current by 90° (current lags voltage)."
+  },
+  {
+    "question": "The OSNAP mode that snaps to the nearest point on an object is",
+    "choices": [
+      "Endpoint",
+      "Nearest",
+      "Tangent",
+      "Perpendicular"
+    ],
+    "answer": 1,
+    "topic": "Snapping",
+    "difficulty": "Moderate",
+    "tutor": "NEA (Nearest) snaps to the closest point on any object."
+  },
+  {
+    "question": "Accounting is the process of",
+    "choices": [
+      "Only paying taxes",
+      "Recording, summarizing, and analyzing financial transactions",
+      "Marketing products",
+      "Hiring employees"
+    ],
+    "answer": 1,
+    "topic": "Accounting",
+    "difficulty": "Easy",
+    "tutor": "Accounting provides financial information for decision-making."
+  },
+  {
+    "question": "Differentiation strategy focuses on",
+    "choices": [
+      "Lowest cost",
+      "Unique product features valued by customers",
+      "Mass production",
+      "Copying competitors"
+    ],
+    "answer": 1,
+    "topic": "Creating Competitive Advantage",
+    "difficulty": "Easy",
+    "tutor": "Differentiation commands premium pricing through uniqueness."
+  },
+  {
+    "question": "Object Snapping (OSNAP) in CAD is used to",
+    "choices": [
+      "Snap to precise geometric points on objects",
+      "Save the drawing",
+      "Change line color",
+      "Zoom in"
+    ],
+    "answer": 0,
+    "topic": "Snapping",
+    "difficulty": "Easy",
+    "tutor": "OSNAP ensures accuracy by snapping to endpoints, midpoints, intersections, etc."
+  },
+  {
+    "question": "The sol-gel process is commonly used to synthesize",
+    "choices": [
+      "Metallic nanoparticles",
+      "Ceramic nanoparticles",
+      "Polymer nanoparticles",
+      "Carbon nanotubes"
+    ],
+    "answer": 1,
+    "topic": "Chemistry of Nanomaterials",
+    "difficulty": "Difficult",
+    "tutor": "Sol-gel is widely used for metal oxide and ceramic nanoparticle synthesis."
+  },
+  {
+    "question": "A laser produces coherent light. Coherent means",
+    "choices": [
+      "Same frequency and constant phase difference",
+      "Different frequencies",
+      "Random phases",
+      "White light"
+    ],
+    "answer": 0,
+    "topic": "Optics",
+    "difficulty": "Easy",
+    "tutor": "Coherent light has fixed phase relationship and same frequency."
+  },
+  {
+    "question": "The concept of ecological footprint measures",
+    "choices": [
+      "Human demand on nature (land and water area needed to support consumption)",
+      "Carbon emissions only",
+      "Water use only",
+      "Energy use only"
+    ],
+    "answer": 0,
+    "topic": "Sustainable Development",
+    "difficulty": "Difficult",
+    "tutor": "Ecological footprint compares demand with biocapacity."
+  },
+  {
+    "question": "The Electronics Engineering licensure examination is administered by",
+    "choices": [
+      "CHED",
+      "PRC through the Board of Electronics Engineering",
+      "TESDA",
+      "DTI"
+    ],
+    "answer": 1,
+    "topic": "Regulating the Profession",
+    "difficulty": "Easy",
+    "tutor": "The Board prepares and grades the licensure exams."
+  },
+  {
+    "question": "Two alternatives have different useful lives. The best method to compare them is",
+    "choices": [
+      "Present worth analysis",
+      "Annual cost analysis",
+      "Future worth analysis",
+      "Payback period"
+    ],
+    "answer": 1,
+    "topic": "Basic Economy Study",
+    "difficulty": "Moderate",
+    "tutor": "Annual cost analysis (EUAC) handles unequal lives without assuming repeatability."
+  },
+  {
+    "question": "An engineer cannot be compelled to testify on",
+    "choices": [
+      "Trade secrets acquired in confidence",
+      "Criminal acts he witnessed",
+      "Public safety violations",
+      "Contract breaches"
+    ],
+    "answer": 0,
+    "topic": "Ethics",
+    "difficulty": "Difficult",
+    "tutor": "Privileged communication applies to trade secrets but not criminal activity."
+  },
+  {
+    "question": "The SI unit of power is",
+    "choices": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+    ],
+    "answer": 1,
+    "topic": "Physics for Engineers",
+    "difficulty": "Easy",
+    "tutor": "Power is measured in Watts (W), where 1 W = 1 J/s"
+  },
+  {
+    "question": "Java Swing and JavaFX are examples of",
+    "choices": [
+      "Compilers",
+      "GUI frameworks",
+      "Databases",
+      "Operating systems"
+    ],
+    "answer": 1,
+    "topic": "GUI Programming",
+    "difficulty": "Easy",
+    "tutor": "Swing/FX provide components for building desktop GUIs."
+  },
+  {
+    "question": "The command used to draw a straight line between two points in AutoCAD is",
+    "choices": [
+      "PLINE",
+      "LINE",
+      "ARC",
+      "CIRCLE"
+    ],
+    "answer": 1,
+    "topic": "Intro to CAD Software",
+    "difficulty": "Easy",
+    "tutor": "The LINE command creates straight line segments."
+  },
+  {
+    "question": "The time period of a mass-spring system is T = 2π√(m/k). If mass is quadrupled, T becomes",
+    "choices": [
+      "T/2",
+      "T",
+      "2T",
+      "4T"
+    ],
+    "answer": 2,
+    "topic": "Oscillations",
+    "difficulty": "Moderate",
+    "tutor": "T ∝ √m → m×4 → √4=2 → T becomes 2T."
+  },
+  {
+    "question": "The bond present in NaCl is",
+    "choices": [
+      "Covalent bond",
+      "Ionic bond",
+      "Metallic bond",
+      "Hydrogen bond"
+    ],
+    "answer": 1,
+    "topic": "Chemistry of Engineering Materials",
+    "difficulty": "Moderate",
+    "tutor": "NaCl is an ionic compound formed by electron transfer between metal and non-metal."
+  },
+  {
+    "question": "A Carnot engine has efficiency 30%. If the cold reservoir is at 280 K, the hot reservoir temperature is approximately",
+    "choices": [
+      "400 K",
+      "373 K",
+      "350 K",
+      "420 K"
+    ],
+    "answer": 0,
+    "topic": "Energy",
+    "difficulty": "Difficult",
+    "tutor": "η = 1 - Tc/Th → 0.3 = 1 - 280/Th → 280/Th = 0.7 → Th = 280/0.7 = 400 K."
+  },
+  {
+    "question": "The Philippine Clean Water Act is",
+    "choices": [
+      "RA 9275",
+      "RA 8749",
+      "RA 9003",
+      "PD 1586"
+    ],
+    "answer": 0,
+    "topic": "Environmental Concerns",
+    "difficulty": "Difficult",
+    "tutor": "RA 9275 aims to protect water bodies from pollution."
+  },
+  {
+    "question": "The Clean Air Act of the Philippines is",
+    "choices": [
+      "RA 8749",
+      "RA 9003",
+      "RA 9275",
+      "PD 1586"
+    ],
+    "answer": 0,
+    "topic": "Environmental Concerns",
+    "difficulty": "Difficult",
+    "tutor": "RA 8749 is the Philippine Clean Air Act of 1999."
+  },
+  {
+    "question": "The number of atoms in a face-centered cubic (FCC) unit cell is",
+    "choices": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 1,
+    "topic": "Chemistry of Engineering Materials",
+    "difficulty": "Difficult",
+    "tutor": "FCC: corner atoms (1/8×8=1) + face centers (1/2×6=3) → total 4 atoms."
+  },
+  {
+    "question": "The nitrogen cycle includes the process of",
+    "choices": [
+      "Nitrogen fixation by bacteria",
+      "Denitrification",
+      "Nitrification",
+      "All of the above"
+    ],
+    "answer": 3,
+    "topic": "Natural Systems",
+    "difficulty": "Moderate",
+    "tutor": "Nitrogen cycling relies on microbial transformations."
+  },
+  {
+    "question": "Dielectric constant (relative permittivity) εᵣ is the ratio of",
+    "choices": [
+      "Capacitance with vacuum to capacitance with dielectric",
+      "Capacitance with dielectric to capacitance with vacuum",
+      "Electric field to polarization",
+      "Charge to voltage"
+    ],
+    "answer": 1,
+    "topic": "Dielectric Properties",
+    "difficulty": "Difficult",
+    "tutor": "εᵣ = C_dielectric / C_vacuum = ε/ε₀."
+  },
+  {
+    "question": "The 'has-a' relationship in OOP is represented by",
+    "choices": [
+      "Inheritance",
+      "Composition or Aggregation",
+      "Polymorphism",
+      "Encapsulation"
+    ],
+    "answer": 1,
+    "topic": "UML",
+    "difficulty": "Moderate",
+    "tutor": "Composition/Aggregation indicates one object owns or contains another."
+  },
+  {
+    "question": "Abstraction in OOP involves",
+    "choices": [
+      "Showing only essential features and hiding complexity",
+      "Creating multiple constructors",
+      "Overloading methods",
+      "Using final keyword"
+    ],
+    "answer": 0,
+    "topic": "Intro to OOP",
+    "difficulty": "Easy",
+    "tutor": "Abstraction reduces complexity by hiding implementation details."
+  },
+  {
+    "question": "The reinforcing phase in a composite typically provides",
+    "choices": [
+      "Ductility",
+      "Strength and stiffness",
+      "Corrosion resistance",
+      "Color"
+    ],
+    "answer": 1,
+    "topic": "Composites",
+    "difficulty": "Easy",
+    "tutor": "Reinforcement (e.g., fibers) carries load; matrix supports and transfers stress."
+  },
+  {
+    "question": "Inflation causes money to",
+    "choices": [
+      "Increase in purchasing power",
+      "Decrease in purchasing power",
+      "Remain constant",
+      "Appreciate"
+    ],
+    "answer": 1,
+    "topic": "Decisions Recognizing Risk",
+    "difficulty": "Easy",
+    "tutor": "Inflation erodes purchasing power over time."
+  },
+  {
+    "question": "A common fiber-reinforced polymer (FRP) is",
+    "choices": [
+      "Steel-reinforced concrete",
+      "Carbon fiber/epoxy",
+      "Wood",
+      "Aluminum alloy"
+    ],
+    "answer": 1,
+    "topic": "Composites",
+    "difficulty": "Easy",
+    "tutor": "Carbon fiber in epoxy matrix is high-strength, lightweight composite."
+  },
+  {
+    "question": "The 'catch' block",
+    "choices": [
+      "Throws an exception",
+      "Handles an exception thrown in the try block",
+      "Declares variables",
+      "Creates a new exception"
+    ],
+    "answer": 1,
+    "topic": "Exception Handling",
+    "difficulty": "Easy",
+    "tutor": "catch executes when a matching exception is thrown."
+  },
+  {
+    "question": "In an n-type semiconductor, the majority carriers are",
+    "choices": [
+      "Holes",
+      "Electrons",
+      "Ions",
+      "Protons"
+    ],
+    "answer": 1,
+    "topic": "Electrical Properties",
+    "difficulty": "Easy",
+    "tutor": "N-type (donor-doped) has electrons as majority carriers."
+  },
+  {
+    "question": "An obligation under the Civil Code is a juridical necessity to",
+    "choices": [
+      "Give, do, or not do something",
+      "Only pay money",
+      "Only perform services",
+      "Only sign contracts"
+    ],
+    "answer": 0,
+    "topic": "Obligations",
+    "difficulty": "Easy",
+    "tutor": "Obligations arise from law, contracts, quasi-contracts, delicts, and quasi-delicts."
+  },
+  {
+    "question": "The first law of thermodynamics is a statement of",
+    "choices": [
+      "Conservation of mass",
+      "Conservation of energy",
+      "Conservation of momentum",
+      "Conservation of charge"
+    ],
+    "answer": 1,
+    "topic": "Thermodynamics",
+    "difficulty": "Easy",
+    "tutor": "First law: ΔU = Q - W, energy cannot be created or destroyed."
+  },
+  {
+    "question": "The Kyoto Protocol (1997) was an international treaty aimed at",
+    "choices": [
+      "Protecting the ozone layer",
+      "Reducing greenhouse gas emissions",
+      "Preventing oil spills",
+      "Banning plastic bags"
+    ],
+    "answer": 1,
+    "topic": "Environmental Concerns",
+    "difficulty": "Moderate",
+    "tutor": "Kyoto set binding emission reduction targets for developed countries."
+  },
+  {
+    "question": "The real interest rate is approximately",
+    "choices": [
+      "Nominal rate - Inflation rate",
+      "Nominal rate + Inflation rate",
+      "Nominal rate × Inflation rate",
+      "Nominal rate / Inflation rate"
+    ],
+    "answer": 0,
+    "topic": "Decisions Recognizing Risk",
+    "difficulty": "Easy",
+    "tutor": "Fisher equation approximation: i_real ≈ i_nominal - inflation."
+  },
+  {
+    "question": "RA 7920 is the",
+    "choices": [
+      "Electrical Engineering Law",
+      "Electronics Engineering Law",
+      "Mechanical Engineering Law",
+      "Civil Engineering Law"
+    ],
+    "answer": 0,
+    "topic": "Other ECE Related Statutes",
+    "difficulty": "Moderate",
+    "tutor": "RA 7920 governs electrical engineering practice, which ECEs must also be aware of."
+  },
+  {
+    "question": "The three pillars of sustainable development are",
+    "choices": [
+      "Economy, society, environment",
+      "Technology, industry, agriculture",
+      "Education, health, housing",
+      "Transport, energy, water"
+    ],
+    "answer": 0,
+    "topic": "Sustainable Development",
+    "difficulty": "Easy",
+    "tutor": "Triple bottom line: economic viability, social equity, environmental protection."
+  },
+  {
+    "question": "The moment of inertia of a thin rod of length L and mass M about its center equals",
+    "choices": [
+      "(1/12)ML²",
+      "(1/3)ML²",
+      "ML²",
+      "(1/2)MR²"
+    ],
+    "answer": 0,
+    "topic": "Physics for Engineers",
+    "difficulty": "Difficult",
+    "tutor": "For a thin rod rotating about its center perpendicular to length: I = (1/12)ML²"
+  },
+  {
+    "question": "Ohm's law states that V =",
+    "choices": [
+      "IR",
+      "I/R",
+      "I²R",
+      "V/R"
+    ],
+    "answer": 0,
+    "topic": "Electricity",
+    "difficulty": "Easy",
+    "tutor": "Voltage = Current × Resistance."
+  },
+  {
+    "question": "The critical angle for water (n=1.33) to air is",
+    "choices": [
+      "48.8°",
+      "41.8°",
+      "90°",
+      "0°"
+    ],
+    "answer": 0,
+    "topic": "Optics",
+    "difficulty": "Difficult",
+    "tutor": "θ_c = sin⁻¹(n₂/n₁) = sin⁻¹(1/1.33) = sin⁻¹(0.7519) ≈ 48.8°."
+  },
+  {
+    "question": "The Philippine Constitution is considered the",
+    "choices": [
+      "Lowest law of the land",
+      "Supreme or fundamental law of the land",
+      "Optional guideline",
+      "Local ordinance"
+    ],
+    "answer": 1,
+    "topic": "Fundamentals of Laws",
+    "difficulty": "Easy",
+    "tutor": "All other laws must conform to the Constitution."
+  },
+  {
+    "question": "The speed of light in water (n=1.33) is",
+    "choices": [
+      "2.26×10⁸ m/s",
+      "3.00×10⁸ m/s",
+      "4.00×10⁸ m/s",
+      "1.50×10⁸ m/s"
+    ],
+    "answer": 0,
+    "topic": "Optics",
+    "difficulty": "Easy",
+    "tutor": "v = c/n = 3×10⁸/1.33 = 2.26×10⁸ m/s."
+  },
+  {
+    "question": "The OSNAP mode 'INT' stands for",
+    "choices": [
+      "Internal point",
+      "Intersection",
+      "Integer",
+      "Integration"
+    ],
+    "answer": 1,
+    "topic": "Snapping",
+    "difficulty": "Easy",
+    "tutor": "INT (Intersection) snaps to where two objects cross."
+  },
+  {
+    "question": "Newton's second law of motion states that",
+    "choices": [
+      "F = ma",
+      "F = mv",
+      "F = mgh",
+      "F = μN"
+    ],
+    "answer": 0,
+    "topic": "Dynamics",
+    "difficulty": "Easy",
+    "tutor": "Force = mass × acceleration."
+  },
+  {
+    "question": "The main component of Portland cement is",
+    "choices": [
+      "Silicon Dioxide",
+      "Calcium Silicate",
+      "Aluminum Oxide",
+      "Iron Oxide"
+    ],
+    "answer": 1,
+    "topic": "Chemistry of Engineering Materials",
+    "difficulty": "Moderate",
+    "tutor": "Portland cement primarily consists of calcium silicates formed during clinkering."
+  },
+  {
+    "question": "Diffusion in solids occurs faster at",
+    "choices": [
+      "Lower temperatures",
+      "Higher temperatures",
+      "Same rate at all temperatures",
+      "Absolute zero"
+    ],
+    "answer": 1,
+    "topic": "Diffusion",
+    "difficulty": "Easy",
+    "tutor": "Diffusion is thermally activated; higher T increases atomic mobility."
+  },
+  {
+    "question": "A project has present worth of benefits P500,000 and present worth of costs P400,000. The B/C ratio is",
+    "choices": [
+      "0.8",
+      "1.25",
+      "1.0",
+      "0.9"
+    ],
+    "answer": 1,
+    "topic": "Decisions Under Certainty",
+    "difficulty": "Easy",
+    "tutor": "B/C = 500,000/400,000 = 1.25."
+  },
+  {
+    "question": "A unique selling proposition (USP) differentiates a product by",
+    "choices": [
+      "Lower price only",
+      "A distinct feature or benefit competitors cannot match",
+      "Copying competitors",
+      "Ignoring customer needs"
+    ],
+    "answer": 1,
+    "topic": "Value Proposition",
+    "difficulty": "Easy",
+    "tutor": "USP makes a product stand out in a crowded market."
+  },
+  {
+    "question": "The Professional Identification Card is valid for",
+    "choices": [
+      "1 year",
+      "2 years",
+      "3 years",
+      "5 years"
+    ],
+    "answer": 2,
+    "topic": "Practicing the Profession",
+    "difficulty": "Easy",
+    "tutor": "PRC ID cards are renewed every 3 years, subject to CPD compliance."
+  },
+  {
+    "question": "Technopreneurship is best defined as",
+    "choices": [
+      "Starting any small business",
+      "Entrepreneurship in technology-intensive ventures",
+      "Managing a large corporation",
+      "Investing in stocks"
+    ],
+    "answer": 1,
+    "topic": "Introduction to Technopreneurship",
+    "difficulty": "Easy",
+    "tutor": "Technopreneurship combines technology innovation with entrepreneurial skills."
+  },
+  {
+    "question": "Checked exceptions (in Java) are exceptions that",
+    "choices": [
+      "Are ignored at compile time",
+      "Must be declared or caught at compile time",
+      "Occur only at runtime",
+      "Cannot be caught"
+    ],
+    "answer": 1,
+    "topic": "Exception Handling",
+    "difficulty": "Difficult",
+    "tutor": "Checked exceptions (e.g., IOException) enforce handling."
+  },
+  {
+    "question": "A statute is a law enacted by",
+    "choices": [
+      "The executive branch",
+      "The judicial branch",
+      "The legislative branch",
+      "Local barangays only"
+    ],
+    "answer": 2,
+    "topic": "Fundamentals of Laws",
+    "difficulty": "Easy",
+    "tutor": "Congress passes statutes; President signs or vetoes."
+  },
+  {
+    "question": "The polymer commonly known as PVC stands for",
+    "choices": [
+      "Polyvinyl chloride",
+      "Polyvinyl carbonate",
+      "Polyester vinyl chloride",
+      "Polyvinyl carbide"
+    ],
+    "answer": 0,
+    "topic": "Chemistry of Engineering Materials",
+    "difficulty": "Easy",
+    "tutor": "PVC = Polyvinyl chloride, widely used in pipes and insulation."
+  }
+]
