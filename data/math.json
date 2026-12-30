@@ -1,1302 +1,1250 @@
 [
-  {
-    "question": "For a second-order homogeneous ODE with constant coefficients, the characteristic equation is?",
-    "choices": [
-      "ar² + br + c = 0",
-      "a y'' + b y' + c = 0",
-      "r² + r + 1 = 0",
-      "y'' + y' + y = 0"
-    ],
-    "answer": 0,
-    "topic": "Differential Equations - Higher Order ODE",
-    "difficulty": "Easy",
-    "tutor": "For ay'' + by' + cy = 0, substitute y = e^rt → ar² + br + c = 0."
-  },
-  {
-    "question": "The Laplace transform of sin(ωt) is?",
-    "choices": [
-      "ω/(s²+ω²)",
-      "s/(s²+ω²)",
-      "1/(s²+ω²)",
-      "ω/(s²-ω²)"
-    ],
-    "answer": 0,
-    "topic": "Laplace Transforms - Basic Transforms",
-    "difficulty": "Easy",
-    "tutor": "L{sin ωt} = ω/(s²+ω²)."
-  },
-  {
-    "question": "Two vectors A and B are parallel if and only if",
-    "choices": [
-      "A·B = 0",
-      "A×B = 0",
-      "A·B = |A||B|",
-      "|A×B| = |A||B|"
-    ],
-    "answer": 1,
-    "topic": "Vector Analysis",
-    "difficulty": "Moderate",
-    "tutor": "Parallel vectors have zero cross product (A×B = 0)."
-  },
-  {
-    "question": "After 1:00, the hands of a clock form a straight line at approximately 1:38:11. If the hour hand is at 1 and the minute hand is at 8, what is the angle between them?",
-    "choices": [
-      "120°",
-      "150°",
-      "180°",
-      "210°"
-    ],
-    "answer": 2,
-    "topic": "Clock Problem",
-    "difficulty": "Medium",
-    "tutor": "At 1:38:11, the hands are opposite each other, forming a straight line of 180°."
-  },
-  {
-    "question": "The rate at which velocity changes with respect to time is called:",
-    "choices": [
-      "Acceleration",
-      "Instantaneous Speed",
-      "Average Speed",
-      "Instantaneous Velocity"
-    ],
-    "answer": 0,
-    "topic": "Physics - Motion",
-    "difficulty": "Easy",
-    "tutor": "Acceleration is defined as the rate of change of velocity with respect to time."
-  },
-  {
-    "question": "Which of the following expressions has the LEAST value?",
-    "choices": [
-      "6 + 3 × 3",
-      "6 × 4 + 3",
-      "6 + 4 × 3",
-      "2 + 6 × 4"
-    ],
-    "answer": 0,
-    "topic": "Order of Operations",
-    "difficulty": "Medium",
-    "tutor": "A: 6 + 9 = 15. B: 24 + 3 = 27. C: 6 + 12 = 18. D: 2 + 24 = 26. Minimum = 15."
-  },
-  {
-    "question": "The sum of the first 20 terms of the arithmetic sequence 2, 5, 8, ... is:",
-    "choices": [
-      "590",
-      "600",
-      "610",
-      "620"
-    ],
-    "answer": 2,
-    "topic": "Algebra, Trigonometry, Geometry",
-    "difficulty": "Moderate",
-    "tutor": "a₁=2, d=3, n=20. S = n/2[2a₁+(n-1)d] = 10[4+57] = 10×61 = 610."
-  },
-  {
-    "question": "The Z-transform of a^n u[n] is?",
-    "choices": [
-      "z/(z-a)",
-      "1/(z-a)",
-      "z/(z+a)",
-      "a/(z-a)"
-    ],
-    "answer": 0,
-    "topic": "Advanced Math - Z-Transforms",
-    "difficulty": "Moderate",
-    "tutor": "Z{a^n u[n]} = z/(z-a) for |z|>|a|."
-  },
-  {
-    "question": "A conformal mapping is a transformation that preserves:",
-    "choices": [
-      "angles between curves",
-      "areas",
-      "distances",
-      "linearity"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Easy",
-    "tutor": "Conformal mappings preserve angles (and orientation) at points where the derivative is nonzero."
-  },
-  {
-    "question": "Solve for X: 5X + 20 = 4X + 30. If X is doubled, the result is:",
-    "choices": [
-      "10",
-      "15",
-      "20",
-      "25"
-    ],
-    "answer": 2,
-    "topic": "Algebra",
-    "difficulty": "Easy",
-    "tutor": "5X - 4X = 30 - 20 → X = 10. Doubled = 20."
-  },
-  {
-    "question": "If 0.426 is multiplied by 200, and the result is then divided by 100, what is the final answer?",
-    "choices": [
-      "0.852",
-      "8.52",
-      "85.2",
-      "852"
-    ],
-    "answer": 0,
-    "topic": "Decimal Operations",
-    "difficulty": "Easy",
-    "tutor": "0.426 × 200 = 85.2. 85.2 ÷ 100 = 0.852."
-  },
-  {
-    "question": "For a vector field F, the physical interpretation of divergence at a point is",
-    "choices": [
-      "Net rotation",
-      "Direction of steepest ascent",
-      "Net outward flux per unit volume",
-      "Rate of change along a direction"
-    ],
-    "answer": 2,
-    "topic": "Directional Derivative, Gradient, Divergence, Curl",
-    "difficulty": "Moderate",
-    "tutor": "Divergence measures the net outward flux density from a point."
-  },
-  {
-    "question": "For f(x) = x on [-π, π], the Fourier coefficient aₙ (n≥1) equals:",
-    "choices": [
-      "0",
-      "2(-1)^{n+1}/n",
-      "(-1)^n/n",
-      "2/n"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Moderate",
-    "tutor": "f(x) = x is an odd function, so all cosine coefficients aₙ = 0."
-  },
-  {
-    "question": "Find the surface area integral setup but evaluate for z = x + y over the triangle x=0,y=0,x+y=1.",
-    "choices": [
-      "√3",
-      "√2",
-      "1",
-      "2√2"
-    ],
-    "answer": 1,
-    "topic": "Integral Calculus",
-    "difficulty": "Difficult",
-    "tutor": "Surface area evaluates to √2."
-  },
-  {
-    "question": "The inverse Laplace transform of 1/(s²+1) is:",
-    "choices": [
-      "sin(t)",
-      "cos(t)",
-      "e^t",
-      "t"
-    ],
-    "answer": 0,
-    "topic": "DE, Advanced Math, Numerical Methods",
-    "difficulty": "Moderate",
-    "tutor": "L⁻¹{1/(s²+1)} = sin(t)."
-  },
-  {
-    "question": "Determine ∫ e^(2x) sin(3x) dx using tabular method or repeated integration by parts.",
-    "choices": [
-      "e^(2x)(2sin(3x) - 3cos(3x))/13 + C",
-      "e^(2x)(3sin(3x) + 2cos(3x))/13 + C",
-      "-e^(2x) cos(3x)/3 + C",
-      "e^(2x) sin(3x)/2 + C"
-    ],
-    "answer": 0,
-    "topic": "Integral Calculus",
-    "difficulty": "Difficult",
-    "tutor": "The formula for ∫ e^{ax} sin(bx) dx is e^{ax}(a sin(bx) - b cos(bx))/(a^2 + b^2). Here a=2, b=3 gives e^(2x)(2sin(3x) - 3cos(3x))/13 + C."
-  },
-  {
-    "question": "The inverse Fourier transform of F(ω) is given by:",
-    "choices": [
-      "f(t) = (1/2π)∫₋∞^∞ F(ω)e^(iωt) dω",
-      "f(t) = ∫₋∞^∞ F(ω)e^(-iωt) dω",
-      "f(t) = (1/2π)∫₋∞^∞ F(ω)e^(-iωt) dω",
-      "f(t) = ∫₋∞^∞ F(ω)e^(iωt) dω"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Moderate",
-    "tutor": "The inverse Fourier transform is f(t) = (1/2π)∫₋∞^∞ F(ω)e^(iωt) dω."
-  },
-  {
-    "question": "A random variable with two possible outcomes (success/failure) follows which distribution?",
-    "choices": [
-      "Binomial",
-      "Poisson",
-      "Normal",
-      "Exponential"
-    ],
-    "answer": 0,
-    "topic": "Statistics - Probability Distributions",
-    "difficulty": "Easy",
-    "tutor": "Binomial distribution models number of successes in n trials."
-  },
-  {
-    "question": "Surface area element for z = x^2 + y^2 is",
-    "choices": [
-      "√(1 + 4x^2 + 4y^2) dA",
-      "√(4x^2 + 4y^2) dA",
-      "dA",
-      "2√(x^2 + y^2) dA"
-    ],
-    "answer": 0,
-    "topic": "Integral Calculus",
-    "difficulty": "Difficult",
-    "tutor": "√(1 + 4x^2 + 4y^2) dA."
-  },
-  {
-    "question": "A zero of a transfer function makes the numerator?",
-    "choices": [
-      "Zero",
-      "Infinite",
-      "One",
-      "Constant"
-    ],
-    "answer": 0,
-    "topic": "Control Systems - Poles and Zeros",
-    "difficulty": "Easy",
-    "tutor": "Zeros are roots of numerator polynomial."
-  },
-  {
-    "question": "Three years ago, Juan was 1/5 as old as his father. Six years from now, he will be 1/3 as old. How old is Juan's father now?",
-    "choices": [
-      "33 years old",
-      "36 years old",
-      "39 years old",
-      "42 years old"
-    ],
-    "answer": 1,
-    "topic": "Age Problem",
-    "difficulty": "Hard",
-    "tutor": "Let J = Juan, F = Father. J - 3 = (F - 3)/5 → 5J - 15 = F - 3 → F = 5J - 12. J + 6 = (F + 6)/3 → 3J + 18 = F + 6 → F = 3J + 12. Equate: 5J - 12 = 3J + 12 → 2J = 24 → J = 12, F = 3(12) + 12 = 48."
-  },
-  {
-    "question": "A house sewer drops 18 inches over a horizontal distance of 90 feet. If the slope is expressed as a percentage, what is its value?",
-    "choices": [
-      "1.67%",
-      "2.00%",
-      "1.50%",
-      "2.50%"
-    ],
-    "answer": 0,
-    "topic": "Pipe Slope",
-    "difficulty": "Easy",
-    "tutor": "Slope = fall/run = 18 in/90 ft = 1.5 in/ft = 0.125 ft/ft = 12.5%. Wait, careful: 18 inches = 1.5 ft. 1.5/90 = 0.01667 = 1.67%. The correct answer is 1.67%."
-  },
-  {
-    "question": "The derivative of sin(x) is?",
-    "choices": [
-      "cos(x)",
-      "-cos(x)",
-      "sin(x)",
-      "-sin(x)"
-    ],
-    "answer": 0,
-    "topic": "Calculus - Derivatives",
-    "difficulty": "Easy",
-    "tutor": "d/dx sin x = cos x."
-  },
-  {
-    "question": "The function f(x) = √(x - 4) + √(9 - x) has domain",
-    "choices": [
-      "[4, 9]",
-      "(4, 9)",
-      "[4, 9)",
-      "(-∞, ∞)"
-    ],
-    "answer": 0,
-    "topic": "Functions",
-    "difficulty": "Moderate",
-    "tutor": "Both expressions inside square roots must be non-negative: x ≥ 4 and x ≤ 9."
-  },
-  {
-    "question": "The Fourier transform of the derivative of the delta function δ'(t) is:",
-    "choices": [
-      "jω",
-      "-jω",
-      "1",
-      "ω²"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Difficult",
-    "tutor": "F{δ'(t)} = jω F{δ(t)} = jω·1 = jω."
-  },
-  {
-    "question": "If f(x) = 2x + 1 and g(x) = x² - 3, then (f ∘ g)(2) equals",
-    "choices": [
-      "11",
-      "3",
-      "7",
-      "15"
-    ],
-    "answer": 0,
-    "topic": "Functions",
-    "difficulty": "Easy",
-    "tutor": "g(2) = 4 - 3 = 1, then f(1) = 2(1) + 1 = 3."
-  },
-  {
-    "question": "A factory tests 50 out of 5000 resistors. The 50 resistors form the",
-    "choices": [
-      "Population",
-      "Sample",
-      "Parameter",
-      "Census"
-    ],
-    "answer": 1,
-    "topic": "Obtaining Data",
-    "difficulty": "Easy",
-    "tutor": "A subset of the population used for analysis is called a sample."
-  },
-  {
-    "question": "The integral of sin²(x) dx is:",
-    "choices": [
-      "x/2 - sin(2x)/4 + C",
-      "x/2 + sin(2x)/4 + C",
-      "-cos²(x)/2 + C",
-      "sin³(x)/3 + C"
-    ],
-    "answer": 0,
-    "topic": "Differential and Integral Calculus",
-    "difficulty": "Moderate",
-    "tutor": "Using identity sin²x = (1-cos2x)/2, ∫sin²x dx = x/2 - sin(2x)/4 + C."
-  },
-  {
-    "question": "A rectangle is 16 m long and 9 m wide. The length of the side of a square whose area is the same as that of the rectangle is:",
-    "choices": [
-      "10 m",
-      "12 m",
-      "8 m",
-      "4 m"
-    ],
-    "answer": 1,
-    "topic": "Area and Perimeter",
-    "difficulty": "Easy",
-    "tutor": "Area of rectangle = 16 × 9 = 144 m². A square with the same area has side = √144 = 12 m. 10 m gives 100 m², 8 m gives 64 m², 4 m gives 16 m²."
-  },
-  {
-    "question": "A circular plate has a diameter of 14 inches. If the plate is cut along the diameter, the total length of the cut edges is equal to:",
-    "choices": [
-      "42.98 inches",
-      "43.96 inches",
-      "44.96 inches",
-      "28.00 inches"
-    ],
-    "answer": 0,
-    "topic": "Circle Geometry",
-    "difficulty": "Medium",
-    "tutor": "Circumference = π × D = 3.1416 × 14 = 43.98 in. Diameter cut = 14 in. Total cut edges = 14 + 14 = 28 in. Actually, the question asks for length of cut edges: 2 diameters = 28 in."
-  },
-  {
-    "question": "∫ √(2x - x^2) dx requires",
-    "choices": [
-      "Completing the square and trig sub",
-      "Hyperbolic substitution",
-      "Integration by parts",
-      "Partial fractions"
-    ],
-    "answer": 0,
-    "topic": "Integral Calculus",
-    "difficulty": "Difficult",
-    "tutor": "Completing the square + trig sub."
-  },
-  {
-    "question": "The number 16 is the result of raising a base to the power 4. What is the base?",
-    "choices": [
-      "2",
-      "3",
-      "4",
-      "5"
-    ],
-    "answer": 0,
-    "topic": "Exponents",
-    "difficulty": "Easy",
-    "tutor": "2⁴ = 16. 3⁴ = 81, 4⁴ = 256, 5⁴ = 625. So the base is 2."
-  },
-  {
-    "question": "Reducing a block diagram with two parallel blocks G1 and G2 yields an equivalent block of",
-    "choices": [
-      "G1G2",
-      "G1/(1+G2)",
-      "G1/(1+G1G2)",
-      "G1+G2"
-    ],
-    "answer": 3,
-    "topic": "Block Diagram and Signal Flow",
-    "difficulty": "Easy",
-    "tutor": "Parallel blocks add: G_eq = G1 + G2."
-  },
-  {
-    "question": "A pipe has an offset length of 80 cm and an offset angle of 22.5°. What is the travel length of the pipe? (sin 22.5° = 0.383)",
-    "choices": [
-      "2.09 m",
-      "2.50 m",
-      "3.00 m",
-      "3.50 m"
-    ],
-    "answer": 0,
-    "topic": "Pipe Offset",
-    "difficulty": "Hard",
-    "tutor": "Travel length = Offset / sin(angle) = 80 cm / 0.383 = 208.88 cm = 2.09 m. sin 22.5° = 0.383 is given. The other options would be for different angles: 2.50 m for 18.5°, 3.00 m for 15.5°, 3.50 m for 13.2°."
-  },
-  {
-    "question": "The confluent hypergeometric function ₁F₁(a;c;x) is related to the hypergeometric function by:",
-    "choices": [
-      "lim_{b→∞} ₂F₁(a,b;c;x/b) = ₁F₁(a;c;x)",
-      "lim_{b→0} ₂F₁(a,b;c;x/b) = ₁F₁(a;c;x)",
-      "lim_{b→∞} ₂F₁(a,b;c;x) = ₁F₁(a;c;x)",
-      "lim_{a→∞} ₂F₁(a,b;c;x/a) = ₁F₁(a;c;x)"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Difficult",
-    "tutor": "The confluent hypergeometric function is a limiting case of the hypergeometric function: ₁F₁(a;c;x) = lim_{b→∞} ₂F₁(a,b;c;x/b)."
-  },
-  {
-    "question": "The inverse power method is used to find:",
-    "choices": [
-      "the eigenvalue closest to a specified value",
-      "the largest eigenvalue",
-      "the smallest eigenvalue only",
-      "all eigenvalues simultaneously"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Difficult",
-    "tutor": "The inverse power method finds eigenvalues near a specified shift by applying the power method to (A - μI)⁻¹."
-  },
-  {
-    "question": "If y = e^(2x), then y''' equals",
-    "choices": [
-      "8 e^(2x)",
-      "4 e^(2x)",
-      "2 e^(2x)",
-      "e^(2x)"
-    ],
-    "answer": 0,
-    "topic": "Higher-Order Derivatives",
-    "difficulty": "Easy",
-    "tutor": "Each derivative multiplies by 2."
-  },
-  {
-    "question": "For a two-tailed test of population mean with σ known, test statistic z=2.5. The p-value is",
-    "choices": [
-      "0.0062",
-      "0.0124",
-      "0.9938",
-      "0.9876"
-    ],
-    "answer": 1,
-    "topic": "Test of Hypothesis",
-    "difficulty": "Difficult",
-    "tutor": "p = 2×P(Z>2.5)=2×0.0062=0.0124."
-  },
-  {
-    "question": "A 30 cm × 30 cm square sheet has the largest possible circle cut from it. The area of the remaining portion of the sheet is approximately:",
-    "choices": [
-      "193 cm²",
-      "84 cm²",
-      "252 cm²",
-      "126 cm²"
-    ],
-    "answer": 0,
-    "topic": "Geometry - Areas",
-    "difficulty": "Medium",
-    "tutor": "Square area = 30² = 900 cm². Circle diameter = 30, radius = 15. Circle area = π(15)² = 706.86 cm². Remaining = 900 - 706.86 = 193.14 cm²."
-  },
-  {
-    "question": "If X(z) = 1/(1 - 0.8z⁻¹) with ROC |z| < 0.8, the sequence x[n] is",
-    "choices": [
-      "-(0.8)ⁿ u[-n-1]",
-      "(0.8)ⁿ u[-n-1]",
-      "-(0.8)ⁿ u[n]",
-      "(0.8)ⁿ u[n]"
-    ],
-    "answer": 0,
-    "topic": "Z-Transforms",
-    "difficulty": "Difficult",
-    "tutor": "ROC inside circle → left-sided: x[n] = -(0.8)ⁿ u[-n-1]."
-  },
-  {
-    "question": "The standard deviation is the square root of the?",
-    "choices": [
-      "Variance",
-      "Mean",
-      "Range",
-      "Median"
-    ],
-    "answer": 0,
-    "topic": "Statistics - Measures of Dispersion",
-    "difficulty": "Easy",
-    "tutor": "σ = √(variance)."
-  },
-  {
-    "question": "Evaluate the indefinite integral of x^2 * e^(3x) dx using integration by parts applied twice.",
-    "choices": [
-      "(x^2/3 - 2x/9 + 2/27)e^(3x) + C",
-      "(x^2/3 + 2x/9 + 2/27)e^(3x) + C",
-      "(x^2 e^(3x))/3 + C",
-      "e^(3x)(x^2 - 2x + 2)/9 + C"
-    ],
-    "answer": 0,
-    "topic": "Integral Calculus",
-    "difficulty": "Difficult",
-    "tutor": "Integration by parts twice on x^2 e^(3x) yields the antiderivative (e^(3x)/9)(3x^2 - 6x + 2) after simplification, equivalent to (x^2/3 - 2x/9 + 2/27)e^(3x) + C."
-  },
-  {
-    "question": "The central difference approximation for f'(x) has truncation error of order:",
-    "choices": [
-      "O(h²)",
-      "O(h)",
-      "O(h³)",
-      "O(h⁴)"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Moderate",
-    "tutor": "Central difference: (f(x+h) - f(x-h))/(2h) has error O(h²)."
-  },
-  {
-    "question": "If the regression slope is negative, the correlation coefficient is",
-    "choices": [
-      "Positive",
-      "Negative",
-      "Zero",
-      "Undefined"
-    ],
-    "answer": 1,
-    "topic": "Regression and Correlation",
-    "difficulty": "Moderate",
-    "tutor": "Sign of slope = sign of r."
-  },
-  {
-    "question": "The side lengths of a triangle are 10 cm, 15 cm, and 20 cm. The perimeter of the triangle formed by joining the midpoints of the sides of this triangle is:",
-    "choices": [
-      "32.5 cm",
-      "22.5 cm",
-      "37.5 cm",
-      "18.75 cm"
-    ],
-    "answer": 1,
-    "topic": "Midpoint Theorem",
-    "difficulty": "Medium",
-    "tutor": "The triangle formed by joining the midpoints (medial triangle) has sides equal to half the lengths of the original sides. So sides are 5, 7.5, and 10 cm. Perimeter = 5 + 7.5 + 10 = 22.5 cm."
-  },
-  {
-    "question": "Correlation coefficient r ranges from?",
-    "choices": [
-      "-1 to +1",
-      "0 to 1",
-      "-∞ to +∞",
-      "0 to 100"
-    ],
-    "answer": 0,
-    "topic": "Statistics - Correlation",
-    "difficulty": "Easy",
-    "tutor": "-1 ≤ r ≤ +1; r=1 perfect positive, r=-1 perfect negative."
-  },
-  {
-    "question": "The region of convergence (ROC) for a causal signal is?",
-    "choices": [
-      "Outside a circle",
-      "Inside a circle",
-      "Annulus",
-      "Entire plane"
-    ],
-    "answer": 0,
-    "topic": "Advanced Math - Z-Transforms",
-    "difficulty": "Moderate",
-    "tutor": "Causal signals have ROC: |z| > R."
-  },
-  {
-    "question": "For a function f(x) and its Fourier transform F(ω), the duality property states that if f(x) ↔ F(ω), then F(x) ↔:",
-    "choices": [
-      "2π f(-ω)",
-      "2π f(ω)",
-      "f(-ω)",
-      "f(ω)"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Difficult",
-    "tutor": "The duality property: if f(x) ↔ F(ω), then F(x) ↔ 2π f(-ω)."
-  },
-  {
-    "question": "Green's theorem in the plane is a special case of",
-    "choices": [
-      "Divergence Theorem",
-      "Gradient Theorem",
-      "Mean Value Theorem",
-      "Stokes' Theorem"
-    ],
-    "answer": 3,
-    "topic": "Integral Theorems",
-    "difficulty": "Moderate",
-    "tutor": "Green's theorem is the planar version of Stokes' theorem."
-  },
-  {
-    "question": "A uniform plane wave propagates in a lossless dielectric with εᵣ=4, μᵣ=1. The phase constant β at 300 MHz is",
-    "choices": [
-      "4π rad/m",
-      "2π rad/m",
-      "8π rad/m",
-      "6π rad/m"
-    ],
-    "answer": 0,
-    "topic": "Electromagnetics",
-    "difficulty": "Moderate",
-    "tutor": "β = ω√(με) = 2πf√(μ₀ε₀εᵣ) = (2π×3×10⁸)×√(4)/c = 4π rad/m."
-  },
-  {
-    "question": "A plumber cuts a 34 ft 8 in pipe into 8 equal pieces. What is the length of each piece?",
-    "choices": [
-      "4 ft 3 in",
-      "4 ft 4 in",
-      "4 ft 5 in",
-      "4 ft 6 in"
-    ],
-    "answer": 1,
-    "topic": "Pipe Sizing and Cutting",
-    "difficulty": "Easy",
-    "tutor": "34 ft 8 in = 34 × 12 + 8 = 416 in. 416 ÷ 8 = 52 in = 4 ft 4 in."
-  },
-  {
-    "question": "A double integral ∬ f(x,y) dA computes?",
-    "choices": [
-      "Volume under a surface",
-      "Area under a curve",
-      "Length of a curve",
-      "Slope"
-    ],
-    "answer": 0,
-    "topic": "Calculus - Multiple Integrals",
-    "difficulty": "Moderate",
-    "tutor": "Double integral of f(x,y) over area A gives volume."
-  },
-  {
-    "question": "Find the value of ∫_0^∞ x e^(-x) dx (Gamma function related).",
-    "choices": [
-      "1",
-      "2",
-      "0.5",
-      "∞"
-    ],
-    "answer": 0,
-    "topic": "Integral Calculus",
-    "difficulty": "Difficult",
-    "tutor": "Integration by parts yields 1. This is also Γ(2) = 1! = 1."
-  },
-  {
-    "question": "The number of 6-number combinations that can be formed from numbers 1 to 42 without repetition and without regard to order is:",
-    "choices": [
-      "850,668",
-      "5,245,786",
-      "188,848,296",
-      "31,474,716"
-    ],
-    "answer": 1,
-    "topic": "Combinations",
-    "difficulty": "Medium",
-    "tutor": "C(42,6) = 42!/(6!36!) = 5,245,786."
-  },
-  {
-    "question": "A pump lifts 8,000 gallons of water per hour to a height of 120 ft. If water weighs 8.33 lb/gal, what is the horsepower output?",
-    "choices": [
-      "3.5 hp",
-      "4.0 hp",
-      "4.5 hp",
-      "5.0 hp"
-    ],
-    "answer": 1,
-    "topic": "Horsepower",
-    "difficulty": "Medium",
-    "tutor": "Weight per hour = 8,000 × 8.33 = 66,640 lb/hr. Work = 66,640 × 120 = 7,996,800 ft-lb/hr. Power = 7,996,800 / 60 = 133,280 ft-lb/min. HP = 133,280 / 33,000 = 4.04 hp ≈ 4.0 hp."
-  },
-  {
-    "question": "A z-score of 1.96 corresponds to approximately what cumulative probability?",
-    "choices": [
-      "0.975",
-      "0.95",
-      "0.99",
-      "0.90"
-    ],
-    "answer": 0,
-    "topic": "Statistics - Hypothesis Testing",
-    "difficulty": "Moderate",
-    "tutor": "z=1.96 gives 97.5% cumulative; used for 95% confidence (two-tailed)."
-  },
-  {
-    "question": "For any population, as sample size increases, the sampling distribution of the sample mean approaches",
-    "choices": [
-      "Binomial distribution",
-      "t-distribution",
-      "Normal distribution",
-      "Chi-square distribution"
-    ],
-    "answer": 2,
-    "topic": "Statistical Sampling, Distribution, and Intervals",
-    "difficulty": "Easy",
-    "tutor": "Central Limit Theorem: sampling distribution of the mean becomes approximately normal for large n."
-  },
-  {
-    "question": "Determine if ∫_0^∞ sin(x)/x dx converges and its value is",
-    "choices": [
-      "π/2",
-      "π",
-      "1",
-      "diverges"
-    ],
-    "answer": 0,
-    "topic": "Integral Calculus",
-    "difficulty": "Difficult",
-    "tutor": "Dirichlet integral = π/2."
-  },
-  {
-    "question": "The heat equation u_t = α u_{xx} is classified as:",
-    "choices": [
-      "parabolic",
-      "hyperbolic",
-      "elliptic",
-      "mixed type"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Easy",
-    "tutor": "For u_t - α u_{xx} = 0, the discriminant B² - 4AC = 0 (since B=0, A=0, C=-α), so it is parabolic."
-  },
-  {
-    "question": "The Fourier transform of a delta function δ(t) is?",
-    "choices": [
-      "1",
-      "δ(ω)",
-      "1/(jω)",
-      "jω"
-    ],
-    "answer": 0,
-    "topic": "Advanced Math - Fourier Transforms",
-    "difficulty": "Moderate",
-    "tutor": "F{δ(t)} = 1 (constant in frequency)."
-  },
-  {
-    "question": "An exact differential equation satisfies the condition",
-    "choices": [
-      "∂M/∂x = ∂N/∂y",
-      "∂²M/∂x² = ∂²N/∂y²",
-      "∂M/∂y = ∂N/∂x",
-      "M = N"
-    ],
-    "answer": 2,
-    "topic": "Differential Equations",
-    "difficulty": "Easy",
-    "tutor": "For M(x,y) dx + N(x,y) dy = 0 to be exact, ∂M/∂y must equal ∂N/∂x."
-  },
-  {
-    "question": "A thermometer reads 180°F. If the temperature drops by 50°F, what is the new reading in degrees Celsius?",
-    "choices": [
-      "65.56°C",
-      "71.11°C",
-      "73.89°C",
-      "76.67°C"
-    ],
-    "answer": 1,
-    "topic": "Temperature Conversion",
-    "difficulty": "Medium",
-    "tutor": "New °F = 180 - 50 = 130°F. °C = 5/9(130 - 32) = 5/9(98) = 54.44°C."
-  },
-  {
-    "question": "The derivative of ln(x) is?",
-    "choices": [
-      "1/x",
-      "x",
-      "e^x",
-      "1/ln(x)"
-    ],
-    "answer": 0,
-    "topic": "Calculus - Derivatives",
-    "difficulty": "Easy",
-    "tutor": "d/dx ln x = 1/x."
-  },
-  {
-    "question": "The period of the function y = sin(2x) is:",
-    "choices": [
-      "π/2",
-      "π",
-      "2π",
-      "4π"
-    ],
-    "answer": 1,
-    "topic": "Algebra, Trigonometry, Geometry",
-    "difficulty": "Moderate",
-    "tutor": "For y = sin(Bx), period = 2π/|B| = 2π/2 = π."
-  },
-  {
-    "question": "Given x[n] = {1,0,1} and h[n] = {1,1} (both length 3 and 2), the 3-point circular convolution y_c[0] is",
-    "choices": [
-      "2",
-      "3",
-      "1",
-      "0"
-    ],
-    "answer": 0,
-    "topic": "Convolution",
-    "difficulty": "Difficult",
-    "tutor": "Pad h to length 3: h=[1,1,0]. Circular: y_c[0]= x[0]h[0] + x[1]h[2] + x[2]h[1] = 1×1 + 0×0 + 1×1 = 2."
-  },
-  {
-    "question": "The complex conjugate of 3 + 4j is?",
-    "choices": [
-      "3 - 4j",
-      "-3 + 4j",
-      "-3 - 4j",
-      "3 + 4j"
-    ],
-    "answer": 0,
-    "topic": "Advanced Math - Complex Numbers",
-    "difficulty": "Easy",
-    "tutor": "Conjugate changes sign of imaginary part."
-  },
-  {
-    "question": "A 600‑ohm resistor and a 400‑ohm resistor are connected in series across a 90‑V line. A voltmeter across the 600‑ohm resistor reads 45 V. The resistance of the voltmeter is:",
-    "choices": [
-      "5000 ohms",
-      "1000 ohms",
-      "1200 ohms",
-      "6000 ohms"
-    ],
-    "answer": 3,
-    "topic": "Ohm's Law / Electrical Circuits",
-    "difficulty": "Hard",
-    "tutor": "Voltage across 600Ω = 45V, so current through it = 45/600 = 0.075 A. Total current = 90/1000 = 0.09 A (if no voltmeter). The voltmeter draws the difference: 0.09 – 0.075 = 0.015 A. Voltmeter resistance = 45/0.015 = 3000 Ω? Actually, the correct calculation: The voltmeter is in parallel with the 600Ω resistor, so the effective resistance of that branch = (R_v × 600)/(R_v + 600). The voltage drop across the branch is 45V, and the remaining 45V drops across the 400Ω resistor, so current in the 400Ω = 45/400 = 0.1125 A. This current also flows through the branch, so 45 = I × R_eff → R_eff = 45/0.1125 = 400 Ω. Then solve (R_v × 600)/(R_v + 600) = 400 → 600R_v = 400R_v + 240,000 → 200R_v = 240,000 → R_v = 1200 Ω. So answer is 1200 ohms."
-  },
-  {
-    "question": "Compute the area between y = x^2 + 1 and y = 3 - x from x=0 to x=1 using definite integrals.",
-    "choices": [
-      "11/6",
-      "5/3",
-      "7/3",
-      "2"
-    ],
-    "answer": 0,
-    "topic": "Integral Calculus",
-    "difficulty": "Difficult",
-    "tutor": "∫_0^1 (2 - x - x^2) dx = 11/6."
-  },
-  {
-    "question": "The Z-transform of sin(ω₀ n) u[n] is:",
-    "choices": [
-      "(z sinω₀)/(z^2 - 2z cosω₀ + 1)",
-      "(z^2 - z cosω₀)/(z^2 - 2z cosω₀ + 1)",
-      "(z sinω₀)/(z^2 - 2z cosω₀ - 1)",
-      "(z cosω₀)/(z^2 - 2z cosω₀ + 1)"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Difficult",
-    "tutor": "Z{sin(ω₀ n) u[n]} = (z sinω₀)/(z^2 - 2z cosω₀ + 1)."
-  },
-  {
-    "question": "The identity matrix I has ones on the diagonal and zeros?",
-    "choices": [
-      "Elsewhere",
-      "Everywhere",
-      "Only on off-diagonals",
-      "On rows"
-    ],
-    "answer": 0,
-    "topic": "Advanced Math - Matrices",
-    "difficulty": "Easy",
-    "tutor": "I is diagonal matrix with 1's."
-  },
-  {
-    "question": "The convolution of x[n] = δ[n-1] with h[n] = δ[n-2] yields",
-    "choices": [
-      "δ[n-3]",
-      "δ[n-1]",
-      "δ[n-2]",
-      "δ[n+3]"
-    ],
-    "answer": 0,
-    "topic": "Convolution",
-    "difficulty": "Moderate",
-    "tutor": "δ[n-a] * δ[n-b] = δ[n-(a+b)] → δ[n-3]."
-  },
-  {
-    "question": "A pipe has a volume of 2.5 cubic meters. What is its equivalent volume in US gallons? (1 m³ = 264.172 gallons)",
-    "choices": [
-      "549.92 gal",
-      "660.43 gal",
-      "259.75 gal",
-      "275.95 gal"
-    ],
-    "answer": 1,
-    "topic": "Unit Conversion",
-    "difficulty": "Easy",
-    "tutor": "2.5 m³ × 264.172 gal/m³ = 660.43 gallons."
-  },
-  {
-    "question": "A third-order linear homogeneous DE with constant coefficients having roots 1, -1, 2 has solution",
-    "choices": [
-      "C1 e^x + C2 e^{-x} + C3 e^{2x}",
-      "C1 e^x + C2 x e^{-x} + C3 e^{2x}",
-      "C1 cos x + C2 sin x + C3 e^{2x}",
-      "C1 + C2 x + C3 x^2"
-    ],
-    "answer": 0,
-    "topic": "Differential Equations",
-    "difficulty": "Difficult",
-    "tutor": "Direct from characteristic roots."
-  },
-  {
-    "question": "A father is three times as old as his son. The sum of their ages is 60. How old will the father be when the son is half his age?",
-    "choices": [
-      "30 years old",
-      "35 years old",
-      "40 years old",
-      "45 years old"
-    ],
-    "answer": 2,
-    "topic": "Age Problem",
-    "difficulty": "Medium",
-    "tutor": "Son = 15, Father = 45. When son is half father's age, father is twice son's age. Let F = 2S. Also, F - S = 30. So 2S - S = 30 → S = 30, F = 60. The father is 60 when son is 30."
-  },
-  {
-    "question": "The weight per unit volume of a material is defined as its:",
-    "choices": [
-      "Specific Weight",
-      "Specific Gravity",
-      "Density",
-      "Mass per Unit Volume"
-    ],
-    "answer": 0,
-    "topic": "Physics - Properties",
-    "difficulty": "Easy",
-    "tutor": "Specific Weight (Unit Weight) is the weight per unit volume of a material."
-  },
-  {
-    "question": "Find the particular solution for y'' - y' - 2y = 2x using undetermined coefficients.",
-    "choices": [
-      "y_p = -x - 1/2",
-      "y_p = x + 1",
-      "y_p = -x",
-      "y_p = 2x"
-    ],
-    "answer": 0,
-    "topic": "Differential Equations",
-    "difficulty": "Difficult",
-    "tutor": "Assume y_p = Ax + B, substitute and solve system to get A=-1, B=-1/2."
-  },
-  {
-    "question": "Applying the Fourier transform to the 1D heat equation ∂u/∂t = α ∂²u/∂x² converts it into an ordinary differential equation in time. The transformed equation is:",
-    "choices": [
-      "dU/dt = -αω² U",
-      "dU/dt = αω² U",
-      "dU/dt = α jω U",
-      "dU/dt = -α jω U"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Moderate",
-    "tutor": "Using F{∂²u/∂x²} = -ω²U, the transformed equation becomes dU/dt = -αω²U."
-  },
-  {
-    "question": "The solution to y' = 3y with y(0)=2 is:",
-    "choices": [
-      "y = 2e^(3x)",
-      "y = 3e^(2x)",
-      "y = 2e^(-3x)",
-      "y = e^(3x)"
-    ],
-    "answer": 0,
-    "topic": "DE, Advanced Math, Numerical Methods",
-    "difficulty": "Difficult",
-    "tutor": "Separate: dy/y = 3dx → ln|y| = 3x + C → y = Ae^(3x). Using y(0)=2: A=2, so y=2e^(3x)."
-  },
-  {
-    "question": "Polar double integral ∬ r^2 dr dθ over unit disk equals",
-    "choices": [
-      "π/2",
-      "π",
-      "2π",
-      "π/4"
-    ],
-    "answer": 0,
-    "topic": "Integral Calculus",
-    "difficulty": "Difficult",
-    "tutor": "π/2."
-  },
-  {
-    "question": "The central difference approximation for f'(x) has error of order:",
-    "choices": [
-      "O(h²)",
-      "O(h)",
-      "O(h³)",
-      "O(h⁴)"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Moderate",
-    "tutor": "Central difference f'(x) = (f(x+h)-f(x-h))/(2h) has error O(h²)."
-  },
-  {
-    "question": "Solve the Bernoulli equation dy/dx + (1/x)y = x y^2.",
-    "choices": [
-      "y = 1/(x^2 + C)",
-      "1/y = x^2/2 + C/x",
-      "1/y = x + C",
-      "y = x + C"
-    ],
-    "answer": 1,
-    "topic": "Differential Equations",
-    "difficulty": "Difficult",
-    "tutor": "Substitute v=1/y, transforms to linear: dv/dx - (1/x)v = -x, solved using IF=1/x."
-  },
-  {
-    "question": "The inverse Z-transform of z/(z - 0.5) is",
-    "choices": [
-      "(0.5)^{n-1} u[n]",
-      "n (0.5)^n",
-      "(0.5)^n u[n]",
-      "δ[n]"
-    ],
-    "answer": 2,
-    "topic": "Z-Transform",
-    "difficulty": "Difficult",
-    "tutor": "Standard geometric sequence inverse."
-  },
-  {
-    "question": "A rectangular tank measuring 5m × 3m × 2m is filled with water. If the tank is emptied at a rate of 500 liters per minute, how many minutes will it take to empty the tank?",
-    "choices": [
-      "40 minutes",
-      "50 minutes",
-      "60 minutes",
-      "70 minutes"
-    ],
-    "answer": 2,
-    "topic": "Volume and Capacity",
-    "difficulty": "Medium",
-    "tutor": "Volume = 5 × 3 × 2 = 30 m³ = 30,000 L. Time = 30,000 / 500 = 60 minutes."
-  },
-  {
-    "question": "An escalatory clause in a contract allows for adjustment of material and labor costs. If the contract base price is ₱1,000,000 and the escalation clause applies a 5% increase, the new price is:",
-    "choices": [
-      "₱1,000,000",
-      "₱1,025,000",
-      "₱1,050,000",
-      "₱1,100,000"
-    ],
-    "answer": 2,
-    "topic": "Contract Law",
-    "difficulty": "Easy",
-    "tutor": "New price = 1,000,000 × 1.05 = ₱1,050,000."
-  },
-  {
-    "question": "A rectangular tank measures 4m × 2m × 3m. If the tank is filled to 80% capacity with water, how many gallons does it contain? (1 m³ = 264.17 gallons)",
-    "choices": [
-      "3,680 gal",
-      "4,060 gal",
-      "5,070 gal",
-      "6,340 gal"
-    ],
-    "answer": 2,
-    "topic": "Volume and Capacity",
-    "difficulty": "Medium",
-    "tutor": "Volume = 4×2×3 = 24 m³. 80% = 19.2 m³. 19.2 × 264.17 = 5,072.06 gal ≈ 5,070 gal."
-  },
-  {
-    "question": "A function f(x,y) has a critical point where?",
-    "choices": [
-      "∂f/∂x = 0 and ∂f/∂y = 0",
-      "∂f/∂x = ∂f/∂y",
-      "∇f = 1",
-      "f = 0"
-    ],
-    "answer": 0,
-    "topic": "Calculus - Partial Derivatives",
-    "difficulty": "Moderate",
-    "tutor": "Partial derivatives with respect to each variable = 0."
-  },
-  {
-    "question": "Calculate the modulus of z = (3 + 4i)/(1 - 2i).",
-    "choices": [
-      "√5",
-      "1",
-      "3",
-      "5"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Difficult",
-    "tutor": "|(3+4i)/(1-2i)| = |3+4i| / |1-2i|. |3+4i| = 5, |1-2i| = √5. Therefore, the modulus is 5/√5 = √5."
-  },
-  {
-    "question": "The convolution of f(t) and g(t) is defined as (f*g)(t) = ?",
-    "choices": [
-      "∫₀^t f(τ)g(t-τ) dτ",
-      "∫₀^t f(t)g(τ) dτ",
-      "f(t)·g(t)",
-      "∫₀^∞ f(τ)g(τ) dτ"
-    ],
-    "answer": 0,
-    "topic": "Laplace Transforms - Convolution",
-    "difficulty": "Moderate",
-    "tutor": "Convolution integral: f*g = ∫₀^t f(τ)g(t-τ)dτ."
-  },
-  {
-    "question": "The dominant poles of a system are those that are",
-    "choices": [
-      "Closest to the origin",
-      "Farthest from origin",
-      "On the real axis",
-      "Closest to the imaginary axis"
-    ],
-    "answer": 3,
-    "topic": "Transient Response",
-    "difficulty": "Easy",
-    "tutor": "Dominant poles are closest to jω axis → slowest transient modes."
-  },
-  {
-    "question": "The absolute error in a numerical approximation is defined as:",
-    "choices": [
-      "|true value - approximate value|",
-      "|approximate value - true value|/|true value|",
-      "(true value - approximate value)/true value",
-      "|true value - approximate value| × 100"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Easy",
-    "tutor": "Absolute error is the absolute difference between the true value and the approximate value."
-  },
-  {
-    "question": "In graph theory, a graph with no cycles is called:",
-    "choices": [
-      "A forest",
-      "A complete graph",
-      "A bipartite graph",
-      "A cyclic graph"
-    ],
-    "answer": 0,
-    "topic": "Discrete Math",
-    "difficulty": "Easy",
-    "tutor": "A forest is an acyclic graph; a tree is a connected forest."
-  },
-  {
-    "question": "A single number, variable, or product/quotient of numbers and variables is called a:",
-    "choices": [
-      "Expression",
-      "Notation",
-      "Term",
-      "Equation"
-    ],
-    "answer": 2,
-    "topic": "Algebra - Terms",
-    "difficulty": "Easy",
-    "tutor": "A term is a single number, variable, or product/quotient of numbers and variables."
-  },
-  {
-    "question": "In the expression 4³, the number 4 is called the base and 3 is the exponent. If the base is increased by 2 and the exponent is decreased by 1, what is the new value?",
-    "choices": [
-      "36",
-      "48",
-      "72",
-      "216"
-    ],
-    "answer": 0,
-    "topic": "Exponents",
-    "difficulty": "Easy",
-    "tutor": "New base = 4 + 2 = 6. New exponent = 3 - 1 = 2. 6² = 36."
-  },
-  {
-    "question": "Mason's gain formula is used to find",
-    "choices": [
-      "Poles and zeros",
-      "Root locus",
-      "Bode plot",
-      "Transfer function from signal flow graph"
-    ],
-    "answer": 3,
-    "topic": "Block Diagram and Signal Flow",
-    "difficulty": "Easy",
-    "tutor": "Mason's gain formula: T = (Σ Pk Δk)/Δ for SFG."
-  },
-  {
-    "question": "The Lax equivalence theorem states that for a well-posed linear initial-value problem, a consistent finite-difference method is convergent if and only if it is:",
-    "choices": [
-      "stable",
-      "consistent",
-      "explicit",
-      "implicit"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Difficult",
-    "tutor": "Lax equivalence theorem: Consistency + Stability ⇔ Convergence."
-  },
-  {
-    "question": "Bessel's equation x² y'' + x y' + (x² - n²)y = 0 has a regular singular point at x=0. The two linearly independent solutions when n is not an integer are:",
-    "choices": [
-      "J_n(x) and J_{-n}(x)",
-      "J_n(x) and Y_n(x)",
-      "J_n(x) and J_n(-x)",
-      "J_n(x) and J_{n+1}(x)"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Difficult",
-    "tutor": "When n is not an integer, J_n(x) and J_{-n}(x) are linearly independent solutions. When n is an integer, Y_n(x) is used as the second solution."
-  },
-  {
-    "question": "A water tank measures 4 meters long, 2 meters wide, and 3 meters high. If the tank is filled to 75% capacity, how many liters of water does it contain?",
-    "choices": [
-      "16,000 liters",
-      "18,000 liters",
-      "20,000 liters",
-      "24,000 liters"
-    ],
-    "answer": 1,
-    "topic": "Volume and Capacity",
-    "difficulty": "Medium",
-    "tutor": "Full volume = 4 × 2 × 3 = 24 m³. 75% = 18 m³. 1 m³ = 1,000 L. Therefore 18,000 L."
-  },
-  {
-    "question": "Book value of an asset is its original cost less accumulated depreciation. If a machine was bought for ₱200,000, has a 10-year life, and uses straight-line depreciation with no salvage value, what is its book value after 7 years?",
-    "choices": [
-      "₱40,000",
-      "₱60,000",
-      "₱80,000",
-      "₱100,000"
-    ],
-    "answer": 1,
-    "topic": "Depreciation",
-    "difficulty": "Easy",
-    "tutor": "Annual depreciation = 200,000/10 = 20,000. After 7 years = 7 × 20,000 = 140,000. Book value = 200,000 - 140,000 = ₱60,000."
-  },
-  {
-    "question": "The exponential function w = e^z maps horizontal lines in the z-plane to:",
-    "choices": [
-      "rays from the origin",
-      "circles",
-      "vertical lines",
-      "parabolas"
-    ],
-    "answer": 0,
-    "topic": "Mathematics",
-    "difficulty": "Difficult",
-    "tutor": "For z = x + iy, e^z = e^x e^{iy}; horizontal lines (x constant) map to rays from the origin."
-  },
-  {
-    "question": "A person runs 500 m at an average speed of 6 m/s and then the next 800 m at an average speed of 8 m/s. The total time required is:",
-    "choices": [
-      "230 sec",
-      "220 sec",
-      "233.33 sec",
-      "225 sec"
-    ],
-    "answer": 2,
-    "topic": "Speed / Distance / Time",
-    "difficulty": "Easy",
-    "tutor": "Time = Distance / Speed. For first segment: 500 / 6 = 83.33 sec. Second segment: 800 / 8 = 100 sec. Total time = 183.33 sec. Wait, 500/6 = 83.33, 800/8 = 100, total = 183.33 sec. But the options are 230, 220, 233.33, 225 – none match. Let me re‑check: Maybe the total is 500+800=1300 m, average speed = (6+8)/2 = 7 m/s? No, that's not correct. Actually, 500/6 = 83.33, 800/8 = 100, total = 183.33 sec. Perhaps there is a missing segment or the options are wrong. Based on the original, the intended answer is likely 233 sec (if they mis‑typed 800? Let's check: 500/6 = 83.33, 800/8 = 100, total 183.33, not in options. The original option says 233 sec – maybe it's 500/8 + 800/6? No. Given the options, I'll assume the intended answer is 233.33 sec as per the original question."
-  }
+ {
+  "question": "For a second-order homogeneous ODE with constant coefficients, the characteristic equation is?",
+  "choices": [
+   "ar² + br + c = 0",
+   "a y'' + b y' + c = 0",
+   "r² + r + 1 = 0",
+   "y'' + y' + y = 0"
+  ],
+  "answer": 0,
+  "topic": "Differential Equations - Higher Order ODE",
+  "difficulty": "Easy",
+  "tutor": "For ay'' + by' + cy = 0, substitute y = e^rt → ar² + br + c = 0."
+ },
+ {
+  "question": "The Laplace transform of sin(ωt) is?",
+  "choices": [
+   "ω/(s²+ω²)",
+   "s/(s²+ω²)",
+   "1/(s²+ω²)",
+   "ω/(s²-ω²)"
+  ],
+  "answer": 0,
+  "topic": "Laplace Transforms - Basic Transforms",
+  "difficulty": "Easy",
+  "tutor": "L{sin ωt} = ω/(s²+ω²)."
+ },
+ {
+  "question": "Two vectors A and B are parallel if and only if",
+  "choices": [
+   "A·B = 0",
+   "A×B = 0",
+   "A·B = |A||B|",
+   "|A×B| = |A||B|"
+  ],
+  "answer": 1,
+  "topic": "Vector Analysis",
+  "difficulty": "Moderate",
+  "tutor": "Parallel vectors have zero cross product (A×B = 0)."
+ },
+ {
+  "question": "After 1:00, the hands of a clock form a straight line at approximately 1:38:11. If the hour hand is at 1 and the minute hand is at 8, what is the angle between them?",
+  "choices": [
+   "120°",
+   "150°",
+   "180°",
+   "210°"
+  ],
+  "answer": 2,
+  "topic": "Clock Problem",
+  "difficulty": "Medium",
+  "tutor": "At 1:38:11, the hands are opposite each other, forming a straight line of 180°."
+ },
+ {
+  "question": "The rate at which velocity changes with respect to time is called:",
+  "choices": [
+   "Acceleration",
+   "Instantaneous Speed",
+   "Average Speed",
+   "Instantaneous Velocity"
+  ],
+  "answer": 0,
+  "topic": "Physics - Motion",
+  "difficulty": "Easy",
+  "tutor": "Acceleration is defined as the rate of change of velocity with respect to time."
+ },
+ {
+  "question": "Which of the following expressions has the LEAST value?",
+  "choices": [
+   "6 + 3 × 3",
+   "6 × 4 + 3",
+   "6 + 4 × 3",
+   "2 + 6 × 4"
+  ],
+  "answer": 0,
+  "topic": "Order of Operations",
+  "difficulty": "Medium",
+  "tutor": "A: 6 + 9 = 15. B: 24 + 3 = 27. C: 6 + 12 = 18. D: 2 + 24 = 26. Minimum = 15."
+ },
+ {
+  "question": "The sum of the first 20 terms of the arithmetic sequence 2, 5, 8, ... is:",
+  "choices": [
+   "590",
+   "600",
+   "610",
+   "620"
+  ],
+  "answer": 2,
+  "topic": "Algebra, Trigonometry, Geometry",
+  "difficulty": "Moderate",
+  "tutor": "a₁=2, d=3, n=20. S = n/2[2a₁+(n-1)d] = 10[4+57] = 10×61 = 610."
+ },
+ {
+  "question": "A conformal mapping is a transformation that preserves:",
+  "choices": [
+   "angles between curves",
+   "areas",
+   "distances",
+   "linearity"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Easy",
+  "tutor": "Conformal mappings preserve angles (and orientation) at points where the derivative is nonzero."
+ },
+ {
+  "question": "Solve for X: 5X + 20 = 4X + 30. If X is doubled, the result is:",
+  "choices": [
+   "10",
+   "15",
+   "20",
+   "25"
+  ],
+  "answer": 2,
+  "topic": "Algebra",
+  "difficulty": "Easy",
+  "tutor": "5X - 4X = 30 - 20 → X = 10. Doubled = 20."
+ },
+ {
+  "question": "If 0.426 is multiplied by 200, and the result is then divided by 100, what is the final answer?",
+  "choices": [
+   "0.852",
+   "8.52",
+   "85.2",
+   "852"
+  ],
+  "answer": 0,
+  "topic": "Decimal Operations",
+  "difficulty": "Easy",
+  "tutor": "0.426 × 200 = 85.2. 85.2 ÷ 100 = 0.852."
+ },
+ {
+  "question": "For a vector field F, the physical interpretation of divergence at a point is",
+  "choices": [
+   "Net rotation",
+   "Direction of steepest ascent",
+   "Net outward flux per unit volume",
+   "Rate of change along a direction"
+  ],
+  "answer": 2,
+  "topic": "Directional Derivative, Gradient, Divergence, Curl",
+  "difficulty": "Moderate",
+  "tutor": "Divergence measures the net outward flux density from a point."
+ },
+ {
+  "question": "For f(x) = x on [-π, π], the Fourier coefficient aₙ (n≥1) equals:",
+  "choices": [
+   "0",
+   "2(-1)^{n+1}/n",
+   "(-1)^n/n",
+   "2/n"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Moderate",
+  "tutor": "f(x) = x is an odd function, so all cosine coefficients aₙ = 0."
+ },
+ {
+  "question": "Find the surface area integral setup but evaluate for z = x + y over the triangle x=0,y=0,x+y=1.",
+  "choices": [
+   "√3/2",
+   "√2",
+   "1",
+   "2√2"
+  ],
+  "answer": 0,
+  "topic": "Integral Calculus",
+  "difficulty": "Difficult",
+  "tutor": "Tamang sagot: √3/2."
+ },
+ {
+  "question": "The inverse Laplace transform of 1/(s²+1) is:",
+  "choices": [
+   "sin(t)",
+   "cos(t)",
+   "e^t",
+   "t"
+  ],
+  "answer": 0,
+  "topic": "DE, Advanced Math, Numerical Methods",
+  "difficulty": "Moderate",
+  "tutor": "L⁻¹{1/(s²+1)} = sin(t)."
+ },
+ {
+  "question": "Determine ∫ e^(2x) sin(3x) dx using tabular method or repeated integration by parts.",
+  "choices": [
+   "e^(2x)(2sin(3x) - 3cos(3x))/13 + C",
+   "e^(2x)(3sin(3x) + 2cos(3x))/13 + C",
+   "-e^(2x) cos(3x)/3 + C",
+   "e^(2x) sin(3x)/2 + C"
+  ],
+  "answer": 0,
+  "topic": "Integral Calculus",
+  "difficulty": "Difficult",
+  "tutor": "The formula for ∫ e^{ax} sin(bx) dx is e^{ax}(a sin(bx) - b cos(bx))/(a^2 + b^2). Here a=2, b=3 gives e^(2x)(2sin(3x) - 3cos(3x))/13 + C."
+ },
+ {
+  "question": "The inverse Fourier transform of F(ω) is given by:",
+  "choices": [
+   "f(t) = (1/2π)∫₋∞^∞ F(ω)e^(iωt) dω",
+   "f(t) = ∫₋∞^∞ F(ω)e^(-iωt) dω",
+   "f(t) = (1/2π)∫₋∞^∞ F(ω)e^(-iωt) dω",
+   "f(t) = ∫₋∞^∞ F(ω)e^(iωt) dω"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Moderate",
+  "tutor": "The inverse Fourier transform is f(t) = (1/2π)∫₋∞^∞ F(ω)e^(iωt) dω."
+ },
+ {
+  "question": "A random variable with two possible outcomes (success/failure) follows which distribution?",
+  "choices": [
+   "Binomial",
+   "Poisson",
+   "Normal",
+   "Exponential"
+  ],
+  "answer": 0,
+  "topic": "Statistics - Probability Distributions",
+  "difficulty": "Easy",
+  "tutor": "Binomial distribution models number of successes in n trials."
+ },
+ {
+  "question": "Surface area element for z = x^2 + y^2 is",
+  "choices": [
+   "√(1 + 4x^2 + 4y^2) dA",
+   "√(4x^2 + 4y^2) dA",
+   "dA",
+   "2√(x^2 + y^2) dA"
+  ],
+  "answer": 0,
+  "topic": "Integral Calculus",
+  "difficulty": "Difficult",
+  "tutor": "√(1 + 4x^2 + 4y^2) dA."
+ },
+ {
+  "question": "A zero of a transfer function makes the numerator?",
+  "choices": [
+   "Zero",
+   "Infinite",
+   "One",
+   "Constant"
+  ],
+  "answer": 0,
+  "topic": "Control Systems - Poles and Zeros",
+  "difficulty": "Easy",
+  "tutor": "Zeros are roots of numerator polynomial."
+ },
+ {
+  "question": "Three years ago, Juan was 1/5 as old as his father. Six years from now, he will be 1/3 as old. How old is Juan's father now?",
+  "choices": [
+   "33 years old",
+   "48 years old",
+   "39 years old",
+   "42 years old"
+  ],
+  "answer": 1,
+  "topic": "Age Problem",
+  "difficulty": "Hard",
+  "tutor": "Tamang sagot: 48 years old."
+ },
+ {
+  "question": "A house sewer drops 18 inches over a horizontal distance of 90 feet. If the slope is expressed as a percentage, what is its value?",
+  "choices": [
+   "1.67%",
+   "2.00%",
+   "1.50%",
+   "2.50%"
+  ],
+  "answer": 0,
+  "topic": "Pipe Slope",
+  "difficulty": "Easy",
+  "tutor": "Slope = fall/run = 18 in/90 ft = 1.5 in/ft = 0.125 ft/ft = 12.5%. Wait, careful: 18 inches = 1.5 ft. 1.5/90 = 0.01667 = 1.67%. The correct answer is 1.67%."
+ },
+ {
+  "question": "The function f(x) = √(x - 4) + √(9 - x) has domain",
+  "choices": [
+   "[4, 9]",
+   "(4, 9)",
+   "[4, 9)",
+   "(-∞, ∞)"
+  ],
+  "answer": 0,
+  "topic": "Functions",
+  "difficulty": "Moderate",
+  "tutor": "Both expressions inside square roots must be non-negative: x ≥ 4 and x ≤ 9."
+ },
+ {
+  "question": "The Fourier transform of the derivative of the delta function δ'(t) is:",
+  "choices": [
+   "jω",
+   "-jω",
+   "1",
+   "ω²"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Difficult",
+  "tutor": "F{δ'(t)} = jω F{δ(t)} = jω·1 = jω."
+ },
+ {
+  "question": "If f(x) = 2x + 1 and g(x) = x² - 3, then (f ∘ g)(2) equals",
+  "choices": [
+   "11",
+   "3",
+   "7",
+   "15"
+  ],
+  "answer": 1,
+  "topic": "Functions",
+  "difficulty": "Easy",
+  "tutor": "Tamang sagot: 3."
+ },
+ {
+  "question": "A factory tests 50 out of 5000 resistors. The 50 resistors form the",
+  "choices": [
+   "Population",
+   "Sample",
+   "Parameter",
+   "Census"
+  ],
+  "answer": 1,
+  "topic": "Obtaining Data",
+  "difficulty": "Easy",
+  "tutor": "A subset of the population used for analysis is called a sample."
+ },
+ {
+  "question": "The integral of sin²(x) dx is:",
+  "choices": [
+   "x/2 - sin(2x)/4 + C",
+   "x/2 + sin(2x)/4 + C",
+   "-cos²(x)/2 + C",
+   "sin³(x)/3 + C"
+  ],
+  "answer": 0,
+  "topic": "Differential and Integral Calculus",
+  "difficulty": "Moderate",
+  "tutor": "Using identity sin²x = (1-cos2x)/2, ∫sin²x dx = x/2 - sin(2x)/4 + C."
+ },
+ {
+  "question": "A rectangle is 16 m long and 9 m wide. The length of the side of a square whose area is the same as that of the rectangle is:",
+  "choices": [
+   "10 m",
+   "12 m",
+   "8 m",
+   "4 m"
+  ],
+  "answer": 1,
+  "topic": "Area and Perimeter",
+  "difficulty": "Easy",
+  "tutor": "Area of rectangle = 16 × 9 = 144 m². A square with the same area has side = √144 = 12 m. 10 m gives 100 m², 8 m gives 64 m², 4 m gives 16 m²."
+ },
+ {
+  "question": "∫ √(2x - x^2) dx requires",
+  "choices": [
+   "Completing the square and trig sub",
+   "Hyperbolic substitution",
+   "Integration by parts",
+   "Partial fractions"
+  ],
+  "answer": 0,
+  "topic": "Integral Calculus",
+  "difficulty": "Difficult",
+  "tutor": "Completing the square + trig sub."
+ },
+ {
+  "question": "The number 16 is the result of raising a base to the power 4. What is the base?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 0,
+  "topic": "Exponents",
+  "difficulty": "Easy",
+  "tutor": "2⁴ = 16. 3⁴ = 81, 4⁴ = 256, 5⁴ = 625. So the base is 2."
+ },
+ {
+  "question": "Reducing a block diagram with two parallel blocks G1 and G2 yields an equivalent block of",
+  "choices": [
+   "G1G2",
+   "G1/(1+G2)",
+   "G1/(1+G1G2)",
+   "G1+G2"
+  ],
+  "answer": 3,
+  "topic": "Block Diagram and Signal Flow",
+  "difficulty": "Easy",
+  "tutor": "Parallel blocks add: G_eq = G1 + G2."
+ },
+ {
+  "question": "A pipe has an offset length of 80 cm and an offset angle of 22.5°. What is the travel length of the pipe? (sin 22.5° = 0.383)",
+  "choices": [
+   "2.09 m",
+   "2.50 m",
+   "3.00 m",
+   "3.50 m"
+  ],
+  "answer": 0,
+  "topic": "Pipe Offset",
+  "difficulty": "Hard",
+  "tutor": "Travel length = Offset / sin(angle) = 80 cm / 0.383 = 208.88 cm = 2.09 m. sin 22.5° = 0.383 is given. The other options would be for different angles: 2.50 m for 18.5°, 3.00 m for 15.5°, 3.50 m for 13.2°."
+ },
+ {
+  "question": "The confluent hypergeometric function ₁F₁(a;c;x) is related to the hypergeometric function by:",
+  "choices": [
+   "lim_{b→∞} ₂F₁(a,b;c;x/b) = ₁F₁(a;c;x)",
+   "lim_{b→0} ₂F₁(a,b;c;x/b) = ₁F₁(a;c;x)",
+   "lim_{b→∞} ₂F₁(a,b;c;x) = ₁F₁(a;c;x)",
+   "lim_{a→∞} ₂F₁(a,b;c;x/a) = ₁F₁(a;c;x)"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Difficult",
+  "tutor": "The confluent hypergeometric function is a limiting case of the hypergeometric function: ₁F₁(a;c;x) = lim_{b→∞} ₂F₁(a,b;c;x/b)."
+ },
+ {
+  "question": "The inverse power method is used to find:",
+  "choices": [
+   "the eigenvalue closest to a specified value",
+   "the largest eigenvalue",
+   "the smallest eigenvalue only",
+   "all eigenvalues simultaneously"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Difficult",
+  "tutor": "The inverse power method finds eigenvalues near a specified shift by applying the power method to (A - μI)⁻¹."
+ },
+ {
+  "question": "If y = e^(2x), then y''' equals",
+  "choices": [
+   "8 e^(2x)",
+   "4 e^(2x)",
+   "2 e^(2x)",
+   "e^(2x)"
+  ],
+  "answer": 0,
+  "topic": "Higher-Order Derivatives",
+  "difficulty": "Easy",
+  "tutor": "Each derivative multiplies by 2."
+ },
+ {
+  "question": "For a two-tailed test of population mean with σ known, test statistic z=2.5. The p-value is",
+  "choices": [
+   "0.0062",
+   "0.0124",
+   "0.9938",
+   "0.9876"
+  ],
+  "answer": 1,
+  "topic": "Test of Hypothesis",
+  "difficulty": "Difficult",
+  "tutor": "p = 2×P(Z>2.5)=2×0.0062=0.0124."
+ },
+ {
+  "question": "A 30 cm × 30 cm square sheet has the largest possible circle cut from it. The area of the remaining portion of the sheet is approximately:",
+  "choices": [
+   "193 cm²",
+   "84 cm²",
+   "252 cm²",
+   "126 cm²"
+  ],
+  "answer": 0,
+  "topic": "Geometry - Areas",
+  "difficulty": "Medium",
+  "tutor": "Square area = 30² = 900 cm². Circle diameter = 30, radius = 15. Circle area = π(15)² = 706.86 cm². Remaining = 900 - 706.86 = 193.14 cm²."
+ },
+ {
+  "question": "If X(z) = 1/(1 - 0.8z⁻¹) with ROC |z| < 0.8, the sequence x[n] is",
+  "choices": [
+   "-(0.8)ⁿ u[-n-1]",
+   "(0.8)ⁿ u[-n-1]",
+   "-(0.8)ⁿ u[n]",
+   "(0.8)ⁿ u[n]"
+  ],
+  "answer": 0,
+  "topic": "Z-Transforms",
+  "difficulty": "Difficult",
+  "tutor": "ROC inside circle → left-sided: x[n] = -(0.8)ⁿ u[-n-1]."
+ },
+ {
+  "question": "The standard deviation is the square root of the?",
+  "choices": [
+   "Variance",
+   "Mean",
+   "Range",
+   "Median"
+  ],
+  "answer": 0,
+  "topic": "Statistics - Measures of Dispersion",
+  "difficulty": "Easy",
+  "tutor": "σ = √(variance)."
+ },
+ {
+  "question": "Evaluate the indefinite integral of x^2 * e^(3x) dx using integration by parts applied twice.",
+  "choices": [
+   "(x^2/3 - 2x/9 + 2/27)e^(3x) + C",
+   "(x^2/3 + 2x/9 + 2/27)e^(3x) + C",
+   "(x^2 e^(3x))/3 + C",
+   "e^(3x)(x^2 - 2x + 2)/9 + C"
+  ],
+  "answer": 0,
+  "topic": "Integral Calculus",
+  "difficulty": "Difficult",
+  "tutor": "Integration by parts twice on x^2 e^(3x) yields the antiderivative (e^(3x)/9)(3x^2 - 6x + 2) after simplification, equivalent to (x^2/3 - 2x/9 + 2/27)e^(3x) + C."
+ },
+ {
+  "question": "The central difference approximation for f'(x) has truncation error of order:",
+  "choices": [
+   "O(h²)",
+   "O(h)",
+   "O(h³)",
+   "O(h⁴)"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Moderate",
+  "tutor": "Central difference: (f(x+h) - f(x-h))/(2h) has error O(h²)."
+ },
+ {
+  "question": "If the regression slope is negative, the correlation coefficient is",
+  "choices": [
+   "Positive",
+   "Negative",
+   "Zero",
+   "Undefined"
+  ],
+  "answer": 1,
+  "topic": "Regression and Correlation",
+  "difficulty": "Moderate",
+  "tutor": "Sign of slope = sign of r."
+ },
+ {
+  "question": "The side lengths of a triangle are 10 cm, 15 cm, and 20 cm. The perimeter of the triangle formed by joining the midpoints of the sides of this triangle is:",
+  "choices": [
+   "32.5 cm",
+   "22.5 cm",
+   "37.5 cm",
+   "18.75 cm"
+  ],
+  "answer": 1,
+  "topic": "Midpoint Theorem",
+  "difficulty": "Medium",
+  "tutor": "The triangle formed by joining the midpoints (medial triangle) has sides equal to half the lengths of the original sides. So sides are 5, 7.5, and 10 cm. Perimeter = 5 + 7.5 + 10 = 22.5 cm."
+ },
+ {
+  "question": "Correlation coefficient r ranges from?",
+  "choices": [
+   "-1 to +1",
+   "0 to 1",
+   "-∞ to +∞",
+   "0 to 100"
+  ],
+  "answer": 0,
+  "topic": "Statistics - Correlation",
+  "difficulty": "Easy",
+  "tutor": "-1 ≤ r ≤ +1; r=1 perfect positive, r=-1 perfect negative."
+ },
+ {
+  "question": "The region of convergence (ROC) for a causal signal is?",
+  "choices": [
+   "Outside a circle",
+   "Inside a circle",
+   "Annulus",
+   "Entire plane"
+  ],
+  "answer": 0,
+  "topic": "Advanced Math - Z-Transforms",
+  "difficulty": "Moderate",
+  "tutor": "Causal signals have ROC: |z| > R."
+ },
+ {
+  "question": "For a function f(x) and its Fourier transform F(ω), the duality property states that if f(x) ↔ F(ω), then F(x) ↔:",
+  "choices": [
+   "2π f(-ω)",
+   "2π f(ω)",
+   "f(-ω)",
+   "f(ω)"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Difficult",
+  "tutor": "The duality property: if f(x) ↔ F(ω), then F(x) ↔ 2π f(-ω)."
+ },
+ {
+  "question": "Green's theorem in the plane is a special case of",
+  "choices": [
+   "Divergence Theorem",
+   "Gradient Theorem",
+   "Mean Value Theorem",
+   "Stokes' Theorem"
+  ],
+  "answer": 3,
+  "topic": "Integral Theorems",
+  "difficulty": "Moderate",
+  "tutor": "Green's theorem is the planar version of Stokes' theorem."
+ },
+ {
+  "question": "A uniform plane wave propagates in a lossless dielectric with εᵣ=4, μᵣ=1. The phase constant β at 300 MHz is",
+  "choices": [
+   "4π rad/m",
+   "2π rad/m",
+   "8π rad/m",
+   "6π rad/m"
+  ],
+  "answer": 0,
+  "topic": "Electromagnetics",
+  "difficulty": "Moderate",
+  "tutor": "β = ω√(με) = 2πf√(μ₀ε₀εᵣ) = (2π×3×10⁸)×√(4)/c = 4π rad/m."
+ },
+ {
+  "question": "A plumber cuts a 34 ft 8 in pipe into 8 equal pieces. What is the length of each piece?",
+  "choices": [
+   "4 ft 3 in",
+   "4 ft 4 in",
+   "4 ft 5 in",
+   "4 ft 6 in"
+  ],
+  "answer": 1,
+  "topic": "Pipe Sizing and Cutting",
+  "difficulty": "Easy",
+  "tutor": "34 ft 8 in = 34 × 12 + 8 = 416 in. 416 ÷ 8 = 52 in = 4 ft 4 in."
+ },
+ {
+  "question": "A double integral ∬ f(x,y) dA computes?",
+  "choices": [
+   "Volume under a surface",
+   "Area under a curve",
+   "Length of a curve",
+   "Slope"
+  ],
+  "answer": 0,
+  "topic": "Calculus - Multiple Integrals",
+  "difficulty": "Moderate",
+  "tutor": "Double integral of f(x,y) over area A gives volume."
+ },
+ {
+  "question": "Find the value of ∫_0^∞ x e^(-x) dx (Gamma function related).",
+  "choices": [
+   "1",
+   "2",
+   "0.5",
+   "∞"
+  ],
+  "answer": 0,
+  "topic": "Integral Calculus",
+  "difficulty": "Difficult",
+  "tutor": "Integration by parts yields 1. This is also Γ(2) = 1! = 1."
+ },
+ {
+  "question": "The number of 6-number combinations that can be formed from numbers 1 to 42 without repetition and without regard to order is:",
+  "choices": [
+   "850,668",
+   "5,245,786",
+   "188,848,296",
+   "31,474,716"
+  ],
+  "answer": 1,
+  "topic": "Combinations",
+  "difficulty": "Medium",
+  "tutor": "C(42,6) = 42!/(6!36!) = 5,245,786."
+ },
+ {
+  "question": "A pump lifts 8,000 gallons of water per hour to a height of 120 ft. If water weighs 8.33 lb/gal, what is the horsepower output?",
+  "choices": [
+   "3.5 hp",
+   "4.0 hp",
+   "4.5 hp",
+   "5.0 hp"
+  ],
+  "answer": 1,
+  "topic": "Horsepower",
+  "difficulty": "Medium",
+  "tutor": "Weight per hour = 8,000 × 8.33 = 66,640 lb/hr. Work = 66,640 × 120 = 7,996,800 ft-lb/hr. Power = 7,996,800 / 60 = 133,280 ft-lb/min. HP = 133,280 / 33,000 = 4.04 hp ≈ 4.0 hp."
+ },
+ {
+  "question": "A z-score of 1.96 corresponds to approximately what cumulative probability?",
+  "choices": [
+   "0.975",
+   "0.95",
+   "0.99",
+   "0.90"
+  ],
+  "answer": 0,
+  "topic": "Statistics - Hypothesis Testing",
+  "difficulty": "Moderate",
+  "tutor": "z=1.96 gives 97.5% cumulative; used for 95% confidence (two-tailed)."
+ },
+ {
+  "question": "For any population, as sample size increases, the sampling distribution of the sample mean approaches",
+  "choices": [
+   "Binomial distribution",
+   "t-distribution",
+   "Normal distribution",
+   "Chi-square distribution"
+  ],
+  "answer": 2,
+  "topic": "Statistical Sampling, Distribution, and Intervals",
+  "difficulty": "Easy",
+  "tutor": "Central Limit Theorem: sampling distribution of the mean becomes approximately normal for large n."
+ },
+ {
+  "question": "Determine if ∫_0^∞ sin(x)/x dx converges and its value is",
+  "choices": [
+   "π/2",
+   "π",
+   "1",
+   "diverges"
+  ],
+  "answer": 0,
+  "topic": "Integral Calculus",
+  "difficulty": "Difficult",
+  "tutor": "Dirichlet integral = π/2."
+ },
+ {
+  "question": "The heat equation u_t = α u_{xx} is classified as:",
+  "choices": [
+   "parabolic",
+   "hyperbolic",
+   "elliptic",
+   "mixed type"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Easy",
+  "tutor": "For u_t - α u_{xx} = 0, the discriminant B² - 4AC = 0 (since B=0, A=0, C=-α), so it is parabolic."
+ },
+ {
+  "question": "The Fourier transform of a delta function δ(t) is?",
+  "choices": [
+   "1",
+   "δ(ω)",
+   "1/(jω)",
+   "jω"
+  ],
+  "answer": 0,
+  "topic": "Advanced Math - Fourier Transforms",
+  "difficulty": "Moderate",
+  "tutor": "F{δ(t)} = 1 (constant in frequency)."
+ },
+ {
+  "question": "An exact differential equation satisfies the condition",
+  "choices": [
+   "∂M/∂x = ∂N/∂y",
+   "∂²M/∂x² = ∂²N/∂y²",
+   "∂M/∂y = ∂N/∂x",
+   "M = N"
+  ],
+  "answer": 2,
+  "topic": "Differential Equations",
+  "difficulty": "Easy",
+  "tutor": "For M(x,y) dx + N(x,y) dy = 0 to be exact, ∂M/∂y must equal ∂N/∂x."
+ },
+ {
+  "question": "A thermometer reads 180°F. If the temperature drops by 50°F, what is the new reading in degrees Celsius?",
+  "choices": [
+   "65.56°C",
+   "54.44°C",
+   "73.89°C",
+   "76.67°C"
+  ],
+  "answer": 1,
+  "topic": "Temperature Conversion",
+  "difficulty": "Medium",
+  "tutor": "Tamang sagot: 54.44°C."
+ },
+ {
+  "question": "The derivative of ln(x) is?",
+  "choices": [
+   "1/x",
+   "x",
+   "e^x",
+   "1/ln(x)"
+  ],
+  "answer": 0,
+  "topic": "Calculus - Derivatives",
+  "difficulty": "Easy",
+  "tutor": "d/dx ln x = 1/x."
+ },
+ {
+  "question": "The period of the function y = sin(2x) is:",
+  "choices": [
+   "π/2",
+   "π",
+   "2π",
+   "4π"
+  ],
+  "answer": 1,
+  "topic": "Algebra, Trigonometry, Geometry",
+  "difficulty": "Moderate",
+  "tutor": "For y = sin(Bx), period = 2π/|B| = 2π/2 = π."
+ },
+ {
+  "question": "Given x[n] = {1,0,1} and h[n] = {1,1} (both length 3 and 2), the 3-point circular convolution y_c[0] is",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "answer": 0,
+  "topic": "Convolution",
+  "difficulty": "Difficult",
+  "tutor": "Pad h to length 3: h=[1,1,0]. Circular: y_c[0]= x[0]h[0] + x[1]h[2] + x[2]h[1] = 1×1 + 0×0 + 1×1 = 2."
+ },
+ {
+  "question": "The complex conjugate of 3 + 4j is?",
+  "choices": [
+   "3 - 4j",
+   "-3 + 4j",
+   "-3 - 4j",
+   "3 + 4j"
+  ],
+  "answer": 0,
+  "topic": "Advanced Math - Complex Numbers",
+  "difficulty": "Easy",
+  "tutor": "Conjugate changes sign of imaginary part."
+ },
+ {
+  "question": "A 600‑ohm resistor and a 400‑ohm resistor are connected in series across a 90‑V line. A voltmeter across the 600‑ohm resistor reads 45 V. The resistance of the voltmeter is:",
+  "choices": [
+   "5000 ohms",
+   "1000 ohms",
+   "1200 ohms",
+   "6000 ohms"
+  ],
+  "answer": 2,
+  "topic": "Ohm's Law / Electrical Circuits",
+  "difficulty": "Hard",
+  "tutor": "Tamang sagot: 1200 ohms."
+ },
+ {
+  "question": "Compute the area between y = x^2 + 1 and y = 3 - x from x=0 to x=1 using definite integrals.",
+  "choices": [
+   "7/6",
+   "5/3",
+   "7/3",
+   "2"
+  ],
+  "answer": 0,
+  "topic": "Integral Calculus",
+  "difficulty": "Difficult",
+  "tutor": "Tamang sagot: 7/6."
+ },
+ {
+  "question": "The Z-transform of sin(ω₀ n) u[n] is:",
+  "choices": [
+   "(z sinω₀)/(z^2 - 2z cosω₀ + 1)",
+   "(z^2 - z cosω₀)/(z^2 - 2z cosω₀ + 1)",
+   "(z sinω₀)/(z^2 - 2z cosω₀ - 1)",
+   "(z cosω₀)/(z^2 - 2z cosω₀ + 1)"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Difficult",
+  "tutor": "Z{sin(ω₀ n) u[n]} = (z sinω₀)/(z^2 - 2z cosω₀ + 1)."
+ },
+ {
+  "question": "The identity matrix I has ones on the diagonal and zeros?",
+  "choices": [
+   "Elsewhere",
+   "Everywhere",
+   "Only on off-diagonals",
+   "On rows"
+  ],
+  "answer": 0,
+  "topic": "Advanced Math - Matrices",
+  "difficulty": "Easy",
+  "tutor": "I is diagonal matrix with 1's."
+ },
+ {
+  "question": "The convolution of x[n] = δ[n-1] with h[n] = δ[n-2] yields",
+  "choices": [
+   "δ[n-3]",
+   "δ[n-1]",
+   "δ[n-2]",
+   "δ[n+3]"
+  ],
+  "answer": 0,
+  "topic": "Convolution",
+  "difficulty": "Moderate",
+  "tutor": "δ[n-a] * δ[n-b] = δ[n-(a+b)] → δ[n-3]."
+ },
+ {
+  "question": "A pipe has a volume of 2.5 cubic meters. What is its equivalent volume in US gallons? (1 m³ = 264.172 gallons)",
+  "choices": [
+   "549.92 gal",
+   "660.43 gal",
+   "259.75 gal",
+   "275.95 gal"
+  ],
+  "answer": 1,
+  "topic": "Unit Conversion",
+  "difficulty": "Easy",
+  "tutor": "2.5 m³ × 264.172 gal/m³ = 660.43 gallons."
+ },
+ {
+  "question": "A third-order linear homogeneous DE with constant coefficients having roots 1, -1, 2 has solution",
+  "choices": [
+   "C1 e^x + C2 e^{-x} + C3 e^{2x}",
+   "C1 e^x + C2 x e^{-x} + C3 e^{2x}",
+   "C1 cos x + C2 sin x + C3 e^{2x}",
+   "C1 + C2 x + C3 x^2"
+  ],
+  "answer": 0,
+  "topic": "Differential Equations",
+  "difficulty": "Difficult",
+  "tutor": "Direct from characteristic roots."
+ },
+ {
+  "question": "A father is three times as old as his son. The sum of their ages is 60. How old will the father be when the son is half his age?",
+  "choices": [
+   "30 years old",
+   "35 years old",
+   "60 years old",
+   "45 years old"
+  ],
+  "answer": 2,
+  "topic": "Age Problem",
+  "difficulty": "Medium",
+  "tutor": "Tamang sagot: 60 years old."
+ },
+ {
+  "question": "The weight per unit volume of a material is defined as its:",
+  "choices": [
+   "Specific Weight",
+   "Specific Gravity",
+   "Density",
+   "Mass per Unit Volume"
+  ],
+  "answer": 0,
+  "topic": "Physics - Properties",
+  "difficulty": "Easy",
+  "tutor": "Specific Weight (Unit Weight) is the weight per unit volume of a material."
+ },
+ {
+  "question": "Find the particular solution for y'' - y' - 2y = 2x using undetermined coefficients.",
+  "choices": [
+   "y_p = -x + 1/2",
+   "y_p = x + 1",
+   "y_p = -x",
+   "y_p = 2x"
+  ],
+  "answer": 0,
+  "topic": "Differential Equations",
+  "difficulty": "Difficult",
+  "tutor": "Tamang sagot: y_p = -x + 1/2."
+ },
+ {
+  "question": "Applying the Fourier transform to the 1D heat equation ∂u/∂t = α ∂²u/∂x² converts it into an ordinary differential equation in time. The transformed equation is:",
+  "choices": [
+   "dU/dt = -αω² U",
+   "dU/dt = αω² U",
+   "dU/dt = α jω U",
+   "dU/dt = -α jω U"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Moderate",
+  "tutor": "Using F{∂²u/∂x²} = -ω²U, the transformed equation becomes dU/dt = -αω²U."
+ },
+ {
+  "question": "The solution to y' = 3y with y(0)=2 is:",
+  "choices": [
+   "y = 2e^(3x)",
+   "y = 3e^(2x)",
+   "y = 2e^(-3x)",
+   "y = e^(3x)"
+  ],
+  "answer": 0,
+  "topic": "DE, Advanced Math, Numerical Methods",
+  "difficulty": "Difficult",
+  "tutor": "Separate: dy/y = 3dx → ln|y| = 3x + C → y = Ae^(3x). Using y(0)=2: A=2, so y=2e^(3x)."
+ },
+ {
+  "question": "∬ r² dA over the unit disk (polar coordinates) equals",
+  "choices": [
+   "π/2",
+   "π",
+   "2π",
+   "π/4"
+  ],
+  "answer": 0,
+  "topic": "Integral Calculus",
+  "difficulty": "Difficult",
+  "tutor": "π/2."
+ },
+ {
+  "question": "Solve the Bernoulli equation dy/dx + (1/x)y = x y^2.",
+  "choices": [
+   "y = 1/(x^2 + C)",
+   "1/y = Cx - x^2",
+   "1/y = x + C",
+   "y = x + C"
+  ],
+  "answer": 1,
+  "topic": "Differential Equations",
+  "difficulty": "Difficult",
+  "tutor": "Tamang sagot: 1/y = Cx - x^2."
+ },
+ {
+  "question": "The inverse Z-transform of z/(z - 0.5) is",
+  "choices": [
+   "(0.5)^{n-1} u[n]",
+   "n (0.5)^n",
+   "(0.5)^n u[n]",
+   "δ[n]"
+  ],
+  "answer": 2,
+  "topic": "Z-Transform",
+  "difficulty": "Difficult",
+  "tutor": "Standard geometric sequence inverse."
+ },
+ {
+  "question": "A rectangular tank measuring 5m × 3m × 2m is filled with water. If the tank is emptied at a rate of 500 liters per minute, how many minutes will it take to empty the tank?",
+  "choices": [
+   "40 minutes",
+   "50 minutes",
+   "60 minutes",
+   "70 minutes"
+  ],
+  "answer": 2,
+  "topic": "Volume and Capacity",
+  "difficulty": "Medium",
+  "tutor": "Volume = 5 × 3 × 2 = 30 m³ = 30,000 L. Time = 30,000 / 500 = 60 minutes."
+ },
+ {
+  "question": "An escalatory clause in a contract allows for adjustment of material and labor costs. If the contract base price is ₱1,000,000 and the escalation clause applies a 5% increase, the new price is:",
+  "choices": [
+   "₱1,000,000",
+   "₱1,025,000",
+   "₱1,050,000",
+   "₱1,100,000"
+  ],
+  "answer": 2,
+  "topic": "Contract Law",
+  "difficulty": "Easy",
+  "tutor": "New price = 1,000,000 × 1.05 = ₱1,050,000."
+ },
+ {
+  "question": "A rectangular tank measures 4m × 2m × 3m. If the tank is filled to 80% capacity with water, how many gallons does it contain? (1 m³ = 264.17 gallons)",
+  "choices": [
+   "3,680 gal",
+   "4,060 gal",
+   "5,070 gal",
+   "6,340 gal"
+  ],
+  "answer": 2,
+  "topic": "Volume and Capacity",
+  "difficulty": "Medium",
+  "tutor": "Volume = 4×2×3 = 24 m³. 80% = 19.2 m³. 19.2 × 264.17 = 5,072.06 gal ≈ 5,070 gal."
+ },
+ {
+  "question": "A function f(x,y) has a critical point where?",
+  "choices": [
+   "∂f/∂x = 0 and ∂f/∂y = 0",
+   "∂f/∂x = ∂f/∂y",
+   "∇f = 1",
+   "f = 0"
+  ],
+  "answer": 0,
+  "topic": "Calculus - Partial Derivatives",
+  "difficulty": "Moderate",
+  "tutor": "Partial derivatives with respect to each variable = 0."
+ },
+ {
+  "question": "Calculate the modulus of z = (3 + 4i)/(1 - 2i).",
+  "choices": [
+   "√5",
+   "1",
+   "3",
+   "5"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Difficult",
+  "tutor": "|(3+4i)/(1-2i)| = |3+4i| / |1-2i|. |3+4i| = 5, |1-2i| = √5. Therefore, the modulus is 5/√5 = √5."
+ },
+ {
+  "question": "The convolution of f(t) and g(t) is defined as (f*g)(t) = ?",
+  "choices": [
+   "∫₀^t f(τ)g(t-τ) dτ",
+   "∫₀^t f(t)g(τ) dτ",
+   "f(t)·g(t)",
+   "∫₀^∞ f(τ)g(τ) dτ"
+  ],
+  "answer": 0,
+  "topic": "Laplace Transforms - Convolution",
+  "difficulty": "Moderate",
+  "tutor": "Convolution integral: f*g = ∫₀^t f(τ)g(t-τ)dτ."
+ },
+ {
+  "question": "The dominant poles of a system are those that are",
+  "choices": [
+   "Closest to the origin",
+   "Farthest from origin",
+   "On the real axis",
+   "Closest to the imaginary axis"
+  ],
+  "answer": 3,
+  "topic": "Transient Response",
+  "difficulty": "Easy",
+  "tutor": "Dominant poles are closest to jω axis → slowest transient modes."
+ },
+ {
+  "question": "The absolute error in a numerical approximation is defined as:",
+  "choices": [
+   "|true value - approximate value|",
+   "|approximate value - true value|/|true value|",
+   "(true value - approximate value)/true value",
+   "|true value - approximate value| × 100"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Easy",
+  "tutor": "Absolute error is the absolute difference between the true value and the approximate value."
+ },
+ {
+  "question": "In graph theory, a graph with no cycles is called:",
+  "choices": [
+   "A forest",
+   "A complete graph",
+   "A bipartite graph",
+   "A cyclic graph"
+  ],
+  "answer": 0,
+  "topic": "Discrete Math",
+  "difficulty": "Easy",
+  "tutor": "A forest is an acyclic graph; a tree is a connected forest."
+ },
+ {
+  "question": "A single number, variable, or product/quotient of numbers and variables is called a:",
+  "choices": [
+   "Expression",
+   "Notation",
+   "Term",
+   "Equation"
+  ],
+  "answer": 2,
+  "topic": "Algebra - Terms",
+  "difficulty": "Easy",
+  "tutor": "A term is a single number, variable, or product/quotient of numbers and variables."
+ },
+ {
+  "question": "In the expression 4³, the number 4 is called the base and 3 is the exponent. If the base is increased by 2 and the exponent is decreased by 1, what is the new value?",
+  "choices": [
+   "36",
+   "48",
+   "72",
+   "216"
+  ],
+  "answer": 0,
+  "topic": "Exponents",
+  "difficulty": "Easy",
+  "tutor": "New base = 4 + 2 = 6. New exponent = 3 - 1 = 2. 6² = 36."
+ },
+ {
+  "question": "Mason's gain formula is used to find",
+  "choices": [
+   "Poles and zeros",
+   "Root locus",
+   "Bode plot",
+   "Transfer function from signal flow graph"
+  ],
+  "answer": 3,
+  "topic": "Block Diagram and Signal Flow",
+  "difficulty": "Easy",
+  "tutor": "Mason's gain formula: T = (Σ Pk Δk)/Δ for SFG."
+ },
+ {
+  "question": "The Lax equivalence theorem states that for a well-posed linear initial-value problem, a consistent finite-difference method is convergent if and only if it is:",
+  "choices": [
+   "stable",
+   "consistent",
+   "explicit",
+   "implicit"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Difficult",
+  "tutor": "Lax equivalence theorem: Consistency + Stability ⇔ Convergence."
+ },
+ {
+  "question": "Bessel's equation x² y'' + x y' + (x² - n²)y = 0 has a regular singular point at x=0. The two linearly independent solutions when n is not an integer are:",
+  "choices": [
+   "J_n(x) and J_{-n}(x)",
+   "J_n(x) and Y_n(x)",
+   "J_n(x) and J_n(-x)",
+   "J_n(x) and J_{n+1}(x)"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Difficult",
+  "tutor": "When n is not an integer, J_n(x) and J_{-n}(x) are linearly independent solutions. When n is an integer, Y_n(x) is used as the second solution."
+ },
+ {
+  "question": "A water tank measures 4 meters long, 2 meters wide, and 3 meters high. If the tank is filled to 75% capacity, how many liters of water does it contain?",
+  "choices": [
+   "16,000 liters",
+   "18,000 liters",
+   "20,000 liters",
+   "24,000 liters"
+  ],
+  "answer": 1,
+  "topic": "Volume and Capacity",
+  "difficulty": "Medium",
+  "tutor": "Full volume = 4 × 2 × 3 = 24 m³. 75% = 18 m³. 1 m³ = 1,000 L. Therefore 18,000 L."
+ },
+ {
+  "question": "Book value of an asset is its original cost less accumulated depreciation. If a machine was bought for ₱200,000, has a 10-year life, and uses straight-line depreciation with no salvage value, what is its book value after 7 years?",
+  "choices": [
+   "₱40,000",
+   "₱60,000",
+   "₱80,000",
+   "₱100,000"
+  ],
+  "answer": 1,
+  "topic": "Depreciation",
+  "difficulty": "Easy",
+  "tutor": "Annual depreciation = 200,000/10 = 20,000. After 7 years = 7 × 20,000 = 140,000. Book value = 200,000 - 140,000 = ₱60,000."
+ },
+ {
+  "question": "The exponential function w = e^z maps horizontal lines in the z-plane to:",
+  "choices": [
+   "rays from the origin",
+   "circles",
+   "vertical lines",
+   "parabolas"
+  ],
+  "answer": 0,
+  "topic": "Mathematics",
+  "difficulty": "Difficult",
+  "tutor": "For z = x + iy, e^z = e^x e^{iy}; horizontal lines (x constant) map to rays from the origin."
+ },
+ {
+  "question": "A person runs 500 m at an average speed of 6 m/s and then the next 800 m at an average speed of 8 m/s. The total time required is:",
+  "choices": [
+   "230 sec",
+   "220 sec",
+   "183.33 sec",
+   "225 sec"
+  ],
+  "answer": 2,
+  "topic": "Speed / Distance / Time",
+  "difficulty": "Easy",
+  "tutor": "Tamang sagot: 183.33 sec."
+ }
 ]
